@@ -39,6 +39,17 @@ try {
       }
     }
   }
+  if(manifest.scan){
+    assert.equal(manifest.scan.instances,2)
+    assert.ok(manifest.scan.triangles<=200000)
+    assert.equal(model.nodes.filter(n=>n.name.startsWith('realistic-plant-instance-')).length,2)
+    const a=model.nodes.filter(n=>n.name.startsWith('realistic-plant-0-')&&n.mesh!==undefined)
+    const b=model.nodes.filter(n=>n.name.startsWith('realistic-plant-1-')&&n.mesh!==undefined)
+    assert.equal(a.length,4)
+    assert.deepEqual(a.map(n=>n.mesh),b.map(n=>n.mesh))
+    assert.equal(model.nodes.filter(n=>n.name.startsWith('realistic-pot-collider-')).length,2)
+    console.log('PASS detailed plants share geometry; two simple physics proxies')
+  }
   console.log('PASS detailed tree geometry and independent texture bindings')
   const page=await fetch('http://127.0.0.1:3000/')
   assert.equal(page.status,200)
