@@ -1,0 +1,73 @@
+name: OASIS preview verification
+on:
+  push:
+    branches: [oasis/secure-preview-realism, main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.11.0'
+          cache: npm
+      - name: Install and configure disposable world
+        run: bash scripts/oasis-cloud-setup.sh
+      - name: Syntax checks
+        run: |
+          bash -n scripts/oasis-cloud-setup.sh scripts/oasis-preview-check.sh
+          node --check src/server/index.js
+          node --check src/core/systems/ServerNetwork.js
+          node --check src/core/systems/ClientNetwork.js
+          node --check src/core/systems/ClientGraphics.js
+      - name: Production build
+        run: npm run build
+      - name: Start isolated server and run smoke checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm start > "$RUNNER_TEMP/oasis-server.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          ready=0
+          for attempt in $(seq 1 60); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then
+              ready=1
+              break
+            fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          if [[ "$ready" != 1 ]]; then
+            echo "::error::Server did not become healthy"
+            tail -n 50 "$RUNNER_TEMP/oasis-server.log"
+            exit 1
+          fi
+          bash scripts/oasis-preview-check.sh
+      - name: Dependency advisory summary
+        if: always()
+        run: |
+          npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-audit.json" || true
+          node --input-type=module - "$RUNNER_TEMP/oasis-audit.json" <<'NODE'
+          import fs from 'node:fs'
+          const report = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))
+          if (!report.metadata?.vulnerabilities) {
+            console.log('::warning::Advisory inventory unavailable')
+            process.exit(0)
+          }
+          console.log('Dependency advisory counts:', JSON.stringify(report.metadata.vulnerabilities))
+          for (const [name, issue] of Object.entries(report.vulnerabilities || {})) {
+            if (issue.severity === 'high' || issue.severity === 'critical') {
+              console.log('::warning::' + name + ': ' + issue.severity)
+            }
+          }
+          NODE
