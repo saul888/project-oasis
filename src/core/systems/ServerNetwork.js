@@ -67,7 +67,7 @@ export class ServerNetwork extends System {
       console.error(err)
     }
     // Opt-in, private Genesis preview. No external AI calls or simulated user accounts.
-    if (process.env.WORLD === 'world-genesis' && process.env.OASIS_RESIDENTS === '1') {
+    if (['world-genesis','world-genesis-next'].includes(process.env.WORLD) && process.env.OASIS_RESIDENTS === '1') {
       const data = makeResident()
       data.avatar = this.world.settings.avatar?.url || 'asset://avatar.vrm'
       this.oasisResident = this.world.entities.add(data, false)
