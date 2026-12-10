@@ -156,7 +156,7 @@ export class ClientGraphics extends System {
     if (genesisSafeRender) {
       // Diagnostic safe mode: isolate the postprocessing path while investigating black sky.
       const scene = this.world.stage.scene
-      scene.background = new THREE.Color('#a8c8e5')
+      if (!scene.background?.isTexture && !scene.background?.isColor) scene.background = new THREE.Color('#a8c8e5')
       this.renderer.setClearColor('#a8c8e5', 1)
     }
     if (genesisSafeRender || this.renderer.xr.isPresenting || !this.usePostprocessing || !this.composer) {
