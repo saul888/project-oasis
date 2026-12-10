@@ -6,6 +6,8 @@ on:
       - .github/workflows/oasis-realistic-preview.yml
       - scripts/generate-genesis.mjs
       - scripts/prepare-genesis-scan.mjs
+      - scripts/oasis-genesis-check.mjs
+      - scripts/oasis-genesis-browser.mjs
   workflow_dispatch:
 permissions:
   contents: read
