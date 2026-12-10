@@ -25,6 +25,21 @@ try {
   assert.equal(result.status,200)
   const bytes=Buffer.from(await result.arrayBuffer())
   assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),manifest.model.sha256)
+  const jsonLength=bytes.readUInt32LE(12)
+  const model=JSON.parse(bytes.subarray(20,20+jsonLength).toString('utf8'))
+  assert.ok(model.nodes.some(n=>n.name.startsWith('tree-branches')))
+  assert.equal(model.nodes.filter(n=>n.name.startsWith('tree-leaves-')).length,12)
+  assert.equal(model.nodes.filter(n=>n.name.startsWith('canopy-leaves')).length,0)
+  if(model.textures){
+    assert.equal(new Set(model.textures.map(t=>t.source)).size,model.textures.length)
+    for(const t of model.textures)assert.ok(model.images[t.source])
+    for(const m of model.materials){
+      if(m.normalTexture && m.pbrMetallicRoughness?.baseColorTexture){
+        assert.notEqual(model.textures[m.normalTexture.index].source,model.textures[m.pbrMetallicRoughness.baseColorTexture.index].source)
+      }
+    }
+  }
+  console.log('PASS detailed tree geometry and independent texture bindings')
   const page=await fetch('http://127.0.0.1:3000/')
   assert.equal(page.status,200)
   assert.match(await page.text(),/OASIS — Genesis/)
