@@ -1,3 +1,4 @@
+import { pollDesktopGamepad } from '../extras/desktopGamepad'
 import { Entity } from './Entity'
 import { clamp } from '../utils'
 import * as THREE from '../extras/three'
@@ -421,6 +422,12 @@ export class PlayerLocal extends Entity {
 
   fixedUpdate(delta) {
     const xr = this.isXR
+    const pad = pollDesktopGamepad(this.desktopPadIndex)
+    const padJumpPressed = !xr && pad.jump && !this.desktopPadJump
+    const padViewPressed = !xr && pad.view && !this.desktopPadView
+    this.desktopPadIndex = pad.index
+    this.desktopPadJump = pad.jump
+    this.desktopPadView = pad.view
     const freeze = this.data.effect?.freeze
     const anchor = this.getAnchorMatrix()
     const snare = this.data.effect?.snare || 0
@@ -839,6 +846,12 @@ export class PlayerLocal extends Entity {
       this.cam.rotation.z = 0
     }
 
+    if (!xr && !freeze && pad.connected) {
+      this.cam.rotation.y -= pad.lookX * 2.4 * delta
+      this.cam.rotation.x -= pad.lookY * 1.8 * delta
+      this.cam.rotation.z = 0
+      if (padViewPressed) this.cam.zoom = this.firstPerson ? 1.5 : 0
+    }
     // ensure we can't look too far up/down
     if (!xr) {
       this.cam.rotation.x = clamp(this.cam.rotation.x, -89 * DEG2RAD, 89 * DEG2RAD)
@@ -867,8 +880,8 @@ export class PlayerLocal extends Entity {
     }
 
     // watch jump presses to either fly or air-jump
-    this.jumpDown = xr ? this.control.xrRightBtn1.down : this.control.space.down || this.control.touchA.down
-    if (xr ? this.control.xrRightBtn1.pressed : this.control.space.pressed || this.control.touchA.pressed) {
+    this.jumpDown = xr ? this.control.xrRightBtn1.down : this.control.space.down || this.control.touchA.down || pad.jump
+    if (xr ? this.control.xrRightBtn1.pressed : this.control.space.pressed || this.control.touchA.pressed || padJumpPressed) {
       this.jumpPressed = true
     }
 
@@ -905,6 +918,10 @@ export class PlayerLocal extends Entity {
       if (this.control.keyD.down || this.control.arrowRight.down) this.moveDir.x += 1
     }
 
+    if (!xr && !this.stick?.active && this.moveDir.lengthSq() === 0 && pad.connected) {
+      this.moveDir.x = pad.x
+      this.moveDir.z = pad.z
+    }
     // we're moving if direction is set
     this.moving = this.moveDir.length() > 0
 
@@ -925,7 +942,7 @@ export class PlayerLocal extends Entity {
       this.running = this.moving && this.moveDir.length() > 0.9
     } else {
       // or keyboard shift key
-      this.running = this.moving && (this.control.shiftLeft.down || this.control.shiftRight.down)
+      this.running = this.moving && (this.control.shiftLeft.down || this.control.shiftRight.down || pad.run)
     }
 
     // normalize direction (also prevents surfing)
