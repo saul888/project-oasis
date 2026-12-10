@@ -148,6 +148,7 @@ for (const key in process.env) {
     publicEnvs[key] = value
   }
 }
+if (process.env.WORLD === 'world-genesis') publicEnvs.PUBLIC_OASIS_GENESIS = '1'
 const envsCode = `
   if (!globalThis.env) globalThis.env = {}
   globalThis.env = ${JSON.stringify(publicEnvs)}
