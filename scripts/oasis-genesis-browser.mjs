@@ -17,21 +17,37 @@ try {
   await page.locator('canvas').first().waitFor({state:'visible',timeout:60000})
   await modelResponse
   if(avatarResponse)await avatarResponse
-  await page.waitForTimeout(3000)
   const view=await page.locator('canvas').first().boundingBox()
   assert.ok(view&&view.width>100&&view.height>100)
-  const shot=await page.screenshot({path:'world-genesis/genesis-browser.png'})
-  const sky=await page.evaluate(async data=>{
+  // Asset HTTP success does not imply the scene has actually rendered.
+  // Wait for a non-blank lower half; retain the last screenshot on failure.
+  let shot, metrics
+  for(let attempt=0;attempt<12;attempt++){
+    await page.waitForTimeout(2500)
+    shot=await page.screenshot({path:'world-genesis/genesis-browser.png'})
+    metrics=await page.evaluate(async data=>{
     const im=new Image(); im.src='data:image/png;base64,'+data; await im.decode()
     const c=document.createElement('canvas');c.width=im.width;c.height=im.height
     const ctx=c.getContext('2d');ctx.drawImage(im,0,0)
     const {data:p}=ctx.getImageData(Math.floor(c.width*.3),5,Math.floor(c.width*.4),25)
     let bright=0
     for(let i=0;i<p.length;i+=4)if(p[i]+p[i+1]+p[i+2]>240)bright++
-    return bright/(p.length/4)
-  },shot.toString('base64'))
-  assert.ok(sky>.7,'Top sky region still dark: '+sky)
-  console.log('PASS visible daylight sky, bright pixel fraction '+sky.toFixed(3))
+    const lower=ctx.getImageData(Math.floor(c.width*.15),Math.floor(c.height*.50),Math.floor(c.width*.70),Math.floor(c.height*.45)).data
+    let geometry=0
+    const colors=new Set()
+    for(let i=0;i<lower.length;i+=4){
+      const r=lower[i],g=lower[i+1],b=lower[i+2]
+      if(Math.abs(r-168)+Math.abs(g-200)+Math.abs(b-229)>65)geometry++
+      colors.add((r>>4)*256+(g>>4)*16+(b>>4))
+    }
+    return {sky:bright/(p.length/4),geometry:geometry/(lower.length/4),colors:colors.size}
+    },shot.toString('base64'))
+    console.log('FRAME_METRICS '+JSON.stringify(metrics))
+    if(metrics.sky>.7&&metrics.geometry>.35&&metrics.colors>=12)break
+  }
+  assert.ok(metrics.sky>.7,'Top sky region still dark: '+metrics.sky)
+  assert.ok(metrics.geometry>.35&&metrics.colors>=12,'Scene missing or blank: '+JSON.stringify(metrics))
+  console.log('PASS visible daylight and nonblank scene '+JSON.stringify(metrics))
   if(human)console.log('PASS human VRM downloaded in browser; visual animation quality still requires inspection')
   assert.deepEqual(failures,[])
   console.log('PASS Chromium visible canvas and successful Genesis model download; screenshot captured')
