@@ -4,8 +4,9 @@ import {pathToFileURL} from 'node:url'
 import path from 'node:path'
 import {readPacket} from '../src/core/packets.js'
 const {chromium}=await import(pathToFileURL(path.join(process.env.OASIS_PLAYWRIGHT_DIR,'node_modules/playwright/index.mjs')).href)
-const manifest=JSON.parse(await fs.readFile('world-genesis/genesis-manifest.json','utf8'))
-const human=await fs.readFile('world-genesis/genesis-human.json','utf8').then(JSON.parse).catch(()=>null)
+const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
+const manifest=JSON.parse(await fs.readFile(path.join(folder,'genesis-manifest.json'),'utf8'))
+const human=await fs.readFile(path.join(folder,'genesis-human.json'),'utf8').then(JSON.parse).catch(()=>null)
 const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
 const failures=[]
 try {
@@ -45,7 +46,7 @@ try {
   let shot, metrics
   for(let attempt=0;attempt<12;attempt++){
     await page.waitForTimeout(2500)
-    shot=await page.screenshot({path:'world-genesis/genesis-browser.png'})
+    shot=await page.screenshot({path:path.join(folder,'genesis-browser.png')})
     metrics=await page.evaluate(async data=>{
     const im=new Image(); im.src='data:image/png;base64,'+data; await im.decode()
     const c=document.createElement('canvas');c.width=im.width;c.height=im.height
@@ -91,7 +92,7 @@ try {
     await page.keyboard.down('KeyW')
     try{
       await page.waitForTimeout(1800)
-      await page.screenshot({path:'world-genesis/genesis-walking.png'})
+      await page.screenshot({path:path.join(folder,'genesis-walking.png')})
     }finally{await page.keyboard.up('KeyW')}
     await page.waitForTimeout(600)
     const walk=movements.slice(start)
@@ -105,7 +106,7 @@ try {
     await page.keyboard.down('KeyW')
     try{
       await page.waitForTimeout(1600)
-      await page.screenshot({path:'world-genesis/genesis-running.png'})
+      await page.screenshot({path:path.join(folder,'genesis-running.png')})
     }finally{
       await page.keyboard.up('KeyW')
       await page.keyboard.up('ShiftLeft')
