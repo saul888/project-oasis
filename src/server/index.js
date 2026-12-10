@@ -17,6 +17,7 @@ import { Storage } from './Storage'
 import { assets } from './assets'
 import { collections } from './collections'
 import { cleaner } from './cleaner'
+import { readJWT } from '../core/utils-server'
 
 const rootDir = path.join(__dirname, '../')
 const worldDir = path.join(rootDir, process.env.WORLD)
@@ -29,11 +30,11 @@ if (!process.env.WORLD) {
 if (!process.env.PORT) {
   throw new Error('[envs] PORT not set')
 }
-if (!process.env.JWT_SECRET) {
-  throw new Error('[envs] JWT_SECRET not set')
+if (!process.env.JWT_SECRET || process.env.JWT_SECRET.trim().length < 32) {
+  throw new Error('[envs] JWT_SECRET must be at least 32 characters')
 }
-if (!process.env.ADMIN_CODE) {
-  console.warn('[envs] ADMIN_CODE not set - all users will have admin permissions!')
+if (!process.env.ADMIN_CODE || process.env.ADMIN_CODE.trim().length < 16) {
+  throw new Error('[envs] ADMIN_CODE must be at least 16 characters')
 }
 if (!process.env.SAVE_INTERVAL) {
   throw new Error('[envs] SAVE_INTERVAL not set')
@@ -128,10 +129,12 @@ if (world.assetsDir) {
     },
   })
 }
+const maxUploadMB = Number(process.env.PUBLIC_MAX_UPLOAD_SIZE)
+if (!Number.isFinite(maxUploadMB) || maxUploadMB <= 0 || maxUploadMB > 200) {
+  throw new Error('[envs] PUBLIC_MAX_UPLOAD_SIZE must be between 0 and 200 MB')
+}
 fastify.register(multipart, {
-  limits: {
-    fileSize: 200 * 1024 * 1024, // 200MB
-  },
+  limits: { fileSize: Math.floor(maxUploadMB * 1024 * 1024), files: 1, parts: 1 },
 })
 fastify.register(ws)
 fastify.register(worldNetwork)
@@ -151,13 +154,30 @@ fastify.get('/env.js', async (req, reply) => {
   reply.type('application/javascript').send(envsCode)
 })
 
-fastify.post('/api/upload', async (req, reply) => {
+// Preview policy: only an authenticated, connected builder may upload assets.
+async function requireBuilder(req, reply) {
+  const token = /^Bearer (\S+)$/.exec(req.headers.authorization || '')?.[1]
+  const claims = token ? await readJWT(token) : null
+  if (!claims?.userId) return reply.code(401).send({ error: 'Authentication required' })
+  const socket = world.network.sockets.get(claims.userId)
+  if (!socket?.player || !socket.player.isBuilder()) {
+    return reply.code(403).send({ error: 'Builder permission required' })
+  }
+}
+const assetExt = /\.(glb|gltf|vrm|hyp|png|jpe?g|webp|gif|hdr|ktx2|mp3|wav|ogg|mp4|webm|json)$/i
+fastify.post('/api/upload', { preHandler: requireBuilder }, async (req, reply) => {
   const mp = await req.file()
+  if (!mp) return reply.code(400).send({ error: 'File required' })
+  if (!assetExt.test(mp.filename) || /[\\/]/.test(mp.filename)) {
+    mp.file.resume()
+    return reply.code(415).send({ error: 'Unsupported asset type' })
+  }
   // collect into buffer
   const chunks = []
   for await (const chunk of mp.file) {
     chunks.push(chunk)
   }
+  if (mp.file.truncated) return reply.code(413).send({ error: 'File too large' })
   const buffer = Buffer.concat(chunks)
   // convert to file
   const file = new File([buffer], mp.filename, {
@@ -167,7 +187,10 @@ fastify.post('/api/upload', async (req, reply) => {
   await assets.upload(file)
 })
 
-fastify.get('/api/upload-check', async (req, reply) => {
+fastify.get('/api/upload-check', { preHandler: requireBuilder }, async (req, reply) => {
+  if (typeof req.query?.filename !== 'string' || !/^[a-f0-9]{64}\.[a-z0-9]+$/.test(req.query.filename)) {
+    return reply.code(400).send({ error: 'Invalid asset filename' })
+  }
   const exists = await assets.exists(req.query.filename)
   return { exists }
 })
@@ -195,17 +218,12 @@ fastify.get('/status', async (request, reply) => {
   try {
     const status = {
       uptime: Math.round(world.time),
-      protected: process.env.ADMIN_CODE !== undefined ? true : false,
+      protected: Boolean(process.env.ADMIN_CODE),
       connectedUsers: [],
       commitHash: process.env.COMMIT_HASH,
     }
-    for (const socket of world.network.sockets.values()) {
-      status.connectedUsers.push({
-        id: socket.player.data.userId,
-        position: socket.player.position.value.toArray(),
-        name: socket.player.data.name,
-      })
-    }
+    // Do not publish player identities or positions on an anonymous endpoint.
+    status.connectedCount = world.network.sockets.size
 
     return reply.code(200).send(status)
   } catch (error) {
@@ -219,7 +237,7 @@ fastify.get('/status', async (request, reply) => {
 
 fastify.setErrorHandler((err, req, reply) => {
   console.error(err)
-  reply.status(500).send()
+  reply.status(err.statusCode >= 400 && err.statusCode < 500 ? err.statusCode : 500).send()
 })
 
 try {
