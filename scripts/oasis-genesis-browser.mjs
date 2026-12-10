@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
 import {pathToFileURL} from 'node:url'
 import path from 'node:path'
+import {readPacket} from '../src/core/packets.js'
 const {chromium}=await import(pathToFileURL(path.join(process.env.OASIS_PLAYWRIGHT_DIR,'node_modules/playwright/index.mjs')).href)
 const manifest=JSON.parse(await fs.readFile('world-genesis/genesis-manifest.json','utf8'))
 const human=await fs.readFile('world-genesis/genesis-human.json','utf8').then(JSON.parse).catch(()=>null)
@@ -9,6 +10,22 @@ const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use
 const failures=[]
 try {
   const page=await browser.newPage({viewport:{width:1280,height:720}})
+  const movements=[]
+  let playerId=null
+  page.on('websocket',ws=>{
+    ws.on('framereceived',({payload})=>{
+      if(!Buffer.isBuffer(payload))return
+      const [method,data]=readPacket(payload)
+      if(method==='onSnapshot')playerId=data.id
+    })
+    ws.on('framesent',({payload})=>{
+      if(!Buffer.isBuffer(payload))return
+      const [method,data]=readPacket(payload)
+      if(method==='onEntityModified'&&data.id===playerId){
+        movements.push({mode:data.m,position:data.p,t:Date.now()})
+      }
+    })
+  })
   page.on('pageerror',e=>{failures.push(e.message); console.log('PAGE_ERROR '+e.message)})
   page.on('console',m=>{if(m.type()==='error')console.log('BROWSER_ERROR '+m.text().slice(0,500))})
   const modelResponse=page.waitForResponse(r=>r.url().endsWith(manifest.model.sha256+'.glb')&&r.status()===200,{timeout:60000})
@@ -48,7 +65,40 @@ try {
   assert.ok(metrics.sky>.7,'Top sky region still dark: '+metrics.sky)
   assert.ok(metrics.geometry>.35&&metrics.colors>=12,'Scene missing or blank: '+JSON.stringify(metrics))
   console.log('PASS visible daylight and nonblank scene '+JSON.stringify(metrics))
-  if(human)console.log('PASS human VRM downloaded in browser; visual animation quality still requires inspection')
+  if(human){
+    console.log('PASS human VRM downloaded in browser')
+    assert.ok(playerId,'Missing authenticated browser snapshot')
+    await page.locator('canvas').first().click({position:{x:640,y:360}})
+    // Drive the actual game's controls, not a fabricated movement packet.
+    const start=movements.length
+    await page.keyboard.down('KeyW')
+    try{
+      await page.waitForTimeout(1800)
+      await page.screenshot({path:'world-genesis/genesis-walking.png'})
+    }finally{await page.keyboard.up('KeyW')}
+    await page.waitForTimeout(600)
+    const walk=movements.slice(start)
+    assert.ok(walk.some(m=>m.mode===1),'Walk mode not observed')
+    const points=walk.filter(m=>Array.isArray(m.position)).map(m=>m.position)
+    assert.ok(points.length>=2,'No browser movement positions')
+    const displacement=Math.hypot(points.at(-1)[0]-points[0][0],points.at(-1)[2]-points[0][2])
+    assert.ok(displacement>.2&&displacement<12,'Unexpected walking displacement: '+displacement)
+    const runStart=movements.length
+    await page.keyboard.down('ShiftLeft')
+    await page.keyboard.down('KeyW')
+    try{
+      await page.waitForTimeout(1600)
+      await page.screenshot({path:'world-genesis/genesis-running.png'})
+    }finally{
+      await page.keyboard.up('KeyW')
+      await page.keyboard.up('ShiftLeft')
+    }
+    await page.waitForTimeout(900)
+    const run=movements.slice(runStart)
+    assert.ok(run.some(m=>m.mode===2),'Run mode not observed')
+    assert.ok(run.some(m=>m.mode===0),'Idle mode not restored')
+    console.log('PASS keyboard-driven walk/run/idle network modes, walking distance '+displacement.toFixed(2)+' m')
+  }
   assert.deepEqual(failures,[])
   console.log('PASS Chromium visible canvas and successful Genesis model download; screenshot captured')
 }finally{await browser.close()}
