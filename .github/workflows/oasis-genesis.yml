@@ -8,6 +8,9 @@ on:
       - scripts/oasis-genesis-browser.mjs
       - src/server/seedGenesis.js
       - src/server/index.js
+      - src/core/systems/ClientEnvironment.js
+      - src/core/systems/ClientGraphics.js
+      - src/client/world-client.js
       - .github/workflows/oasis-genesis.yml
   workflow_dispatch:
 permissions:
