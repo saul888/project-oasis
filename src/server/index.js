@@ -148,7 +148,17 @@ for (const key in process.env) {
     publicEnvs[key] = value
   }
 }
-if (process.env.WORLD === 'world-genesis') publicEnvs.PUBLIC_OASIS_GENESIS = '1'
+if (process.env.WORLD === 'world-genesis') {
+  publicEnvs.PUBLIC_OASIS_GENESIS = '1'
+  const skyPath = path.join(worldDir,'genesis-sky.hdr')
+  if (await fs.pathExists(skyPath)) {
+    const skyBytes = await fs.readFile(skyPath)
+    if (skyBytes.length <= 8*1024*1024 && /^#\?(RADIANCE|RGBE)/.test(skyBytes.subarray(0,20).toString())) {
+      publicEnvs.PUBLIC_OASIS_PHOTO_SKY = '/oasis/sky.hdr'
+      fastify.get('/oasis/sky.hdr', async (req,reply)=>reply.type('application/octet-stream').send(skyBytes))
+    }
+  }
+}
 const envsCode = `
   if (!globalThis.env) globalThis.env = {}
   globalThis.env = ${JSON.stringify(publicEnvs)}
