@@ -43,9 +43,13 @@ jobs:
         run: |
           set -euo pipefail
           for run in 1 2; do
-            WORLD=world-genesis node build/index.js > "$RUNNER_TEMP/genesis-$run.log" 2>&1 &
+            if [[ "$run" == 1 ]]; then
+              setsid bash scripts/oasis-start-genesis.sh > "$RUNNER_TEMP/genesis-$run.log" 2>&1 &
+            else
+              setsid env WORLD=world-genesis node build/index.js > "$RUNNER_TEMP/genesis-$run.log" 2>&1 &
+            fi
             pid=$!
-            trap 'kill "$pid" 2>/dev/null || true' EXIT
+            trap 'kill -- -"$pid" 2>/dev/null || true' EXIT
             ready=0
             for i in $(seq 1 60); do
               if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
@@ -57,7 +61,7 @@ jobs:
             if [[ "$run" == 1 ]]; then
               OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-genesis-browser.mjs
             fi
-            kill "$pid"
+            kill -- -"$pid"
             wait "$pid" || true
             trap - EXIT
           done
