@@ -5,7 +5,7 @@ import * as THREE from 'three'
 
 const out = path.resolve('world-genesis')
 await fs.mkdir(out, {recursive:true})
-const gltf = {asset:{version:'2.0',generator:'OASIS Genesis v0.1'},scene:0,scenes:[{nodes:[]}],nodes:[],meshes:[],materials:[],accessors:[],bufferViews:[],buffers:[{byteLength:0}],images:[],textures:[],samplers:[{magFilter:9729,minFilter:9987,wrapS:10497,wrapT:10497}]}
+const gltf = {asset:{version:'2.0',generator:'OASIS Genesis v0.2'},scene:0,scenes:[{nodes:[]}],nodes:[],meshes:[],materials:[],accessors:[],bufferViews:[],buffers:[{byteLength:0}],images:[],textures:[],samplers:[{magFilter:9729,minFilter:9987,wrapS:10497,wrapT:10497}]}
 let offset=0
 const chunks=[]
 function append(bytes,target) {
@@ -38,8 +38,8 @@ async function photoTexture(asset,kind='diff') {
     if(spec.md5&&crypto.createHash('md5').update(bytes).digest('hex')!==spec.md5.toLowerCase())throw Error('checksum mismatch')
     const view=append(bytes)
     gltf.images.push({bufferView:view,mimeType:'image/jpeg',name:asset+' '+kind})
-    gltf.textures.push({sampler:0,source:0})
-    manifest.assets.push({name:'Concrete Pavers',source:'https://polyhaven.com/a/'+asset,url:spec.url,license:'CC0',sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length})
+    gltf.textures.push({sampler:0,source:gltf.images.length-1})
+    manifest.assets.push({name:asset+' '+kind,source:'https://polyhaven.com/a/'+asset,url:spec.url,license:'CC0',sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length})
     return gltf.textures.length-1
   } catch(e) {
     manifest.notes.push(asset+' '+kind+' unavailable: '+e.message)
@@ -67,6 +67,7 @@ const glass=mat('Reflective architectural glazing',0x617b82,.13,.65)
 const timber=mat('Oiled timber',0x856449,.58)
 const earth=mat('Planting soil',0x44382b,.98)
 const leaf=[0x4d693b,0x657d42,0x395a35].map((c,i)=>mat('Foliage '+i,c,.94))
+for(const m of leaf)gltf.materials[m].doubleSided=true
 const bark=mat('Tree bark',0x675746,.9,0,barkTex)
 const white=mat('Light plaster',0xe3ded0,.8)
 const meshes=new Map()
@@ -132,15 +133,78 @@ for(let z=-9;z<=9;z+=2.25){
 }
 box('canopy',0,3.4,-10.6,16,.18,3.4,white)
 for(const x of [-7.5,-2.5,2.5,7.5])box('canopy-column',x,1.7,-9.05,.2,3.4,.2,frame,true)
+// Deterministic branching tree with individual curved leaf meshes, batched by material.
+// No additional runtime dependencies or external tree licenses.
+function makeTree(seed,x,z){
+  let state=seed>>>0
+  const rand=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
+  const V=(x,y,z)=>new THREE.Vector3(x,y,z)
+  const branchParts=[]
+  const leaves=[[],[],[]]
+  function branch(a,b,r0,r1){
+    const delta=b.clone().sub(a)
+    const g=new THREE.CylinderGeometry(r1,r0,delta.length(),8,1)
+    g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(V(0,1,0),delta.normalize()))
+    g.translate(...a.clone().add(b).multiplyScalar(.5).toArray())
+    branchParts.push(g)
+  }
+  function leaflet(center,length,width,orientation,bucket){
+    const g=new THREE.BufferGeometry()
+    const points=[0,0,-length*.5,-width*.5,0,0,0,width*.15,0,width*.5,0,0,0,0,length*.5]
+    g.setAttribute('position',new THREE.Float32BufferAttribute(points,3))
+    g.setAttribute('uv',new THREE.Float32BufferAttribute([.5,0,0,.5,.5,.5,1,.5,.5,1],2))
+    g.setIndex([0,2,1,0,3,2,1,2,4,2,3,4])
+    g.computeVertexNormals()
+    g.applyQuaternion(orientation)
+    g.translate(...center.toArray())
+    leaves[bucket].push(g)
+  }
+  const trunk=[V(0,.58,0),V(.02,1.6,0),V(-.04,2.55,.04),V(.06,3.4,.02),V(.13,4.2,-.06)]
+  for(let i=1;i<trunk.length;i++)branch(trunk[i-1],trunk[i],.18-(i-1)*.036,.18-i*.036)
+  for(let i=0;i<11;i++){
+    const angle=i*2.399963+rand()*.4
+    const h=2.15+i*.16
+    const radius=1.05+rand()*.45-(i>7?.25:0)
+    const a=V(0,h,0)
+    const mid=V(Math.cos(angle)*radius*.56,h+.43,Math.sin(angle)*radius*.56)
+    const end=V(Math.cos(angle)*radius,h+.83,Math.sin(angle)*radius)
+    branch(a,mid,.065,.035);branch(mid,end,.035,.012)
+    for(let j=0;j<5;j++){
+      const theta=angle+(j-2)*.55
+      const origin=mid.clone().lerp(end,.2+j*.15)
+      const tip=origin.clone().add(V(Math.cos(theta)*(.38+rand()*.24),.18+rand()*.4,Math.sin(theta)*(.38+rand()*.24)))
+      branch(origin,tip,.013,.004)
+      for(let k=0;k<26;k++){
+        const center=origin.clone().lerp(tip,rand()).add(V((rand()-.5)*.55,(rand()-.5)*.45,(rand()-.5)*.55))
+        const q=new THREE.Quaternion().setFromEuler(new THREE.Euler(rand()*1.8-.9,rand()*Math.PI*2,rand()*1.6-.8))
+        leaflet(center,.13+rand()*.12,.07+rand()*.06,q,Math.floor(rand()*3))
+      }
+    }
+  }
+  function batch(parts,name,material){
+    const p=[],n=[],uv=[],idx=[]
+    let base=0
+    for(const g of parts){
+      p.push(...g.attributes.position.array);n.push(...g.attributes.normal.array);uv.push(...g.attributes.uv.array)
+      for(const ix of g.index.array)idx.push(base+ix)
+      base+=g.attributes.position.count
+      g.dispose()
+    }
+    const g=new THREE.BufferGeometry()
+    g.setAttribute('position',new THREE.Float32BufferAttribute(p,3))
+    g.setAttribute('normal',new THREE.Float32BufferAttribute(n,3))
+    g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2))
+    g.setIndex(idx)
+    add(name,g,name+'-'+seed,material,[x,0,z])
+  }
+  batch(branchParts,'tree-branches',bark)
+  for(let i=0;i<3;i++)batch(leaves[i],'tree-leaves-'+i,leaf[i])
+}
 // Planting islands, benches and lighting fixtures.
 for(const [x,z] of [[-8,-4],[8,-4],[-8,7],[8,7]]){
   box('planter',x,.28,z,3.6,.56,3.6,stone,true)
   box('soil',x,.57,z,3.3,.04,3.3,earth)
-  cylinder('trunk',x,1.8,z,.11,.19,2.5,bark)
-  for(let j=0;j<9;j++){
-    const a=j*2.399963
-    sphere('canopy-leaves',x+Math.cos(a)*.7,3.3+(j%3)*.35,z+Math.sin(a)*.7,.8,.8,.8,leaf[j%3])
-  }
+  makeTree(1000+(x+8)*100+z+4,x,z)
   for(let j=0;j<5;j++)box('bench-seat-slat',x+(j-2)*.12,.47,z+2.4,.10,.075,2.2,timber)
   for(const k of [-.8,.8])box('bench-leg',x,.23,z+2.4+k,.45,.46,.1,frame)
 }
