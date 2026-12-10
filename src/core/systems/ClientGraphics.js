@@ -152,7 +152,14 @@ export class ClientGraphics extends System {
   }
 
   render() {
-    if (this.renderer.xr.isPresenting || !this.usePostprocessing || !this.composer) {
+    const genesisSafeRender = globalThis.env?.PUBLIC_OASIS_GENESIS === '1'
+    if (genesisSafeRender) {
+      // Diagnostic safe mode: isolate the postprocessing path while investigating black sky.
+      const scene = this.world.stage.scene
+      scene.background = new THREE.Color('#a8c8e5')
+      this.renderer.setClearColor('#a8c8e5', 1)
+    }
+    if (genesisSafeRender || this.renderer.xr.isPresenting || !this.usePostprocessing || !this.composer) {
       this.renderer.toneMapping = THREE.ACESFilmicToneMapping
       this.renderer.render(this.world.stage.scene, this.world.camera)
     } else {
@@ -241,7 +248,7 @@ export class ClientGraphics extends System {
   }
 
   onSettingsChange = changes => {
-    if (changes.ao) {
+    if (changes.ao && this.aoPass) {
       this.aoPass.enabled = changes.ao.value && this.world.prefs.ao
       console.log(this.aoPass.enabled)
     }
