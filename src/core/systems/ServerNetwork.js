@@ -1,3 +1,4 @@
+import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
 import { writePacket } from '../packets'
 import { Socket } from '../Socket'
@@ -65,6 +66,14 @@ export class ServerNetwork extends System {
     } catch (err) {
       console.error(err)
     }
+    // Opt-in, private Genesis preview. No external AI calls or simulated user accounts.
+    if (process.env.WORLD === 'world-genesis' && process.env.OASIS_RESIDENTS === '1') {
+      const data = makeResident()
+      data.avatar = this.world.settings.avatar?.url || 'asset://avatar.vrm'
+      this.oasisResident = this.world.entities.add(data, false)
+      this.oasisResidentStart = this.getTime()
+      this.oasisResidentNext = this.oasisResidentStart
+    }
     // watch settings changes
     this.world.settings.on('change', this.saveSettings)
     // queue first save
@@ -75,6 +84,13 @@ export class ServerNetwork extends System {
 
   preFixedUpdate() {
     this.flush()
+    const now = this.getTime()
+    if (this.oasisResident && now >= this.oasisResidentNext) {
+      this.oasisResidentNext = now + 0.2
+      const pose = residentPose(now - this.oasisResidentStart)
+      this.oasisResident.modify(pose)
+      this.send('entityModified', pose)
+    }
   }
 
   send(name, data, ignoreSocketId) {
@@ -306,12 +322,26 @@ export class ServerNetwork extends System {
   }
 
   onChatAdded = async (socket, msg) => {
-    this.world.chat.add(msg, false)
-    this.send('chatAdded', msg, socket.id)
+    // Trust the authenticated socket, never a client-supplied sender identity.
+    if (typeof msg?.body !== 'string' || !msg.body.trim() || msg.body.length > 1000) return
+    const now = this.getTime()
+    if (now - (socket.oasisChatLast ?? -Infinity) < 0.5) return
+    socket.oasisChatLast = now
+    const safe = {id:uuid(),from:String(socket.player.data.name||'Visitor').slice(0,80),fromId:socket.player.data.id,body:msg.body.trim(),createdAt:new Date().toISOString()}
+    this.world.chat.add(safe, false)
+    this.send('chatAdded', safe, socket.id)
   }
 
   onCommand = async (socket, data) => {
-    const { args } = data
+    const { args } = data || {}
+    if (!Array.isArray(args) || !args.length || args.length > 30 || args.some(a=>typeof a!=='string'||a.length>180)) return
+    if (args[0] === 'guide' && this.oasisResident) {
+      const now = this.getTime()
+      if (now - (socket.oasisGuideLast ?? -Infinity) < 2) return
+      socket.oasisGuideLast = now
+      socket.send('chatAdded',{id:uuid(),from:RESIDENT_NAME,fromId:RESIDENT_ID,body:guideReply(args.slice(1).join(' ')),createdAt:new Date().toISOString()})
+      return
+    }
     // handle slash commands
     const player = socket.player
     const playerId = player.data.id
