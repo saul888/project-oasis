@@ -10,6 +10,10 @@ const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use
 const failures=[]
 try {
   const page=await browser.newPage({viewport:{width:1280,height:720}})
+  await page.addInitScript(()=>{
+    window.__oasisTestPad={index:0,connected:false,mapping:'standard',axes:[0,0,0,0],buttons:Array.from({length:17},()=>({pressed:false,value:0}))}
+    Object.defineProperty(navigator,'getGamepads',{configurable:true,value:()=>[window.__oasisTestPad]})
+  })
   const movements=[]
   let playerId=null
   page.on('websocket',ws=>{
@@ -65,6 +69,19 @@ try {
   assert.ok(metrics.sky>.7,'Top sky region still dark: '+metrics.sky)
   assert.ok(metrics.geometry>.35&&metrics.colors>=12,'Scene missing or blank: '+JSON.stringify(metrics))
   console.log('PASS visible daylight and nonblank scene '+JSON.stringify(metrics))
+  if(!human){
+    assert.ok(playerId,'Missing browser snapshot')
+    await page.locator('canvas').first().click({position:{x:640,y:360}})
+    const from=movements.length
+    await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.axes[1]=-1})
+    try{
+      for(let i=0;i<20&&!movements.slice(from).some(m=>m.mode===1);i++)await page.waitForTimeout(500)
+      assert.ok(movements.slice(from).some(m=>m.mode===1),'Simulated gamepad walk missing')
+    }finally{
+      await page.evaluate(()=>{window.__oasisTestPad.connected=false;window.__oasisTestPad.axes[1]=0})
+    }
+    console.log('PASS simulated standard gamepad drives actual player walk mode')
+  }
   if(human){
     console.log('PASS human VRM downloaded in browser')
     assert.ok(playerId,'Missing authenticated browser snapshot')
@@ -93,7 +110,7 @@ try {
       await page.keyboard.up('KeyW')
       await page.keyboard.up('ShiftLeft')
     }
-    await page.waitForTimeout(900)
+    for(let i=0;i<20&&!movements.slice(runStart).some(m=>m.mode===0);i++)await page.waitForTimeout(500)
     const run=movements.slice(runStart)
     assert.ok(run.some(m=>m.mode===2),'Run mode not observed')
     assert.ok(run.some(m=>m.mode===0),'Idle mode not restored')
