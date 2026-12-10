@@ -24,7 +24,7 @@ export async function seedGenesis({db,assets,worldDir}) {
   await assets.upload(new File([bytes],'genesis.glb',{type:'model/gltf-binary'}))
   let avatar = null
   const avatarFile = path.join(worldDir,'genesis-human.vrm')
-  if (await fs.pathExists(avatarFile)) {
+  if (process.env.OASIS_EXPERIMENTAL_HUMAN === '1' && await fs.pathExists(avatarFile)) {
     const data = await fs.readFile(avatarFile)
     const info = await fs.readJson(path.join(worldDir,'genesis-human.json'))
     const notice = await fs.readFile(path.join(worldDir,'genesis-human-LICENSE.txt'),'utf8')
