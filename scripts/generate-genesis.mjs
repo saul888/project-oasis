@@ -3,7 +3,9 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 import * as THREE from 'three'
 
-const out = path.resolve('world-genesis')
+const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
+if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
+const out = path.resolve(folder)
 await fs.mkdir(out, {recursive:true})
 const gltf = {asset:{version:'2.0',generator:'OASIS Genesis v0.2'},scene:0,scenes:[{nodes:[]}],nodes:[],meshes:[],materials:[],accessors:[],bufferViews:[],buffers:[{byteLength:0}],images:[],textures:[],samplers:[{magFilter:9729,minFilter:9987,wrapS:10497,wrapT:10497}]}
 let offset=0
