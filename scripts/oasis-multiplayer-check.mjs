@@ -38,6 +38,25 @@ try {
   alice.send('entityModified',{id:a,p:[1,0,2]})
   await bob.next('onEntityModified',d => d.id === a && d.p?.[0] === 1)
   console.log('PASS two independent sessions and movement synchronization')
+  // The optional resident must exist on both clients and remain server-controlled.
+  if(process.env.OASIS_RESIDENTS==='1'){
+    const npc=alice.snapshot.entities.find(e=>e.id==='oasis-guide-01')
+    assert.ok(npc?.npc && npc.rank===0)
+    assert.ok(bob.snapshot.entities.some(e=>e.id===npc.id))
+    const pose=await bob.next('onEntityModified',d=>d.id===npc.id&&d.m===1)
+    assert.ok(pose.p.every(Number.isFinite))
+    alice.send('entityModified',{id:npc.id,name:'forged NPC'})
+    alice.send('command',{args:['guide','controller']})
+    const reply=await alice.next('onChatAdded',d=>d.fromId===npc.id)
+    assert.match(reply.body,/left stick/)
+    await barrier(alice,5567)
+    console.log('PASS autonomous resident patrol, private guide response')
+  }
+  alice.send('chatAdded',{from:'Ari [NPC]',fromId:'oasis-guide-01',body:'Identity test'})
+  const chat=await bob.next('onChatAdded',d=>d.body==='Identity test')
+  assert.equal(chat.fromId,a)
+  assert.equal(chat.from,'OasisTestA')
+  console.log('PASS authenticated chat identity rejects forged resident sender')
   // Negative tests are scoped to this isolated CI process.
   alice.send('entityModified',{id:a,rank:2})
   alice.send('entityModified',{id:b,name:'unauthorized-change'})
