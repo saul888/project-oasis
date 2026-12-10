@@ -86,7 +86,7 @@ export class ClientEnvironment extends System {
 
   async start() {
     this.buildCSM()
-    this.updateSky()
+    await this.updateSky()
 
     this.world.prefs.on('change', this.onPrefsChange)
     this.world.graphics.on('resize', this.onViewportResize)
@@ -123,6 +123,9 @@ export class ClientEnvironment extends System {
       this.sky.matrixAutoUpdate = false
       this.sky.matrixWorldAutoUpdate = false
       this.sky.visible = false
+      this.sky.frustumCulled = false
+      this.sky.renderOrder = -10000
+      this.sky.material.depthWrite = false
       this.world.stage.scene.add(this.sky)
     }
 
@@ -139,10 +142,20 @@ export class ClientEnvironment extends System {
     const fogColor = isString(node?._fogColor) ? node._fogColor : base.fogColor
 
     const n = ++this.skyN
+    // Set a visible background before any asynchronous asset load.
+    const scene = this.world.stage.scene
+    scene.background = new THREE.Color('#a8c8e5')
+    this.world.graphics.renderer.setClearColor('#a8c8e5', 1)
     let bgTexture
-    if (bgUrl) bgTexture = await this.world.loader.load('texture', bgUrl)
     let hdrTexture
-    if (hdrUrl) hdrTexture = await this.world.loader.load('hdr', hdrUrl)
+    const [bgResult, hdrResult] = await Promise.allSettled([
+      bgUrl ? this.world.loader.load('texture', bgUrl) : null,
+      hdrUrl ? this.world.loader.load('hdr', hdrUrl) : null,
+    ])
+    if (bgResult.status === 'fulfilled') bgTexture = bgResult.value
+    else console.warn('Sky image unavailable; using daylight fallback')
+    if (hdrResult.status === 'fulfilled') hdrTexture = hdrResult.value
+    else console.warn('HDR lighting unavailable; using direct sunlight')
     if (n !== this.skyN) return
 
     if (bgTexture) {
@@ -157,16 +170,17 @@ export class ClientEnvironment extends System {
       this.sky.visible = false
     }
 
-    // A missing background must not produce a black daylight sky in Genesis.
-    const scene = this.world.stage.scene
-    if (!bgTexture && hdrTexture) {
-      hdrTexture.mapping = THREE.EquirectangularReflectionMapping
-      scene.background = hdrTexture
-      scene.backgroundRotation.y = rotationY
-    } else if (!bgTexture) {
+    // Keep the HDR environment for lighting, but never use a potentially dark LDR HDRI as the visible fallback.
+    if (!bgTexture) {
       scene.background = new THREE.Color('#a8c8e5')
+      this.sky.material.map = null
+      this.sky.material.color.set('#a8c8e5')
+      this.sky.material.needsUpdate = true
+      this.sky.visible = true
     } else {
       scene.background = null
+      this.sky.material.color.set(0xffffff)
+      this.sky.material.needsUpdate = true
     }
 
     if (hdrTexture) {
@@ -213,7 +227,9 @@ export class ClientEnvironment extends System {
   }
 
   lateUpdate(delta) {
+    if (!this.sky) return
     this.sky.position.x = this.world.rig.position.x
+    this.sky.position.y = this.world.rig.position.y
     this.sky.position.z = this.world.rig.position.z
     this.sky.matrixWorld.setPosition(this.sky.position)
     // this.sky.matrixWorld.copyPosition(this.world.rig.matrixWorld)
@@ -224,6 +240,7 @@ export class ClientEnvironment extends System {
     if (this.csm) {
       this.csm.updateCascades(options.cascades)
       this.csm.updateShadowMapSize(options.shadowMapSize)
+      if (!this.skyInfo) return
       this.csm.lightDirection = this.skyInfo.sunDirection
       for (const light of this.csm.lights) {
         light.intensity = this.skyInfo.sunIntensity
