@@ -3,7 +3,7 @@ import path from 'path'
 import crypto from 'node:crypto'
 
 export async function seedGenesis({db,assets,worldDir}) {
-  if (process.env.WORLD !== 'world-genesis') return
+  if (!['world-genesis','world-genesis-next'].includes(process.env.WORLD)) return
   if (process.env.ASSETS !== 'local' || (process.env.DB_URI && process.env.DB_URI !== 'local')) {
     throw new Error('Genesis preview requires dedicated local database and assets')
   }
