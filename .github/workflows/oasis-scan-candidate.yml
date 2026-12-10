@@ -1,0 +1,25 @@
+name: OASIS realistic asset candidate
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - scripts/prepare-genesis-scan.mjs
+      - .github/workflows/oasis-scan-candidate.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  asset:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.11.0'
+      - run: node scripts/prepare-genesis-scan.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-scan-candidate
+          path: world-genesis/scan-candidate/
+          retention-days: 7
