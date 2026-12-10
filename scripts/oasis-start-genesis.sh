@@ -12,5 +12,6 @@ if [[ -f world-genesis/db.sqlite ]]; then
 else
   OASIS_PHOTO_TEXTURES=1 node scripts/generate-genesis.mjs
 fi
+node scripts/prepare-genesis-sky.mjs || echo "Photographic sky unavailable; using daylight fallback."
 echo "Starting private Genesis on port 3000. Keep the forwarded port private."
 WORLD=world-genesis npm run dev
