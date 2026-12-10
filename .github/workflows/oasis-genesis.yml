@@ -4,6 +4,7 @@ on:
     branches: [oasis/secure-preview-realism]
     paths:
       - scripts/generate-genesis.mjs
+      - scripts/oasis-start-genesis.sh
       - scripts/prepare-genesis-avatar.py
       - scripts/oasis-genesis-check.mjs
       - scripts/oasis-genesis-browser.mjs
@@ -30,7 +31,7 @@ jobs:
         run: |
           bash scripts/oasis-cloud-setup.sh
           OASIS_PHOTO_TEXTURES=1 node scripts/generate-genesis.mjs
-          python3 scripts/prepare-genesis-avatar.py
+          # Human avatar remains opt-in pending rig correction.
           node --check scripts/oasis-genesis-check.mjs
           npm run build
       - name: Install isolated browser test tooling
