@@ -134,7 +134,7 @@ if (!Number.isFinite(maxUploadMB) || maxUploadMB <= 0 || maxUploadMB > 200) {
   throw new Error('[envs] PUBLIC_MAX_UPLOAD_SIZE must be between 0 and 200 MB')
 }
 fastify.register(multipart, {
-  limits: { fileSize: Math.floor(maxUploadMB * 1024 * 1024), files: 1, parts: 1 },
+  limits: { fileSize: Math.floor(maxUploadMB * 1024 * 1024), files: 1, parts: 2 },
 })
 fastify.register(ws)
 fastify.register(worldNetwork)
