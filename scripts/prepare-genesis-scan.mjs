@@ -2,7 +2,9 @@ import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import path from 'node:path'
 const name='potted_plant_01'
-const out='world-genesis/scan-candidate'
+const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
+if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
+const out=path.join(folder,'scan-candidate')
 const headers={'User-Agent':'ProjectOASIS/0.4 (private development; Powered by Poly Haven)'}
 const max=8*1024*1024
 let remaining=max
