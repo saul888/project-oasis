@@ -56,9 +56,27 @@ def main():
             raise ValueError("External asset URI forbidden")
     if len(model) > 15 * 1024 * 1024:
         raise ValueError("VRM exceeds budget")
+    original_digest = hashlib.sha256(model).hexdigest()
+    # This exact candidate already has metre-scale vertices and world-space inverse
+    # bind matrices, but its mesh node retains a centimetre-scale FBX transform.
+    # Do not apply this repair to arbitrary third-party avatars.
+    if original_digest != "52301ea1913b9137d5bd73ade4c7f7e464195a9d5f07a84f0eda6e05b5a4307e":
+        raise ValueError("Avatar source changed; review before normalizing")
+    nodes = gltf["nodes"]
+    mesh, root = nodes[80], nodes[81]
+    if mesh.get("skin") != 0 or root.get("name") != "Bip01" or 80 not in root.get("children", []):
+        raise ValueError("Unexpected rig layout")
+    root["children"].remove(80)
+    gltf["scenes"][gltf.get("scene",0)]["nodes"].append(80)
+    for key in ("matrix", "translation", "rotation", "scale"):
+        mesh.pop(key, None)
+    new_json = json.dumps(gltf, separators=(",", ":"), ensure_ascii=False).encode()
+    new_json += b" " * ((-len(new_json)) % 4)
+    remainder = model[20+n:]
+    model = struct.pack("<III", 0x46546C67, 2, 20+len(new_json)+len(remainder)) + struct.pack("<II",len(new_json),0x4E4F534A) + new_json + remainder
     OUT.mkdir(exist_ok=True)
     digest = hashlib.sha256(model).hexdigest()
-    info = {"source": SOURCE, "origin": "https://github.com/microsoft/Microsoft-Rocketbox", "license": "MIT", "copyright": "Copyright (c) 2020 Microsoft", "sha256": digest, "bytes":len(model), "bones":len(bones)}
+    info = {"source": SOURCE, "origin": "https://github.com/microsoft/Microsoft-Rocketbox", "license": "MIT", "copyright": "Copyright (c) 2020 Microsoft", "original_sha256":original_digest, "normalization":"remove stale FBX mesh transform; preserve joints and binary data", "sha256": digest, "bytes":len(model), "bones":len(bones)}
     (OUT / "genesis-human.vrm").write_bytes(model)
     (OUT / "genesis-human-LICENSE.txt").write_text(notice, encoding="utf-8")
     (OUT / "genesis-human.json").write_text(json.dumps(info,indent=2)+"\n")
