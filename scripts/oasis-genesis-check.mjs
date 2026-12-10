@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import {readPacket} from '../src/core/packets.js'
-const manifest=JSON.parse(await fs.readFile('world-genesis/genesis-manifest.json','utf8'))
+const manifest=JSON.parse(await fs.readFile((process.env.OASIS_GENESIS_DIR||'world-genesis')+'/genesis-manifest.json','utf8'))
 assert.ok(manifest.model.colliders>=10)
 assert.ok(manifest.model.nodes>=100)
 assert.ok(manifest.model.bytes<=15*1024*1024)
