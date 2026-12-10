@@ -7,6 +7,8 @@ on:
       - src/core/extras/createVRMFactory.js
       - scripts/prepare-genesis-avatar.py
       - scripts/oasis-genesis-browser.mjs
+      - src/core/entities/PlayerLocal.js
+      - src/core/extras/desktopGamepad.js
   workflow_dispatch:
 permissions:
   contents: read
