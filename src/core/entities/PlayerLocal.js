@@ -422,12 +422,6 @@ export class PlayerLocal extends Entity {
 
   fixedUpdate(delta) {
     const xr = this.isXR
-    const pad = pollDesktopGamepad(this.desktopPadIndex)
-    const padJumpPressed = !xr && pad.jump && !this.desktopPadJump
-    const padViewPressed = !xr && pad.view && !this.desktopPadView
-    this.desktopPadIndex = pad.index
-    this.desktopPadJump = pad.jump
-    this.desktopPadView = pad.view
     const freeze = this.data.effect?.freeze
     const anchor = this.getAnchorMatrix()
     const snare = this.data.effect?.snare || 0
@@ -786,6 +780,12 @@ export class PlayerLocal extends Entity {
 
   update(delta) {
     const xr = this.isXR
+    const pad = pollDesktopGamepad(this.desktopPadIndex)
+    const padJumpPressed = !xr && pad.jump && !this.desktopPadJump
+    const padViewPressed = !xr && pad.view && !this.desktopPadView
+    this.desktopPadIndex = pad.index
+    this.desktopPadJump = pad.jump
+    this.desktopPadView = pad.view
     const freeze = this.data.effect?.freeze
     const anchor = this.getAnchorMatrix()
 
