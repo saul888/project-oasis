@@ -1,0 +1,88 @@
+name: OASIS dependency remediation candidate
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths: [.github/workflows/oasis-dependency-review.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.11.0'
+          cache: npm
+      - name: Resolve compatible patches only
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp package-lock.json "$RUNNER_TEMP/oasis-before-lock.json"
+          cp package.json "$RUNNER_TEMP/oasis-before-package.json"
+          npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-before-audit.json" || true
+          npm audit fix --package-lock-only --ignore-scripts --no-fund --no-force --json > "$RUNNER_TEMP/oasis-fix.json" || true
+          cmp package.json "$RUNNER_TEMP/oasis-before-package.json"
+          npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-after-audit.json" || true
+          node --input-type=module - <<'NODE'
+          import fs from 'node:fs'
+          const temp = process.env.RUNNER_TEMP
+          for (const phase of ['before', 'after']) {
+            const r = JSON.parse(fs.readFileSync(temp + '/oasis-' + phase + '-audit.json', 'utf8'))
+            if (!r.metadata?.vulnerabilities) throw new Error('Audit data unavailable: ' + phase)
+            console.log('OASIS_AUDIT_' + phase.toUpperCase() + ' ' + JSON.stringify(r.metadata.vulnerabilities))
+            for (const [name, v] of Object.entries(r.vulnerabilities || {})) {
+              if (['critical','high'].includes(v.severity)) {
+                const via = v.via.map(x => typeof x === 'string' ? x : {id:x.source,title:x.title,url:x.url,range:x.range})
+                console.log('OASIS_ADVISORY_' + phase.toUpperCase() + ' ' + JSON.stringify({name,severity:v.severity,via,fix:v.fixAvailable,nodes:v.nodes}))
+              }
+            }
+          }
+          NODE
+      - name: Build and smoke test candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/oasis-cloud-setup.sh
+          npm run build
+          node build/index.js > "$RUNNER_TEMP/oasis-candidate.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          ready=0
+          for i in $(seq 1 60); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          if [[ "$ready" != 1 ]]; then tail -n 40 "$RUNNER_TEMP/oasis-candidate.log"; exit 1; fi
+          bash scripts/oasis-preview-check.sh
+      - name: Record tested lockfile delta
+        run: |
+          node --input-type=module - <<'NODE'
+          import fs from 'node:fs'
+          import crypto from 'node:crypto'
+          const before = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/oasis-before-lock.json','utf8'))
+          const after = JSON.parse(fs.readFileSync('package-lock.json','utf8'))
+          const keys = new Set([...Object.keys(before.packages),...Object.keys(after.packages)])
+          let count = 0
+          for (const key of keys) {
+            if (JSON.stringify(before.packages[key]) !== JSON.stringify(after.packages[key])) {
+              console.log('OASIS_LOCK_DELTA ' + JSON.stringify([key,after.packages[key] ?? null]))
+              count++
+            }
+          }
+          const canonical = JSON.stringify(Object.entries(after.packages).sort(([a],[b])=>a<b?-1:a>b?1:0))
+          console.log('OASIS_LOCK_COUNT ' + count)
+          console.log('OASIS_LOCK_SHA256 ' + crypto.createHash('sha256').update(canonical).digest('hex'))
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependency-review
+          path: |
+            package-lock.json
+            ${{ runner.temp }}/oasis-before-audit.json
+            ${{ runner.temp }}/oasis-after-audit.json
+          retention-days: 7
