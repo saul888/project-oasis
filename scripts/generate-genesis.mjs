@@ -215,6 +215,74 @@ for(const [x,z] of [[-5,-8],[5,-8],[-5,10],[5,10]]){
 // Perimeter collision boundaries prevent leaving the first scene.
 for(const x of [-18.8,18.8])box('boundary',x,.6,0,.25,1.2,38,stone,true)
 for(const z of [-18.8,18.8])box('boundary',0,.6,z,38,1.2,.25,stone,true)
+// Embed the validated external glTF without duplicating its geometry or textures.
+async function importPlant(){
+  const folder=path.join(out,'scan-candidate')
+  const info=JSON.parse(await fs.readFile(path.join(folder,'manifest.json'),'utf8'))
+  if(info.name!=='potted_plant_01'||info.license!=='CC0'||info.bytes>8*1024*1024)throw Error('Unexpected plant candidate')
+  const verify=async uri=>{
+    if(!/^[a-zA-Z0-9_./-]+$/.test(uri)||uri.startsWith('/')||uri.split('/').includes('..'))throw Error('Unsafe URI')
+    const b=await fs.readFile(path.join(folder,uri))
+    const entry=info.sources.find(s=>new URL(s.url).pathname.endsWith('/'+(uri==='model.gltf'?'potted_plant_01_1k.gltf':path.basename(uri))))
+    if(!entry||b.length!==entry.bytes||crypto.createHash('sha256').update(b).digest('hex')!==entry.sha256)throw Error('Plant asset integrity mismatch: '+uri)
+    return b
+  }
+  const src=JSON.parse(await verify('model.gltf'))
+  if(src.asset?.version!=='2.0'||src.extensionsUsed?.length||src.skins?.length||src.animations?.length||src.buffers.length!==1)throw Error('Unsupported plant asset')
+  const raw=await verify(src.buffers[0].uri)
+  const base=offset
+  append(raw)
+  const views=gltf.bufferViews.length
+  for(const v of src.bufferViews){
+    if(v.buffer!==0||(v.byteOffset||0)+v.byteLength>raw.length)throw Error('Invalid plant buffer view')
+    gltf.bufferViews.push({...v,buffer:0,byteOffset:base+(v.byteOffset||0)})
+  }
+  const accessors=gltf.accessors.length
+  for(const a of src.accessors){
+    if(a.sparse||a.bufferView===undefined)throw Error('Unsupported accessor')
+    gltf.accessors.push({...a,bufferView:a.bufferView+views})
+  }
+  const images=gltf.images.length
+  for(const i of src.images){
+    const bytes=await verify(i.uri)
+    if(i.mimeType!=='image/jpeg'||bytes[0]!==255||bytes[1]!==216)throw Error('Unsupported plant texture')
+    gltf.images.push({name:i.name,mimeType:i.mimeType,bufferView:append(bytes)})
+  }
+  const samplers=gltf.samplers.length;gltf.samplers.push(...src.samplers)
+  const textures=gltf.textures.length
+  for(const t of src.textures)gltf.textures.push({...t,source:t.source+images,sampler:t.sampler+samplers})
+  const materials=gltf.materials.length
+  for(const original of src.materials){
+    const m=structuredClone(original)
+    for(const t of [m.normalTexture,m.occlusionTexture,m.emissiveTexture,m.pbrMetallicRoughness?.baseColorTexture,m.pbrMetallicRoughness?.metallicRoughnessTexture])if(t)t.index+=textures
+    gltf.materials.push(m)
+  }
+  const meshOffset=gltf.meshes.length
+  let triangles=0
+  for(const m of src.meshes){
+    gltf.meshes.push({...m,primitives:m.primitives.map(p=>{
+      if(p.targets||p.extensions||(p.mode??4)!==4||p.indices===undefined)throw Error('Unsupported plant primitive')
+      triangles+=src.accessors[p.indices].count/3
+      return {...p,indices:p.indices+accessors,material:p.material+materials,attributes:Object.fromEntries(Object.entries(p.attributes).map(([k,v])=>[k,v+accessors]))}
+    })})
+  }
+  if(triangles>200000)throw Error('Plant triangle budget exceeded')
+  const placements=[[-3.2,0,-8.2],[3.2,0,-8.2]]
+  for(const [i,pos] of placements.entries()){
+    const nodeOffset=gltf.nodes.length
+    for(const n of src.nodes){
+      gltf.nodes.push({...n,name:'realistic-plant-'+i+'-'+n.name,...(n.mesh!==undefined?{mesh:n.mesh+meshOffset}:{}),...(n.children?{children:n.children.map(k=>k+nodeOffset)}:{}),extras:{castShadow:true,receiveShadow:true}})
+    }
+    const group=gltf.nodes.push({name:'realistic-plant-instance-'+i,translation:pos,children:src.scenes[src.scene||0].nodes.map(k=>k+nodeOffset)})-1
+    gltf.scenes[0].nodes.push(group)
+    // Cheap physical proxy for the pot, not the detailed render mesh.
+    const proxy=geometryMesh('realistic-pot-collider',new THREE.BoxGeometry(.48,.54,.48),earth)
+    const collider=node('realistic-pot-collider-'+i,proxy,[0,.27,0],{node:'collider',convex:false,layer:'environment'})
+    gltf.scenes[0].nodes.push(node('realistic-pot-body-'+i,null,pos,{node:'rigidbody',type:'static'},[collider]))
+  }
+  manifest.scan={...info,triangles,instances:placements.length}
+}
+if(process.env.OASIS_REALISTIC_PLANTS==='1')await importPlant()
 gltf.buffers[0].byteLength=offset
 if(!gltf.images.length){delete gltf.images;delete gltf.textures;delete gltf.samplers}
 const json=Buffer.from(JSON.stringify(gltf))
