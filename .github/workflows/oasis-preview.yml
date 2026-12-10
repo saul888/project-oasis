@@ -53,6 +53,7 @@ jobs:
             exit 1
           fi
           bash scripts/oasis-preview-check.sh
+          node scripts/oasis-multiplayer-check.mjs
       - name: Dependency advisory summary
         if: always()
         run: |
