@@ -157,6 +157,18 @@ export class ClientEnvironment extends System {
       this.sky.visible = false
     }
 
+    // A missing background must not produce a black daylight sky in Genesis.
+    const scene = this.world.stage.scene
+    if (!bgTexture && hdrTexture) {
+      hdrTexture.mapping = THREE.EquirectangularReflectionMapping
+      scene.background = hdrTexture
+      scene.backgroundRotation.y = rotationY
+    } else if (!bgTexture) {
+      scene.background = new THREE.Color('#a8c8e5')
+    } else {
+      scene.background = null
+    }
+
     if (hdrTexture) {
       // hdrTexture.colorSpace = THREE.NoColorSpace
       // hdrTexture.colorSpace = THREE.SRGBColorSpace
