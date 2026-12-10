@@ -52,6 +52,19 @@ const Modes = {
 }
 
 export function createVRMFactory(glb, setupMaterial) {
+  // Preserve parent-space offsets for humanoids with translated armature roots.
+  glb.scene.updateMatrixWorld(true)
+  const hips = glb.userData.vrm.humanoid.getRawBoneNode('hips')
+  const armature = hips?.parent
+  const parentOffset = armature?.getWorldPosition(new THREE.Vector3())
+  // The experimental Rocketbox rig is rooted at hip height, not floor height.
+  const translatedRig = glb.userData.vrm.meta?.metaVersion === '0' &&
+    armature?.name === 'Bip01' && parentOffset && Math.abs(parentOffset.y) > .2
+  if (translatedRig) {
+    // Move the complete raw skeleton into the scene frame without changing its rest world transforms.
+    glb.scene.attach(hips)
+    glb.scene.updateMatrixWorld(true)
+  }
   // we'll update matrix ourselves
   glb.scene.matrixAutoUpdate = false
   glb.scene.matrixWorldAutoUpdate = false
@@ -85,8 +98,12 @@ export function createVRMFactory(glb, setupMaterial) {
   glb.scene.traverse(node => {
     if (node.isSkinnedMesh) {
       node.bindMode = THREE.DetachedBindMode
-      node.bindMatrix.copy(node.matrixWorld)
-      node.bindMatrixInverse.copy(node.bindMatrix).invert()
+      // A glTF skin's bind matrix is supplied by its loader. Preserve it for
+      // the translated rig rather than applying the mesh-parent offset twice.
+      if (!translatedRig) {
+        node.bindMatrix.copy(node.matrixWorld)
+        node.bindMatrixInverse.copy(node.bindMatrix).invert()
+      }
       skinnedMeshes.push(node)
     }
     if (node.isMesh) {
@@ -366,8 +383,8 @@ export function createVRMFactory(glb, setupMaterial) {
           maxAngle = 180,
         } = options
         const bone = findBone(boneName)
-        const parentBone = glb.userData.vrm.humanoid.humanBones[boneName].node.parent
         if (!bone) return console.warn(`aimBone: missing bone (${boneName})`)
+        const parentBone = bone.parent
         if (!parentBone) return console.warn(`aimBone: no parent bone`)
         // get or create smoothed state for this bone
         const boneId = bone.uuid
