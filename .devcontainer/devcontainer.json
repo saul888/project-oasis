@@ -1,0 +1,26 @@
+{
+  "name": "Project OASIS",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "features": {},
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "OASIS private development world",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  },
+  "postCreateCommand": "bash scripts/oasis-cloud-setup.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.formatOnSave": false
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
