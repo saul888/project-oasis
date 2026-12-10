@@ -5,6 +5,8 @@ on:
     paths:
       - .github/workflows/oasis-human-preview.yml
       - src/core/extras/createVRMFactory.js
+      - scripts/prepare-genesis-avatar.py
+      - scripts/oasis-genesis-browser.mjs
   workflow_dispatch:
 permissions:
   contents: read
