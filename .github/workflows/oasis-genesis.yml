@@ -5,6 +5,7 @@ on:
     paths:
       - scripts/generate-genesis.mjs
       - scripts/oasis-genesis-check.mjs
+      - scripts/oasis-genesis-browser.mjs
       - src/server/seedGenesis.js
       - src/server/index.js
       - .github/workflows/oasis-genesis.yml
@@ -27,6 +28,10 @@ jobs:
           OASIS_PHOTO_TEXTURES=1 node scripts/generate-genesis.mjs
           node --check scripts/oasis-genesis-check.mjs
           npm run build
+      - name: Install isolated browser test tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-browser/node_modules/.bin/playwright" install --with-deps chromium
       - name: Start and verify isolated world twice
         shell: bash
         run: |
@@ -43,6 +48,9 @@ jobs:
             done
             if [[ "$ready" != 1 ]]; then tail -n 80 "$RUNNER_TEMP/genesis-$run.log"; exit 1; fi
             if ! node scripts/oasis-genesis-check.mjs; then tail -n 80 "$RUNNER_TEMP/genesis-$run.log"; exit 1; fi
+            if [[ "$run" == 1 ]]; then
+              OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-genesis-browser.mjs
+            fi
             kill "$pid"
             wait "$pid" || true
             trap - EXIT
@@ -55,4 +63,5 @@ jobs:
           path: |
             world-genesis/genesis.glb
             world-genesis/genesis-manifest.json
+            world-genesis/genesis-browser.png
           retention-days: 7
