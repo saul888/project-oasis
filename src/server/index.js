@@ -148,7 +148,7 @@ for (const key in process.env) {
     publicEnvs[key] = value
   }
 }
-if (process.env.WORLD === 'world-genesis') {
+if (['world-genesis','world-genesis-next'].includes(process.env.WORLD)) {
   publicEnvs.PUBLIC_OASIS_GENESIS = '1'
   const skyPath = path.join(worldDir,'genesis-sky.hdr')
   if (await fs.pathExists(skyPath)) {
