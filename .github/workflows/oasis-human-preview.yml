@@ -67,6 +67,8 @@ jobs:
             world-genesis/genesis.glb
             world-genesis/genesis-manifest.json
             world-genesis/genesis-browser.png
+            world-genesis/genesis-walking.png
+            world-genesis/genesis-running.png
             world-genesis/genesis-human.json
             world-genesis/genesis-human.vrm
             world-genesis/genesis-human-LICENSE.txt
