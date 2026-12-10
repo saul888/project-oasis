@@ -26,12 +26,15 @@ async function photoTexture() {
     const response=await fetch('https://api.polyhaven.com/files/concrete_pavers',{headers,signal:AbortSignal.timeout(15000)})
     if(!response.ok)throw Error('metadata HTTP '+response.status)
     const info=await response.json()
-    const spec=info.diff?.['1k']?.jpg
-    if(!spec?.url||new URL(spec.url).hostname!=='dl.polyhaven.org'||new URL(spec.url).protocol!=='https:'||!Number.isFinite(spec.size)||spec.size>4000000)throw Error('unexpected asset metadata')
+    const channel=Object.keys(info).find(k=>/^(diff|diffuse|albedo|base_?color|color)$/i.test(k))
+    const formats=info[channel]?.['1k']
+    const spec=formats?.jpg||formats?.jpeg
+    if(!spec)throw Error('No 1k diffuse JPEG; available channels: '+Object.keys(info).join(',')+'; formats: '+Object.keys(formats||{}).join(','))
+    if(!spec?.url||new URL(spec.url).hostname!=='dl.polyhaven.org'||new URL(spec.url).protocol!=='https:'||!Number.isFinite(Number(spec.size))||Number(spec.size)>4000000)throw Error('unexpected asset metadata')
     const r=await fetch(spec.url,{headers,signal:AbortSignal.timeout(20000),redirect:'error'})
     if(!r.ok)throw Error('texture HTTP '+r.status)
     const bytes=Buffer.from(await r.arrayBuffer())
-    if(bytes.length!==spec.size||bytes.length>4000000||bytes[0]!==255||bytes[1]!==216)throw Error('invalid texture')
+    if(bytes.length!==Number(spec.size)||bytes.length>4000000||bytes[0]!==255||bytes[1]!==216)throw Error('invalid texture')
     if(spec.md5&&crypto.createHash('md5').update(bytes).digest('hex')!==spec.md5.toLowerCase())throw Error('checksum mismatch')
     const view=append(bytes)
     gltf.images.push({bufferView:view,mimeType:'image/jpeg',name:'Concrete Pavers'})
