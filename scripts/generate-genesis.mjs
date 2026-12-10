@@ -19,14 +19,14 @@ function append(bytes,target) {
   return id
 }
 const manifest={version:1,license:'Original OASIS geometry; optional Poly Haven assets CC0',assets:[],notes:[]}
-async function photoTexture() {
+async function photoTexture(asset,kind='diff') {
   // Optional source; CI verifies downloaded content, or generates the same geometry without it.
   const headers={'User-Agent':'ProjectOASIS/0.1 (Genesis development prototype)'}
   try {
-    const response=await fetch('https://api.polyhaven.com/files/concrete_pavers',{headers,signal:AbortSignal.timeout(15000)})
+    const response=await fetch('https://api.polyhaven.com/files/'+asset,{headers,signal:AbortSignal.timeout(15000)})
     if(!response.ok)throw Error('metadata HTTP '+response.status)
     const info=await response.json()
-    const channel=Object.keys(info).find(k=>/^(diff|diffuse|albedo|base_?color|color)$/i.test(k))
+    const channel=Object.keys(info).find(k=>kind==='diff'?/^(diff|diffuse|albedo|base_?color|color)$/i.test(k):/^(nor_gl|normal_gl|normal_opengl)$/i.test(k))
     const formats=info[channel]?.['1k']
     const spec=formats?.jpg||formats?.jpeg
     if(!spec)throw Error('No 1k diffuse JPEG; available channels: '+Object.keys(info).join(',')+'; formats: '+Object.keys(formats||{}).join(','))
@@ -37,32 +37,37 @@ async function photoTexture() {
     if(bytes.length!==Number(spec.size)||bytes.length>4000000||bytes[0]!==255||bytes[1]!==216)throw Error('invalid texture')
     if(spec.md5&&crypto.createHash('md5').update(bytes).digest('hex')!==spec.md5.toLowerCase())throw Error('checksum mismatch')
     const view=append(bytes)
-    gltf.images.push({bufferView:view,mimeType:'image/jpeg',name:'Concrete Pavers'})
+    gltf.images.push({bufferView:view,mimeType:'image/jpeg',name:asset+' '+kind})
     gltf.textures.push({sampler:0,source:0})
-    manifest.assets.push({name:'Concrete Pavers',source:'https://polyhaven.com/a/concrete_pavers',url:spec.url,license:'CC0',sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length})
-    return 0
+    manifest.assets.push({name:'Concrete Pavers',source:'https://polyhaven.com/a/'+asset,url:spec.url,license:'CC0',sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length})
+    return gltf.textures.length-1
   } catch(e) {
-    manifest.notes.push('Photo texture unavailable: '+e.message)
+    manifest.notes.push(asset+' '+kind+' unavailable: '+e.message)
     return null
   }
 }
-const tex=process.env.OASIS_PHOTO_TEXTURES==='1'?await photoTexture():null
-function mat(name,color,roughness,metallic=0,texture=null){
+const photo=process.env.OASIS_PHOTO_TEXTURES==='1'
+const tex=photo?await photoTexture('concrete_pavers'):null
+const pavingNormal=photo?await photoTexture('concrete_pavers','normal'):null
+const stoneTex=photo?await photoTexture('plaster_stone_wall_01'):null
+const stoneNormal=photo?await photoTexture('plaster_stone_wall_01','normal'):null
+const barkTex=photo?await photoTexture('tree_bark_03'):null
+function mat(name,color,roughness,metallic=0,texture=null,normal=null){
   const c=new THREE.Color(color)
   const pbr={baseColorFactor:[c.r,c.g,c.b,1],roughnessFactor:roughness,metallicFactor:metallic}
   if(texture!==null){pbr.baseColorFactor=[1,1,1,1];pbr.baseColorTexture={index:texture}}
-  gltf.materials.push({name,pbrMetallicRoughness:pbr})
+  gltf.materials.push({name,pbrMetallicRoughness:pbr,...(normal!==null?{normalTexture:{index:normal,scale:.7}}:{})})
   return gltf.materials.length-1
 }
-const paving=mat('Concrete pavers',0xaaa297,.92,0,tex)
-const stone=mat('Warm limestone',0xc3b7a4,.82)
+const paving=mat('Concrete pavers',0xaaa297,.92,0,tex,pavingNormal)
+const stone=mat('Warm limestone',0xc3b7a4,.82,0,stoneTex,stoneNormal)
 const mortar=mat('Dark stone joints',0x55534d,.95)
 const frame=mat('Anodized dark bronze',0x444944,.34,.8)
 const glass=mat('Reflective architectural glazing',0x617b82,.13,.65)
 const timber=mat('Oiled timber',0x856449,.58)
 const earth=mat('Planting soil',0x44382b,.98)
 const leaf=[0x4d693b,0x657d42,0x395a35].map((c,i)=>mat('Foliage '+i,c,.94))
-const bark=mat('Tree bark',0x675746,.9)
+const bark=mat('Tree bark',0x675746,.9,0,barkTex)
 const white=mat('Light plaster',0xe3ded0,.8)
 const meshes=new Map()
 function geometryMesh(key,geo,m,uvScale=[1,1]){
@@ -111,7 +116,7 @@ for(let i=-17;i<=17;i+=2){
   box('paving-joint-z',0,.003,i,36,.004,.025,mortar)
 }
 // Original courtyard architecture: two facades, human-scale bays, recessed glazing.
-box('north-building',0,3.5,-15,26,7,5,stone,true)
+box('north-building',0,3.5,-15,26,7,5,stone,true,[13,3.5])
 box('north-roof-cap',0,7.05,-15,26.3,.18,5.3,white)
 for(let x=-11;x<=11;x+=2.2){
   for(const y of [1.7,4.8]){
@@ -120,7 +125,7 @@ for(let x=-11;x<=11;x+=2.2){
     box('mullion',x,y,-12.27,.045,2.4,.045,frame)
   }
 }
-box('west-building',-15,2.75,0,5,5.5,22,stone,true)
+box('west-building',-15,2.75,0,5,5.5,22,stone,true,[11,2.75])
 for(let z=-9;z<=9;z+=2.25){
   box('west-window-frame',-12.43,2.6,z,.16,2.9,1.9,frame)
   box('west-window',-12.32,2.6,z,.065,2.75,1.75,glass)
