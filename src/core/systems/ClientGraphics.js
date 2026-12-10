@@ -66,57 +66,62 @@ export class ClientGraphics extends System {
     this.maxAnisotropy = this.renderer.capabilities.getMaxAnisotropy()
     THREE.Texture.DEFAULT_ANISOTROPY = this.maxAnisotropy
     this.usePostprocessing = this.world.prefs.postprocessing
+    // Direct-render fallback on devices without floating-point color buffers.
+    this.supportsHDR = this.renderer.extensions.has('EXT_color_buffer_float')
+    this.usePostprocessing = this.usePostprocessing && this.supportsHDR
     const context = this.renderer.getContext()
     const maxMultisampling = context.getParameter(context.MAX_SAMPLES)
-    this.composer = new EffectComposer(this.renderer, {
-      frameBufferType: THREE.HalfFloatType,
-      // multisampling: Math.min(8, maxMultisampling),
-    })
-    this.renderPass = new RenderPass(this.world.stage.scene, this.world.camera)
-    this.composer.addPass(this.renderPass)
-    this.aoPass = new N8AOPostPass(this.world.stage.scene, this.world.camera, this.width, this.height)
-    this.aoPass.enabled = this.world.settings.ao && this.world.prefs.ao
-    // we can't use this as it traverses the scene, but half our objects are in the octree
-    this.aoPass.autoDetectTransparency = false
-    // full res is pretty expensive
-    this.aoPass.configuration.halfRes = true
-    // look 1:
-    // this.aoPass.configuration.aoRadius = 0.2
-    // this.aoPass.configuration.distanceFalloff = 1
-    // this.aoPass.configuration.intensity = 2
-    // look 2:
-    // this.aoPass.configuration.aoRadius = 0.5
-    // this.aoPass.configuration.distanceFalloff = 1
-    // this.aoPass.configuration.intensity = 2
-    // look 3:
-    // this.aoPass.configuration.screenSpaceRadius = true
-    // this.aoPass.configuration.aoRadius = 32
-    // this.aoPass.configuration.distanceFalloff = 1
-    // this.aoPass.configuration.intensity = 2
-    // look 4:
-    this.aoPass.configuration.screenSpaceRadius = true
-    this.aoPass.configuration.aoRadius = 64
-    this.aoPass.configuration.distanceFalloff = 0.3
-    this.aoPass.configuration.intensity = 1
-    this.composer.addPass(this.aoPass)
-    this.bloom = new BloomEffect({
-      blendFunction: BlendFunction.ADD,
-      mipmapBlur: true,
-      luminanceThreshold: 1,
-      luminanceSmoothing: 0.3,
-      intensity: 0.5,
-      radius: 0.8,
-    })
-    this.bloomEnabled = this.world.prefs.bloom
-    this.smaa = new SMAAEffect({
-      preset: SMAAPreset.ULTRA,
-    })
-    this.tonemapping = new ToneMappingEffect({
-      mode: ToneMappingMode.ACES_FILMIC,
-    })
-    this.effectPass = new EffectPass(this.world.camera)
-    this.updatePostProcessingEffects()
-    this.composer.addPass(this.effectPass)
+    if (this.supportsHDR) {
+      this.composer = new EffectComposer(this.renderer, {
+        frameBufferType: THREE.HalfFloatType,
+        // multisampling: Math.min(8, maxMultisampling),
+      })
+      this.renderPass = new RenderPass(this.world.stage.scene, this.world.camera)
+      this.composer.addPass(this.renderPass)
+      this.aoPass = new N8AOPostPass(this.world.stage.scene, this.world.camera, this.width, this.height)
+      this.aoPass.enabled = this.world.settings.ao && this.world.prefs.ao
+      // we can't use this as it traverses the scene, but half our objects are in the octree
+      this.aoPass.autoDetectTransparency = false
+      // full res is pretty expensive
+      this.aoPass.configuration.halfRes = true
+      // look 1:
+      // this.aoPass.configuration.aoRadius = 0.2
+      // this.aoPass.configuration.distanceFalloff = 1
+      // this.aoPass.configuration.intensity = 2
+      // look 2:
+      // this.aoPass.configuration.aoRadius = 0.5
+      // this.aoPass.configuration.distanceFalloff = 1
+      // this.aoPass.configuration.intensity = 2
+      // look 3:
+      // this.aoPass.configuration.screenSpaceRadius = true
+      // this.aoPass.configuration.aoRadius = 32
+      // this.aoPass.configuration.distanceFalloff = 1
+      // this.aoPass.configuration.intensity = 2
+      // look 4:
+      this.aoPass.configuration.screenSpaceRadius = true
+      this.aoPass.configuration.aoRadius = 64
+      this.aoPass.configuration.distanceFalloff = 0.3
+      this.aoPass.configuration.intensity = 1
+      this.composer.addPass(this.aoPass)
+      this.bloom = new BloomEffect({
+        blendFunction: BlendFunction.ADD,
+        mipmapBlur: true,
+        luminanceThreshold: 1,
+        luminanceSmoothing: 0.3,
+        intensity: 0.5,
+        radius: 0.8,
+      })
+      this.bloomEnabled = this.world.prefs.bloom
+      this.smaa = new SMAAEffect({
+        preset: SMAAPreset.ULTRA,
+      })
+      this.tonemapping = new ToneMappingEffect({
+        mode: ToneMappingMode.ACES_FILMIC,
+      })
+      this.effectPass = new EffectPass(this.world.camera)
+      this.updatePostProcessingEffects()
+      this.composer.addPass(this.effectPass)
+    }
     this.world.prefs.on('change', this.onPrefsChange)
     this.resizer = new ResizeObserver(() => {
       this.resize(this.viewport.offsetWidth, this.viewport.offsetHeight)
@@ -141,15 +146,17 @@ export class ClientGraphics extends System {
     this.world.camera.aspect = this.aspect
     this.world.camera.updateProjectionMatrix()
     this.renderer.setSize(this.width, this.height)
-    this.composer.setSize(this.width, this.height)
+    this.composer?.setSize(this.width, this.height)
     this.emit('resize')
     this.render()
   }
 
   render() {
-    if (this.renderer.xr.isPresenting || !this.usePostprocessing) {
+    if (this.renderer.xr.isPresenting || !this.usePostprocessing || !this.composer) {
+      this.renderer.toneMapping = THREE.ACESFilmicToneMapping
       this.renderer.render(this.world.stage.scene, this.world.camera)
     } else {
+      this.renderer.toneMapping = THREE.NoToneMapping
       this.composer.render()
     }
     if (this.xrDimensionsNeeded) {
@@ -177,7 +184,7 @@ export class ClientGraphics extends System {
     }
     // postprocessing
     if (changes.postprocessing) {
-      this.usePostprocessing = changes.postprocessing.value
+      this.usePostprocessing = changes.postprocessing.value && this.supportsHDR
     }
     // bloom
     if (changes.bloom) {
@@ -185,7 +192,7 @@ export class ClientGraphics extends System {
       this.updatePostProcessingEffects()
     }
     // ao
-    if (changes.ao) {
+    if (changes.ao && this.aoPass) {
       this.aoPass.enabled = changes.ao.value && this.world.settings.ao
     }
   }
@@ -241,6 +248,7 @@ export class ClientGraphics extends System {
   }
 
   updatePostProcessingEffects() {
+    if (!this.effectPass) return
     const effects = []
     if (this.bloomEnabled) {
       effects.push(this.bloom)
