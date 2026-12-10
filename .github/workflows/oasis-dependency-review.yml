@@ -1,4 +1,4 @@
-name: OASIS dependency remediation candidate
+name: OASIS targeted static server upgrade
 on:
   push:
     branches: [oasis/secure-preview-realism]
@@ -16,15 +16,21 @@ jobs:
         with:
           node-version: '22.11.0'
           cache: npm
-      - name: Resolve compatible patches only
+      - name: Evaluate targeted static plugin upgrade
         shell: bash
         run: |
           set -euo pipefail
           cp package-lock.json "$RUNNER_TEMP/oasis-before-lock.json"
           cp package.json "$RUNNER_TEMP/oasis-before-package.json"
           npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-before-audit.json" || true
-          npm audit fix --package-lock-only --ignore-scripts --no-fund --no-force --json > "$RUNNER_TEMP/oasis-fix.json" || true
-          cmp package.json "$RUNNER_TEMP/oasis-before-package.json"
+          npm install @fastify/static@11.0.0 --save-exact --package-lock-only --ignore-scripts --no-fund
+          node --input-type=module - <<'NODE'
+          import fs from 'node:fs'
+          import assert from 'node:assert/strict'
+          const expected = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/oasis-before-package.json','utf8'))
+          expected.dependencies['@fastify/static'] = '11.0.0'
+          assert.deepEqual(JSON.parse(fs.readFileSync('package.json','utf8')),expected)
+          NODE
           npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-after-audit.json" || true
           node --input-type=module - <<'NODE'
           import fs from 'node:fs'
@@ -34,7 +40,7 @@ jobs:
             if (!r.metadata?.vulnerabilities) throw new Error('Audit data unavailable: ' + phase)
             console.log('OASIS_AUDIT_' + phase.toUpperCase() + ' ' + JSON.stringify(r.metadata.vulnerabilities))
             for (const [name, v] of Object.entries(r.vulnerabilities || {})) {
-              if (['critical','high'].includes(v.severity)) {
+              if (true) {
                 const via = v.via.map(x => typeof x === 'string' ? x : {id:x.source,title:x.title,url:x.url,range:x.range})
                 console.log('OASIS_ADVISORY_' + phase.toUpperCase() + ' ' + JSON.stringify({name,severity:v.severity,via,fix:v.fixAvailable,nodes:v.nodes}))
               }
@@ -58,6 +64,11 @@ jobs:
           done
           if [[ "$ready" != 1 ]]; then tail -n 40 "$RUNNER_TEMP/oasis-candidate.log"; exit 1; fi
           bash scripts/oasis-preview-check.sh
+          node scripts/oasis-multiplayer-check.mjs
+          curl -fsS --max-time 10 http://127.0.0.1:3000/ > "$RUNNER_TEMP/oasis-index.html"
+          curl -fsS --max-time 10 http://127.0.0.1:3000/assets/avatar.vrm > "$RUNNER_TEMP/oasis-avatar.vrm"
+          test -s "$RUNNER_TEMP/oasis-avatar.vrm"
+          echo 'PASS root page and built-in avatar asset'
       - name: Record tested lockfile delta
         run: |
           node --input-type=module - <<'NODE'
@@ -82,6 +93,7 @@ jobs:
         with:
           name: dependency-review
           path: |
+            package.json
             package-lock.json
             ${{ runner.temp }}/oasis-before-audit.json
             ${{ runner.temp }}/oasis-after-audit.json
