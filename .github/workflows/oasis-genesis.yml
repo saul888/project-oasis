@@ -4,6 +4,7 @@ on:
     branches: [oasis/secure-preview-realism]
     paths:
       - scripts/generate-genesis.mjs
+      - scripts/prepare-genesis-avatar.py
       - scripts/oasis-genesis-check.mjs
       - scripts/oasis-genesis-browser.mjs
       - src/server/seedGenesis.js
@@ -29,6 +30,7 @@ jobs:
         run: |
           bash scripts/oasis-cloud-setup.sh
           OASIS_PHOTO_TEXTURES=1 node scripts/generate-genesis.mjs
+          python3 scripts/prepare-genesis-avatar.py
           node --check scripts/oasis-genesis-check.mjs
           npm run build
       - name: Install isolated browser test tooling
@@ -67,4 +69,7 @@ jobs:
             world-genesis/genesis.glb
             world-genesis/genesis-manifest.json
             world-genesis/genesis-browser.png
+            world-genesis/genesis-human.json
+            world-genesis/genesis-human.vrm
+            world-genesis/genesis-human-LICENSE.txt
           retention-days: 7
