@@ -414,6 +414,7 @@ export class ServerNetwork extends System {
     // visitors cannot kick anyone
     if (socket.player.data.rank <= player.data.rank) return
     const tSocket = this.sockets.get(playerId)
+    if (!tSocket) return
     tSocket.send('kick', 'moderation')
     tSocket.disconnect()
   }
@@ -441,7 +442,9 @@ export class ServerNetwork extends System {
     if (!socket.player.isBuilder()) {
       return console.error('player attempted to modify blueprint without builder permission')
     }
+    if (!data || typeof data.id !== 'string') return
     const blueprint = this.world.blueprints.get(data.id)
+    if (!blueprint) return
     // if new version is greater than current version, allow it
     if (data.version > blueprint.version) {
       this.world.blueprints.modify(data)
@@ -458,6 +461,7 @@ export class ServerNetwork extends System {
     if (!socket.player.isBuilder()) {
       return console.error('player attempted to add entity without builder permission')
     }
+    if (!data || data.type !== 'app' || typeof data.id !== 'string' || this.world.entities.get(data.id)) return
     const entity = this.world.entities.add(data)
     this.send('entityAdded', data, socket.id)
     if (entity.isApp) this.dirtyApps.add(entity.data.id)
@@ -560,14 +564,17 @@ export class ServerNetwork extends System {
   }
 
   onPlayerTeleport = (socket, data) => {
+    if (!socket.player.isBuilder() || !data) return
     this.sendTo(data.networkId, 'playerTeleport', data)
   }
 
   onPlayerPush = (socket, data) => {
+    if (!socket.player.isBuilder() || !data) return
     this.sendTo(data.networkId, 'playerPush', data)
   }
 
   onPlayerSessionAvatar = (socket, data) => {
+    if (!socket.player.isBuilder() || !data) return
     this.sendTo(data.networkId, 'playerSessionAvatar', data.avatar)
   }
 
