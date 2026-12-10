@@ -229,7 +229,7 @@ export class ServerNetwork extends System {
           const { userId } = await readJWT(authToken)
           user = await this.db('users').where('id', userId).first()
         } catch (err) {
-          console.error('failed to read authToken:', authToken)
+          console.error('failed to read authentication token')
         }
       }
       if (!user) {
@@ -398,7 +398,7 @@ export class ServerNetwork extends System {
     if (!socket.player.isAdmin()) return
     const { playerId, rank } = data
     if (!playerId) return
-    if (!isNumber(rank)) return
+    if (![Ranks.VISITOR, Ranks.BUILDER, Ranks.ADMIN].includes(rank)) return
     const player = this.world.entities.get(playerId)
     if (!player || !player.isPlayer) return
     player.modify({ rank })
@@ -464,8 +464,21 @@ export class ServerNetwork extends System {
   }
 
   onEntityModified = async (socket, data) => {
+    if (!data || typeof data !== 'object' || typeof data.id !== 'string') return
     const entity = this.world.entities.get(data.id)
-    if (!entity) return console.error('onEntityModified: no entity found', data)
+    if (!entity) return
+    // A client may update its own movement/profile, never its rank or another player.
+    if (entity.isPlayer) {
+      if (entity.data.id !== socket.player.data.id) return
+      const allowed = new Set(['id', 'p', 'q', 'm', 'a', 'g', 'e', 'ef', 't', 'name', 'avatar', 'sessionAvatar'])
+      if (Object.keys(data).some(key => !allowed.has(key))) return
+    } else if (entity.isApp) {
+      if (!socket.player.isBuilder()) return
+      const allowed = new Set(['id', 'blueprint', 'uploader', 'mover', 'position', 'quaternion', 'scale', 'pinned', 'state'])
+      if (Object.keys(data).some(key => !allowed.has(key))) return
+    } else {
+      return
+    }
     entity.modify(data)
     this.send('entityModified', data, socket.id)
     if (entity.isApp) {
@@ -499,14 +512,18 @@ export class ServerNetwork extends System {
   onEntityRemoved = (socket, id) => {
     if (!socket.player.isBuilder()) return console.error('player attempted to remove entity without builder permission')
     const entity = this.world.entities.get(id)
+    if (!entity?.isApp) return
     this.world.entities.remove(id)
     this.send('entityRemoved', id, socket.id)
-    if (entity.isApp) this.dirtyApps.add(id)
+    this.dirtyApps.add(id)
   }
 
   onSettingsModified = (socket, data) => {
     if (!socket.player.isBuilder())
       return console.error('player attempted to modify settings without builder permission')
+    const allowed = new Set(['title', 'desc', 'image', 'avatar', 'customAvatars', 'voice', 'rank', 'playerLimit', 'ao'])
+    if (!data || !allowed.has(data.key)) return
+    if (data.key === 'rank' && (!socket.player.isAdmin() || ![Ranks.VISITOR, Ranks.BUILDER].includes(data.value))) return
     this.world.settings.set(data.key, data.value)
     this.send('settingsModified', data, socket.id)
   }
