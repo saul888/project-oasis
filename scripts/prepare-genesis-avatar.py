@@ -3,6 +3,7 @@ import hashlib
 import io
 import json
 import pathlib
+import os
 import struct
 import urllib.request
 import urllib.parse
@@ -10,7 +11,9 @@ import zipfile
 
 SOURCE = "https://shapeweld.com/media/vrm/rocketbox-male-adult-01/rocketbox-male-adult-01.zip?v=20261124"
 LIMIT = 24 * 1024 * 1024
-OUT = pathlib.Path("world-genesis")
+OUT = pathlib.Path(os.environ.get("OASIS_GENESIS_DIR", "world-genesis"))
+if str(OUT) not in ("world-genesis", "world-genesis-next"):
+    raise ValueError("Unexpected Genesis directory")
 
 def main():
     if (OUT / "db.sqlite").exists():
