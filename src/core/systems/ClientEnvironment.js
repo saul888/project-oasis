@@ -171,7 +171,12 @@ export class ClientEnvironment extends System {
     }
 
     // Keep the HDR environment for lighting, but never use a potentially dark LDR HDRI as the visible fallback.
-    if (!bgTexture) {
+    if (hdrTexture && globalThis.env?.PUBLIC_OASIS_PHOTO_SKY === hdrUrl && !bgTexture) {
+      hdrTexture.mapping = THREE.EquirectangularReflectionMapping
+      scene.background = hdrTexture
+      scene.backgroundRotation.y = rotationY
+      this.sky.visible = false
+    } else if (!bgTexture) {
       scene.background = new THREE.Color('#a8c8e5')
       this.sky.material.map = null
       this.sky.material.color.set('#a8c8e5')
