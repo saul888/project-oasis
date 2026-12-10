@@ -18,6 +18,7 @@ import { assets } from './assets'
 import { collections } from './collections'
 import { cleaner } from './cleaner'
 import { readJWT } from '../core/utils-server'
+import { seedGenesis } from './seedGenesis'
 
 const rootDir = path.join(__dirname, '../')
 const worldDir = path.join(rootDir, process.env.WORLD)
@@ -74,6 +75,7 @@ await collections.init({ rootDir, worldDir })
 
 // init db
 const db = await getDB({ worldDir })
+await seedGenesis({ db, assets, worldDir })
 
 // init cleaner
 await cleaner.init({ db })
