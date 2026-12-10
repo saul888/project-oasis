@@ -1,0 +1,71 @@
+name: OASIS experimental humanoid
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - .github/workflows/oasis-human-preview.yml
+      - src/core/extras/createVRMFactory.js
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  genesis:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.11.0'
+          cache: npm
+      - name: Generate scene
+        run: |
+          bash scripts/oasis-cloud-setup.sh
+          OASIS_PHOTO_TEXTURES=1 node scripts/generate-genesis.mjs
+          python3 scripts/prepare-genesis-avatar.py
+          node --check scripts/oasis-genesis-check.mjs
+          npm run build
+      - name: Install isolated browser test tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Start and verify isolated world twice
+        shell: bash
+        run: |
+          set -euo pipefail
+          for run in 1 2; do
+            if [[ "$run" == 1 ]]; then
+              setsid env OASIS_EXPERIMENTAL_HUMAN=1 bash scripts/oasis-start-genesis.sh > "$RUNNER_TEMP/genesis-$run.log" 2>&1 &
+            else
+              setsid env WORLD=world-genesis node build/index.js > "$RUNNER_TEMP/genesis-$run.log" 2>&1 &
+            fi
+            pid=$!
+            trap 'kill -- -"$pid" 2>/dev/null || true' EXIT
+            ready=0
+            for i in $(seq 1 60); do
+              if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 2
+            done
+            if [[ "$ready" != 1 ]]; then tail -n 80 "$RUNNER_TEMP/genesis-$run.log"; exit 1; fi
+            if ! node scripts/oasis-genesis-check.mjs; then tail -n 80 "$RUNNER_TEMP/genesis-$run.log"; exit 1; fi
+            if [[ "$run" == 1 ]]; then
+              OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-genesis-browser.mjs
+            fi
+            kill -- -"$pid"
+            wait "$pid" || true
+            trap - EXIT
+          done
+          echo 'PASS restart preserves seeded scene'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: genesis-human-candidate
+          path: |
+            world-genesis/genesis.glb
+            world-genesis/genesis-manifest.json
+            world-genesis/genesis-browser.png
+            world-genesis/genesis-human.json
+            world-genesis/genesis-human.vrm
+            world-genesis/genesis-human-LICENSE.txt
+          retention-days: 7
