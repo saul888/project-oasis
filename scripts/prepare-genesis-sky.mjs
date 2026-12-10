@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
-const folder='world-genesis'
+const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
+if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
 const asset='kloppenheim_03_puresky'
 const dest=folder+'/genesis-sky.hdr'
 const manifest=folder+'/genesis-sky.json'
