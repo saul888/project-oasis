@@ -4,6 +4,10 @@ on:
     branches: [oasis/secure-preview-realism]
     paths:
       - experiments/realworld/**
+      - experiments/reality-engine/resident-worker.mjs
+      - experiments/reality-engine/adaptive-task.mjs
+      - experiments/reality-engine/object-discovery.mjs
+      - src/core/extras/realityTaskService.js
       - scripts/prepare-reality-lab.mjs
       - scripts/oasis-start-reality-lab.sh
       - scripts/oasis-start-reality-session.sh
@@ -59,4 +63,5 @@ jobs:
           path: |
             world-reality-lab/capture.json
             world-reality-lab/reality-session.png
+            world-reality-lab/reality-task.png
           retention-days: 7
