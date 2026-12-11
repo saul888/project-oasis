@@ -46,8 +46,12 @@ try {
    session=net.connectReality({
      onCorrection:p=>camera.setPosition(...p),
      onPlayers:list=>{peers=list},
-     onStatus:message=>status.textContent=message
+     onStatus:message=>status.textContent=message,
+     onGuide:message=>document.getElementById('answer').textContent=message
    })
+   document.getElementById('guide').hidden=false
+   document.getElementById('human-credit').hidden=false
+   document.getElementById('guide').onsubmit=e=>{e.preventDefault();const input=document.getElementById('question');session.ask(input.value);input.value='';canvas.focus()}
    document.getElementById('reset').onclick=()=>location.reload()
  }
  const markers=new Map()
@@ -98,7 +102,7 @@ try {
    }
  }
  const keys=new Set(),dead=v=>Math.abs(v||0)<.18?0:v
- addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}})
+ addEventListener('keydown',e=>{if(e.target?.matches?.('input,textarea,select,[contenteditable=true]'))return;if(['KeyW','KeyA','KeyS','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}})
  addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear())
  let drag=false
  canvas.addEventListener('pointerdown',e=>{drag=true;canvas.setPointerCapture(e.pointerId);canvas.focus()})
@@ -110,7 +114,7 @@ try {
  let frames=0,windowStart=performance.now(),fps=0
  app.on('update',dt=>{
   dt=Math.min(dt,.1)
-  const p=document.hasFocus()&&!document.hidden?Array.from(navigator.getGamepads?.()||[]).find(p=>p?.connected&&p.mapping==='standard'):null
+  const p=document.hasFocus()&&!document.hidden&&!document.activeElement?.matches('input,textarea,select,[contenteditable=true]')?Array.from(navigator.getGamepads?.()||[]).find(p=>p?.connected&&p.mapping==='standard'):null
   const x=(keys.has('KeyD')?1:0)-(keys.has('KeyA')?1:0)+dead(p?.axes[0])
   const z=(keys.has('KeyS')?1:0)-(keys.has('KeyW')?1:0)+dead(p?.axes[1])
   const y=(keys.has('KeyE')?1:0)-(keys.has('KeyQ')?1:0)
