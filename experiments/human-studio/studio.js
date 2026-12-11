@@ -18,9 +18,7 @@ try{
  }
  const response=await fetch('./human.json');if(!response.ok)throw Error('Human metadata unavailable')
  const meta=await response.json(),boneNames=meta.bones
- const asset=new pc.Asset('Human','container',{url:'./human.glb'})
- app.assets.add(asset)
- await new Promise((resolve,reject)=>{asset.ready(resolve);asset.once('error',reject);app.assets.load(asset)})
+ const asset=await new Promise((resolve,reject)=>app.assets.loadFromUrl('./human.glb','container',(err,a)=>err?reject(err):resolve(a)))
  const entity=asset.resource.instantiateRenderEntity({castShadows:false,receiveShadows:false});app.root.addChild(entity)
  const head=entity.findByName(boneNames.head),feet=[entity.findByName(boneNames.leftFoot),entity.findByName(boneNames.rightFoot)].filter(Boolean)
  if(!head||!feet.length)throw Error('Missing avatar calibration bones')
