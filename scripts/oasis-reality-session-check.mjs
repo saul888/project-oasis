@@ -107,4 +107,40 @@ try{
  const forbidden=await fetch('http://127.0.0.1:3000/reality/db.sqlite')
  assert.equal(forbidden.status,404)
  console.log('PASS disconnect cleanup and private database not served')
+ // Connect a hall visitor while the browser is still in the apartment.
+ const hallPeer=new WebSocket('ws://127.0.0.1:3000/ws?zone=hall')
+ hallPeer.binaryType='arraybuffer'
+ const hallMessages=[]
+ hallPeer.addEventListener('message',e=>hallMessages.push(readPacket(Buffer.from(e.data))))
+ async function hallNext(method,check=()=>true){
+   for(let i=0;i<400;i++){const n=hallMessages.findIndex(([m,d])=>m===method&&check(d));if(n>=0)return hallMessages.splice(n,1)[0][1];await sleep(25)}
+   throw Error('Missing hall '+method)
+ }
+ try{
+   const hs=await hallNext('onSnapshot')
+   assert.equal(hs.zone,'hall')
+   assert.deepEqual(hs.entities.map(e=>e.id),[hs.id])
+   assert.ok(!(await page.evaluate(id=>window.__realityLab.session().peers.some(p=>p.id===id),hs.id)))
+   hallPeer.send(writePacket('entityModified',{id:hs.id,p:[1,4.5,10.8]}))
+   hallPeer.send(writePacket('ping',912))
+   await hallNext('onPong',d=>d===912)
+   assert.ok(!(await page.evaluate(id=>window.__realityLab.session().peers.some(p=>p.id===id),hs.id)))
+   console.log('PASS hall snapshot and movement isolated from apartment')
+   await page.locator('#destination').click()
+   await page.waitForFunction(()=>window.__realityLab?.destination==='hall'&&window.__realityLab.session()?.connected,undefined,{timeout:180000})
+   const visitor=await page.evaluate(()=>window.__realityLab.session())
+   assert.equal(visitor.zone,'hall')
+   assert.ok(visitor.peers.some(p=>p.id===hs.id))
+   assert.ok(!visitor.peers.some(p=>p.id==='reality-guide-01'||p.id===self.id))
+   await hallNext('onEntityAdded',d=>d.id===visitor.id)
+   await sleep(200)
+   hallPeer.send(writePacket('entityModified',{id:hs.id,p:[1,4.5,10.6]}))
+   await page.waitForFunction(id=>window.__realityLab.session().peers.some(p=>p.id===id&&Math.abs(p.position[2]-10.6)<.001),hs.id,{timeout:60000})
+   console.log('PASS browser travels to hall and synchronizes with hall visitor')
+   await page.locator('#destination').click()
+   await page.waitForFunction(()=>window.__realityLab?.destination==='apartment'&&window.__realityLab.session()?.connected,undefined,{timeout:180000})
+   assert.ok(!(await page.evaluate(id=>window.__realityLab.session().peers.some(p=>p.id===id),hs.id)))
+   await hallNext('onEntityRemoved',d=>d===visitor.id)
+   console.log('PASS return to apartment removes hall presence')
+ }finally{hallPeer.close()}
 }finally{peer?.close();await browser.close()}
