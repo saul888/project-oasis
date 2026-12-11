@@ -15,3 +15,33 @@ export function validRealityMotion(previous,next,elapsed){
   // 3 m/s sprint plus tolerance for tick/network jitter, capped to prevent long-idle teleports.
   return Math.hypot(...next.map((v,i)=>v-previous[i]))<=.2+4*Math.min(elapsed,.5)
 }
+
+export function createRealityCollision(doc){
+  if(doc?.version!==1||doc.step!==.25||JSON.stringify(doc.origin)!=='[-5,-2,-5]'||JSON.stringify(doc.dims)!=='[40,20,56]'||!Array.isArray(doc.occupied)||doc.occupied.length>44800||!doc.occupied.every(v=>Number.isInteger(v)&&v>=0&&v<44800))throw Error('Invalid captured collision proxy')
+  const cells=new Set(doc.occupied)
+  const hit=p=>{
+    if(!validRealityPosition(p))return true
+    // Conservative camera sphere. Boundaries are checked for its centre.
+    for(const offset of [[0,0,0],[.16,0,0],[-.16,0,0],[0,.16,0],[0,-.16,0],[0,0,.16],[0,0,-.16]]){
+      const a=p.map((v,i)=>Math.floor((v+offset[i]-doc.origin[i])/doc.step))
+      if(a.some((v,i)=>v<0||v>=doc.dims[i]))continue
+      if(cells.has((a[0]*doc.dims[1]+a[1])*doc.dims[2]+a[2]))return true
+    }
+    return false
+  }
+  const clear=(from,to)=>{
+    if(!validRealityPosition(from)||!validRealityPosition(to))return false
+    const count=Math.max(1,Math.ceil(Math.hypot(...to.map((v,i)=>v-from[i]))/.08))
+    for(let i=0;i<=count;i++)if(hit(from.map((v,j)=>v+(to[j]-v)*i/count)))return false
+    return true
+  }
+  const slide=(from,to)=>{
+    const out=from.slice()
+    for(const axis of [0,2,1]){
+      const next=out.slice();next[axis]=boundRealityPosition(to)[axis]
+      if(clear(out,next))out[axis]=next[axis]
+    }
+    return out
+  }
+  return {hit,clear,slide,count:cells.size}
+}
