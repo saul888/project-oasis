@@ -9,6 +9,10 @@ on:
       - scripts/generate-genesis.mjs
       - scripts/oasis-genesis-check.mjs
       - scripts/oasis-genesis-browser.mjs
+      - scripts/prepare-genesis-sky.mjs
+      - scripts/oasis-photo-sun-check.mjs
+      - src/core/extras/photoSun.js
+      - src/core/systems/ClientEnvironment.js
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,6 +24,7 @@ jobs:
       OASIS_GENESIS_DIR: world-genesis-next
       OASIS_RESIDENTS: '1'
       OASIS_REALISTIC_ARCHITECTURE: '1'
+      OASIS_SUNNY_SKY: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,6 +56,7 @@ jobs:
             sleep 2
           done
           test "$ready" = 1
+          node scripts/oasis-photo-sun-check.mjs
           node scripts/oasis-gamepad-check.mjs
           node scripts/oasis-genesis-check.mjs
           node scripts/oasis-multiplayer-check.mjs
