@@ -1,4 +1,5 @@
 import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
+import { REALITY_GUIDE, GUIDE_NAME, realityResident, guidePose, answerRealityGuide } from '../extras/realityResident'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
 import fs from 'node:fs/promises'
@@ -84,6 +85,15 @@ export class ServerNetwork extends System {
       this.oasisResidentStart = this.getTime()
       this.oasisResidentNext = this.oasisResidentStart
     }
+    if (process.env.WORLD === REALITY_WORLD) {
+      const data=realityResident()
+      if(!this.realityCollision.hit(data.position)){
+        data.avatar='asset://avatar.vrm'
+        this.realityGuide=this.world.entities.add(data,false)
+        this.realityGuideStart=this.getTime()
+        this.realityGuideNext=this.realityGuideStart
+      }
+    }
     // watch settings changes
     this.world.settings.on('change', this.saveSettings)
     // queue first save
@@ -95,6 +105,15 @@ export class ServerNetwork extends System {
   preFixedUpdate() {
     this.flush()
     const now = this.getTime()
+    if (this.realityGuide && now>=this.realityGuideNext){
+      this.realityGuideNext=now+.2
+      const p=guidePose(now-this.realityGuideStart,this.realityCollision)
+      if(p&&this.realityCollision.clear(this.realityGuide.data.position,p)){
+        const pose={id:REALITY_GUIDE,p}
+        this.realityGuide.modify(pose)
+        this.send('entityModified',pose)
+      }
+    }
     if (this.oasisResident && now >= this.oasisResidentNext) {
       this.oasisResidentNext = now + 0.2
       const pose = residentPose(now - this.oasisResidentStart)
@@ -131,7 +150,7 @@ export class ServerNetwork extends System {
   }
 
   enqueue(socket, method, data) {
-    if (process.env.WORLD === REALITY_WORLD && !['onEntityModified','onPing'].includes(method)) return
+    if (process.env.WORLD === REALITY_WORLD && !['onEntityModified','onPing','onCommand'].includes(method)) return
     this.queue.push([socket, method, data])
   }
 
@@ -348,6 +367,16 @@ export class ServerNetwork extends System {
   onCommand = async (socket, data) => {
     const { args } = data || {}
     if (!Array.isArray(args) || !args.length || args.length > 30 || args.some(a=>typeof a!=='string'||a.length>180)) return
+    if (process.env.WORLD === REALITY_WORLD){
+      if(args[0]!=='guide'||!this.realityGuide)return
+      const now=this.getTime()
+      if(now-(socket.realityGuideLast??-Infinity)<2)return
+      socket.realityGuideLast=now
+      const result=answerRealityGuide(args.slice(1).join(' '),socket.realityGuideContext)
+      socket.realityGuideContext={topic:result.topic}
+      socket.send('chatAdded',{id:uuid(),from:GUIDE_NAME,fromId:REALITY_GUIDE,body:result.body,createdAt:new Date().toISOString()})
+      return
+    }
     if (args[0] === 'guide' && this.oasisResident) {
       const now = this.getTime()
       if (now - (socket.oasisGuideLast ?? -Infinity) < 2) return
