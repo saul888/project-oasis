@@ -1,3 +1,4 @@
+import { RealityTaskService } from '../extras/realityTaskService'
 import { HALL_SHA, HALL_SPAWN, validZone, validZoneMotion } from '../extras/realityZones'
 import { findWalkingSpawn, bodyClear } from '../extras/realityWalk'
 import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
@@ -62,6 +63,7 @@ export class ServerNetwork extends System {
       console.log('REALITY_WALK_SPAWN '+JSON.stringify(spawn))
       const hall=await fs.readFile('world-reality-lab/hall.json','utf8').then(JSON.parse).catch(()=>null)
       this.realityHallEnabled=hall?.sha256===HALL_SHA
+      this.realityTasks=new RealityTaskService(this.db)
     }
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
@@ -399,7 +401,18 @@ export class ServerNetwork extends System {
     const { args } = data || {}
     if (!Array.isArray(args) || !args.length || args.length > 30 || args.some(a=>typeof a!=='string'||a.length>180)) return
     if (process.env.WORLD === REALITY_WORLD){
-      if(args[0]!=='guide'||!this.realityGuide||socket.realityZone!=='apartment')return
+      if(!this.realityGuide||socket.realityZone!=='apartment')return
+      if(args[0]==='task'){
+        const now=this.getTime()
+        if(now-(socket.realityTaskLast??-Infinity)<2)return
+        socket.realityTaskLast=now
+        const evidence=await this.realityTasks.run(socket.id,args.slice(1).join(' '))
+        if(socket.closed||this.sockets.get(socket.id)!==socket)return
+        const body=evidence.error||('Research chamber: '+(evidence.result.success?'validated placement':'declined — '+evidence.result.reason)+'. '+evidence.result.probes+' calibration probes; '+evidence.result.replans+' replans. Saved experience records: '+evidence.experienceCount+'.')
+        socket.send('chatAdded',{id:uuid(),from:GUIDE_NAME,fromId:REALITY_GUIDE,body,taskEvidence:evidence,createdAt:new Date().toISOString()})
+        return
+      }
+      if(args[0]!=='guide')return
       const now=this.getTime()
       if(now-(socket.realityGuideLast??-Infinity)<2)return
       socket.realityGuideLast=now
