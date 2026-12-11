@@ -82,7 +82,8 @@ try{
  const unchanged=await page.evaluate(()=>window.__realityLab.position())
  assert.ok(Math.hypot(...unchanged.map((v,i)=>v-spawn[i]))<.001)
  console.log('PASS server rejects out-of-bounds and forged movement')
- await page.locator('canvas').click()
+ await page.locator('canvas').click({position:{x:600,y:180}})
+ assert.equal(await page.evaluate(()=>document.activeElement.id),'scene')
  await page.keyboard.down('KeyW')
  try{await next('onEntityModified',d=>d.id===self.id&&Math.hypot(...d.p.map((v,i)=>v-spawn[i]))>.1)}
  finally{await page.keyboard.up('KeyW')}
