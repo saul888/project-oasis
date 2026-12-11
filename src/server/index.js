@@ -18,6 +18,7 @@ import { assets } from './assets'
 import { collections } from './collections'
 import { cleaner } from './cleaner'
 import { readJWT } from '../core/utils-server'
+import { REALITY_WORLD } from '../core/extras/realitySpace'
 import { seedGenesis } from './seedGenesis'
 
 const rootDir = path.join(__dirname, '../')
@@ -97,6 +98,7 @@ await world.init({
 fastify.register(cors)
 fastify.register(compress)
 fastify.get('/', async (req, reply) => {
+  if (process.env.WORLD === REALITY_WORLD) return reply.redirect('/reality/?session=1')
   const title = world.settings.title || 'World'
   const desc = world.settings.desc || ''
   const image = world.resolveURL(world.settings.image?.url) || ''
@@ -143,7 +145,27 @@ if (!Number.isFinite(maxUploadMB) || maxUploadMB <= 0 || maxUploadMB > 200) {
 fastify.register(multipart, {
   limits: { fileSize: Math.floor(maxUploadMB * 1024 * 1024), files: 1, parts: 2 },
 })
-fastify.register(ws)
+if (process.env.WORLD === REALITY_WORLD) {
+  // Do not expose the world directory, database, or arbitrary paths.
+  const allowedFiles = {
+    '': ['index.html','text/html; charset=utf-8'],
+    'viewer.js': ['viewer.js','text/javascript; charset=utf-8'],
+    'engine/playcanvas.mjs': ['engine/playcanvas.mjs','text/javascript; charset=utf-8'],
+    'engine/LICENSE': ['engine/LICENSE','text/plain; charset=utf-8'],
+    'session.js': ['session.js','text/javascript; charset=utf-8'],
+    'apartment.sog': ['apartment.sog','application/octet-stream'],
+    'capture.json': ['capture.json','application/json'],
+  }
+  for (const [route,[file,type]] of Object.entries(allowedFiles)) {
+    const source = path.join(rootDir,'world-reality-lab',file)
+    fastify.get('/reality/'+route, async (req,reply)=>{
+      const stat=await fs.stat(source).catch(()=>null)
+      if(!stat?.isFile()) return reply.code(404).send()
+      return reply.type(type).send(fs.createReadStream(source))
+    })
+  }
+}
+fastify.register(ws, process.env.WORLD===REALITY_WORLD?{options:{maxPayload:8192}}:{})
 fastify.register(worldNetwork)
 
 const publicEnvs = {}
