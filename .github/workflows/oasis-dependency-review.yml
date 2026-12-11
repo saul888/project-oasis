@@ -1,4 +1,4 @@
-name: OASIS targeted static server upgrade
+name: OASIS zero-advisory dependency candidate
 on:
   push:
     branches: [oasis/secure-preview-realism]
@@ -25,12 +25,14 @@ jobs:
           npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-before-audit.json" || true
           npm pkg set engines.node=22.24.0
           npm install @fastify/static@11.0.0 --save-exact --package-lock-only --ignore-scripts --no-fund
+          npm install esbuild@0.28.2 --save-dev --save-exact --package-lock-only --ignore-scripts --no-fund
           node --input-type=module - <<'NODE'
           import fs from 'node:fs'
           import assert from 'node:assert/strict'
           const expected = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/oasis-before-package.json','utf8'))
           expected.dependencies['@fastify/static'] = '11.0.0'
           expected.engines.node = '22.24.0'
+          expected.devDependencies.esbuild = '0.28.2'
           assert.deepEqual(JSON.parse(fs.readFileSync('package.json','utf8')),expected)
           NODE
           npm audit --omit=dev --json > "$RUNNER_TEMP/oasis-after-audit.json" || true
@@ -57,7 +59,7 @@ jobs:
           npm run build
           node build/index.js > "$RUNNER_TEMP/oasis-candidate.log" 2>&1 &
           pid=$!
-          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          trap 'kill "$pid" 2>/dev/null || true; tail -n 100 "$RUNNER_TEMP/oasis-candidate.log"' EXIT
           ready=0
           for i in $(seq 1 60); do
             if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
@@ -67,11 +69,14 @@ jobs:
           if [[ "$ready" != 1 ]]; then tail -n 40 "$RUNNER_TEMP/oasis-candidate.log"; exit 1; fi
           bash scripts/oasis-preview-check.sh
           node scripts/oasis-multiplayer-check.mjs
+          echo 'CHECK root HTML'
           curl -fsS --max-time 10 http://127.0.0.1:3000/ > "$RUNNER_TEMP/oasis-index.html"
+          echo 'CHECK avatar asset'
           curl -fsS --max-time 10 http://127.0.0.1:3000/assets/avatar.vrm > "$RUNNER_TEMP/oasis-avatar.vrm"
           test -s "$RUNNER_TEMP/oasis-avatar.vrm"
           echo 'PASS root page and built-in avatar asset'
       - name: Record tested lockfile delta
+        if: always()
         run: |
           node --input-type=module - <<'NODE'
           import fs from 'node:fs'
