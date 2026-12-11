@@ -20,5 +20,6 @@ with zipfile.ZipFile(sys.argv[1]) as z:
 PY
 rm -rf "$tools_dir"
 trap - EXIT
+if [[ "${OASIS_PREPARE_ONLY:-0}" == 1 ]]; then exit 0; fi
 echo "Reality Lab: keep forwarded port 3000 private. Original worlds are not touched."
 exec python3 -m http.server 3000 --bind 0.0.0.0 --directory "$out"
