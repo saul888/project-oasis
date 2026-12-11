@@ -43,7 +43,11 @@ try {
    if(grid.captureSha256!==manifest.sha256)throw Error('Capture collision mismatch')
    collision=net.createRealityCollision(grid)
    boneNames=rig.bones
-   if(params.get('mode')==='walk')walker=net.createWalker(collision,net.REALITY_SPAWN)
+   const spawn=net.findWalkingSpawn(collision,net.REALITY_SPAWN)
+   if(!spawn)throw Error('No body-clear spawn')
+   eye=spawn.slice();camera.setPosition(...spawn);camera.lookAt(0,spawn[1],0)
+   const angles=camera.getEulerAngles();yaw=angles.y;pitch=angles.x
+   if(params.get('mode')==='walk')walker=net.createWalker(collision,spawn)
    autoQuality=params.get('auto')!=='0'&&!!walker
    human=await new Promise((resolve,reject)=>app.assets.loadFromUrl('./human.glb','container',(err,a)=>err?reject(err):resolve(a)))
    session=net.connectReality({
