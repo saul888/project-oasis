@@ -10,7 +10,7 @@ const human=await fs.readFile(path.join(folder,'genesis-human.json'),'utf8').the
 const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
 const failures=[]
 try {
-  const page=await browser.newPage({viewport:{width:1280,height:720}})
+  const page=await browser.newPage({viewport:{width:960,height:540}})
   await page.addInitScript(()=>{
     window.__oasisTestPad={index:0,connected:false,mapping:'standard',axes:[0,0,0,0],buttons:Array.from({length:17},()=>({pressed:false,value:0}))}
     Object.defineProperty(navigator,'getGamepads',{configurable:true,value:()=>[window.__oasisTestPad]})
@@ -46,7 +46,7 @@ try {
   let shot, metrics
   for(let attempt=0;attempt<12;attempt++){
     await page.waitForTimeout(2500)
-    shot=await page.screenshot({path:path.join(folder,'genesis-browser.png')})
+    shot=await page.screenshot({timeout:90000,path:path.join(folder,'genesis-browser.png')})
     metrics=await page.evaluate(async data=>{
     const im=new Image(); im.src='data:image/png;base64,'+data; await im.decode()
     const c=document.createElement('canvas');c.width=im.width;c.height=im.height
@@ -72,7 +72,7 @@ try {
   console.log('PASS visible daylight and nonblank scene '+JSON.stringify(metrics))
   if(!human){
     assert.ok(playerId,'Missing browser snapshot')
-    await page.locator('canvas').first().click({position:{x:640,y:360}})
+    await page.locator('canvas').first().click({position:{x:480,y:270}})
     const from=movements.length
     await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.axes[1]=-1})
     try{
@@ -86,14 +86,15 @@ try {
   if(human){
     console.log('PASS human VRM downloaded in browser')
     assert.ok(playerId,'Missing authenticated browser snapshot')
-    await page.locator('canvas').first().click({position:{x:640,y:360}})
+    await page.locator('canvas').first().click({position:{x:480,y:270}})
     // Drive the actual game's controls, not a fabricated movement packet.
     const start=movements.length
     await page.keyboard.down('KeyW')
     try{
       await page.waitForTimeout(1800)
-      await page.screenshot({path:path.join(folder,'genesis-walking.png')})
+      // A slow software renderer must not extend the held-key duration.
     }finally{await page.keyboard.up('KeyW')}
+    await page.screenshot({timeout:90000,path:path.join(folder,'genesis-after-walk.png')})
     await page.waitForTimeout(600)
     const walk=movements.slice(start)
     assert.ok(walk.some(m=>m.mode===1),'Walk mode not observed')
@@ -106,12 +107,13 @@ try {
     await page.keyboard.down('KeyW')
     try{
       await page.waitForTimeout(1600)
-      await page.screenshot({path:path.join(folder,'genesis-running.png')})
+      // Capture evidence only after releasing the input.
     }finally{
       await page.keyboard.up('KeyW')
       await page.keyboard.up('ShiftLeft')
     }
     for(let i=0;i<20&&!movements.slice(runStart).some(m=>m.mode===0);i++)await page.waitForTimeout(500)
+    await page.screenshot({timeout:90000,path:path.join(folder,'genesis-after-run.png')})
     const run=movements.slice(runStart)
     assert.ok(run.some(m=>m.mode===2),'Run mode not observed')
     assert.ok(run.some(m=>m.mode===0),'Idle mode not restored')
