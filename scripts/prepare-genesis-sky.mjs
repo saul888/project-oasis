@@ -2,7 +2,7 @@ import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
 if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
-const asset='kloppenheim_03_puresky'
+const asset=process.env.OASIS_SUNNY_SKY==='1'?'kloofendal_43d_clear_puresky':'kloppenheim_03_puresky'
 const dest=folder+'/genesis-sky.hdr'
 const manifest=folder+'/genesis-sky.json'
 const max=8*1024*1024
@@ -10,7 +10,7 @@ await fs.mkdir(folder,{recursive:true})
 try{
   const existing=await fs.readFile(dest)
   const info=JSON.parse(await fs.readFile(manifest,'utf8'))
-  if(existing.length<=max&&info.sha256===crypto.createHash('sha256').update(existing).digest('hex')){
+  if(info.source==='https://polyhaven.com/a/'+asset&&existing.length<=max&&info.sha256===crypto.createHash('sha256').update(existing).digest('hex')){
     console.log('PASS cached photographic sky');process.exit(0)
   }
 }catch{}
