@@ -1,6 +1,7 @@
-import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion } from '../extras/realitySpace'
+import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
+import fs from 'node:fs/promises'
 import { writePacket } from '../packets'
 import { Socket } from '../Socket'
 import { uuid } from '../utils'
@@ -45,7 +46,14 @@ export class ServerNetwork extends System {
     // get spawn
     const spawnRow = await this.db('config').where('key', 'spawn').first()
     this.spawn = JSON.parse(spawnRow?.value || defaultSpawn)
-    if (process.env.WORLD === REALITY_WORLD) this.spawn = {position:REALITY_SPAWN.slice(),quaternion:[0,0,0,1]}
+    if (process.env.WORLD === REALITY_WORLD) {
+      this.spawn = {position:REALITY_SPAWN.slice(),quaternion:[0,0,0,1]}
+      const grid=JSON.parse(await fs.readFile('world-reality-lab/collision.json','utf8'))
+      const capture=JSON.parse(await fs.readFile('world-reality-lab/capture.json','utf8'))
+      if(grid.captureSha256!==capture.sha256)throw Error('Collision capture mismatch')
+      this.realityCollision=createRealityCollision(grid)
+      if(this.realityCollision.hit(REALITY_SPAWN))throw Error('Captured spawn obstructed')
+    }
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
     for (const blueprint of blueprints) {
@@ -513,7 +521,7 @@ export class ServerNetwork extends System {
       const elapsed=now-(socket.realityMotionTime??now-.1)
       if(elapsed<.05)return
       socket.realityMotionTime=now
-      if(!validRealityMotion(entity.data.position,data.p,elapsed)){
+      if(!validRealityMotion(entity.data.position,data.p,elapsed)||!this.realityCollision.clear(entity.data.position,data.p)){
         socket.send('entityModified',{id:data.id,p:entity.data.position})
         return
       }
