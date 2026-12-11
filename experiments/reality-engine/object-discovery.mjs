@@ -27,7 +27,7 @@ function heightAt(o,x,z){
 export function makeDiscoveryScene(seed,index=1){
  const random=rng(seed+Math.imul(index,2654435761))
  const base=generateTask(seed,index),color=()=>Array.from({length:3},()=>35+Math.floor(random()*200))
- const primary=body(shapes[index%3],base.pick,base.radius,color())
+ const primary=body(shapes[index%3],base.pick,shapes[index%3]==='sphere'?.20:Math.max(.23,base.radius),color())
  const goal={shape:'ring',q:base.place.slice(),center:worldPose(base.place),radius:.20,color:color()}
  const obstacle={shape:'sphere',center:base.obstacles[0]?.center||[0,1.8,-.5],radius:.30,color:color()}
  // All shapes are candidates. The natural-language instruction selects one.
@@ -36,7 +36,7 @@ export function makeDiscoveryScene(seed,index=1){
   const offset=Math.floor(random()*poses.length)
   let found=null
   for(let i=0;i<poses.length;i++){
-   const q=poses[(offset+i)%poses.length],o=body(shape,q,.24,color())
+   const q=poses[(offset+i)%poses.length],o=body(shape,q,shape==='sphere'?.20:.26,color())
    if([goal,obstacle,...cargo].every(other=>separated(o,other))&&clearPose(q,[{center:obstacle.center,radius:obstacle.radius}],o.radius)){found=o;break}
   }
   if(!found)return null
