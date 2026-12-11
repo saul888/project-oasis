@@ -1,7 +1,7 @@
 import {readPacket,writePacket} from '../../src/core/packets.js'
 import {boundRealityPosition,validRealityPosition,REALITY_SPAWN,createRealityCollision} from '../../src/core/extras/realitySpace.js'
 export {boundRealityPosition,REALITY_SPAWN,createRealityCollision}
-export function connectReality({onCorrection,onPlayers,onStatus}){
+export function connectReality({onCorrection,onPlayers,onStatus,onGuide}){
  const peers=new Map()
  let id=null,lastSend=0,closed=false
  const url=new URL('/ws',location.href)
@@ -22,7 +22,8 @@ export function connectReality({onCorrection,onPlayers,onStatus}){
    const self=data.entities?.find(p=>p.id===id)
    if(self&&validRealityPosition(self.position))onCorrection(self.position)
    onStatus('Connected to private multiplayer realm');emit()
-  }else if(method==='onEntityAdded'){add(data);emit()}
+  }else if(method==='onChatAdded'&&data?.fromId==='reality-guide-01'){onGuide?.(String(data.body).slice(0,500))}
+  else if(method==='onEntityAdded'){add(data);emit()}
   else if(method==='onEntityModified'&&validRealityPosition(data?.p)){
    if(data.id===id)onCorrection(data.p)
    else if(peers.has(data.id)){peers.get(data.id).position=data.p.slice();emit()}
@@ -32,6 +33,7 @@ export function connectReality({onCorrection,onPlayers,onStatus}){
  ws.addEventListener('close',()=>{closed=true;id=null;peers.clear();emit();onStatus('Disconnected — reload to reconnect')})
  return {
   send(p){const now=performance.now();if(closed||!id||ws.readyState!==WebSocket.OPEN||now-lastSend<100||ws.bufferedAmount>8192||!validRealityPosition(p))return;lastSend=now;ws.send(writePacket('entityModified',{id,p}))},
+  ask(question){if(id&&ws.readyState===WebSocket.OPEN&&typeof question==='string'&&question.trim()&&question.length<=180)ws.send(writePacket('command',{args:['guide',question.trim()]}))},
   close(){ws.close()},
   state(){return {connected:!!id,id,peers:[...peers.values()].map(p=>({...p,position:p.position.slice()}))}}
  }
