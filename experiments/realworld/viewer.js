@@ -111,7 +111,7 @@ try {
   const label=document.getElementById('workbench-status'),focus=document.getElementById('workbench-focus')
   label.hidden=false;label.textContent='Shared workbench v'+state.version+(state.completed?' · placement committed.':' · ready.')+' Non-solid research objects.'
   if(!state.anchor){label.textContent+=' No calibrated preview location.';focus.hidden=true;workbenchRoot=null;return}
-  workbenchRoot=new pc.Entity('Shared research workbench');app.root.addChild(workbenchRoot);workbenchRoot.setPosition(...state.anchor);workbenchRoot.setLocalScale(.20,.20,.20)
+  workbenchRoot=new pc.Entity('Shared research workbench');app.root.addChild(workbenchRoot);workbenchRoot.setPosition(...state.anchor);workbenchRoot.setLocalScale(.12,.12,.12)
   function mesh(type,position,scale,color){
    const material=new pc.StandardMaterial();material.diffuse=new pc.Color(...color.map(x=>x/255));material.emissive=new pc.Color(...color.map(x=>x/510));material.update();workbenchMaterials.push(material)
    const e=new pc.Entity('Workbench '+type);e.addComponent('render',{type,material,castShadows:false,receiveShadows:false});workbenchRoot.addChild(e);e.setLocalPosition(...position);e.setLocalScale(...scale);return e
@@ -120,7 +120,7 @@ try {
   for(const o of state.cargo){const r=o.radius,extent=o.shape==='cube'?2*r/Math.sqrt(3):o.shape==='cylinder'?2*r/Math.sqrt(2):2*r;mesh(o.shape==='cube'?'box':o.shape,o.center,[extent,extent,extent],o.color)}
   mesh('sphere',state.obstacle.center,Array(3).fill(2*state.obstacle.radius),[190,132,70])
   mesh('cylinder',state.goal.center,[.46,.05,.46],[45,240,145])
-  focus.hidden=false;focus.onclick=()=>{camera.lookAt(state.anchor[0],state.anchor[1]+.35,state.anchor[2]);const a=camera.getEulerAngles();yaw=a.y;pitch=a.x;canvas.focus()}
+  focus.hidden=false;focus.onclick=()=>{camera.lookAt(state.anchor[0],state.anchor[1]+.25,state.anchor[2]);const a=camera.getEulerAngles();yaw=a.y;pitch=a.x;canvas.focus()}
  }
  let net=null,walker=null,eye=camera.getPosition().toArray(),third=false,viewWas=false,autoQuality=false,slowWindows=0,fastWindows=0
  const avatars=new Map()
