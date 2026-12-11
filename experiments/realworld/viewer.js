@@ -102,6 +102,26 @@ try {
  splat.addComponent('gsplat',{asset})
  app.root.addChild(splat)
  let session=null, peers=[],collision=null,human=null,boneNames=null
+ let workbenchState=null,workbenchRoot=null,workbenchMaterials=[]
+ function renderWorkbench(state){
+  if(!state||!Number.isSafeInteger(state.version)||!Array.isArray(state.cargo)||state.cargo.length!==3||state.version<(workbenchState?.version||0))return
+  if(workbenchRoot)workbenchRoot.destroy()
+  workbenchMaterials.forEach(m=>m.destroy());workbenchMaterials=[]
+  workbenchState=state
+  const label=document.getElementById('workbench-status'),focus=document.getElementById('workbench-focus')
+  label.hidden=false;label.textContent='Shared workbench v'+state.version+(state.completed?' · placement committed.':' · ready.')+' Non-solid research objects.'
+  if(!state.anchor){label.textContent+=' No calibrated preview location.';focus.hidden=true;workbenchRoot=null;return}
+  workbenchRoot=new pc.Entity('Shared research workbench');app.root.addChild(workbenchRoot);workbenchRoot.setPosition(...state.anchor);workbenchRoot.setLocalScale(.20,.20,.20)
+  function mesh(type,position,scale,color){
+   const material=new pc.StandardMaterial();material.diffuse=new pc.Color(...color.map(x=>x/255));material.emissive=new pc.Color(...color.map(x=>x/510));material.update();workbenchMaterials.push(material)
+   const e=new pc.Entity('Workbench '+type);e.addComponent('render',{type,material,castShadows:false,receiveShadows:false});workbenchRoot.addChild(e);e.setLocalPosition(...position);e.setLocalScale(...scale);return e
+  }
+  mesh('box',[0,-.08,0],[6.3,.12,6.3],[45,72,96])
+  for(const o of state.cargo){const r=o.radius,extent=o.shape==='cube'?2*r/Math.sqrt(3):o.shape==='cylinder'?2*r/Math.sqrt(2):2*r;mesh(o.shape==='cube'?'box':o.shape,o.center,[extent,extent,extent],o.color)}
+  mesh('sphere',state.obstacle.center,Array(3).fill(2*state.obstacle.radius),[190,132,70])
+  mesh('cylinder',state.goal.center,[.46,.05,.46],[45,240,145])
+  focus.hidden=false;focus.onclick=()=>{camera.lookAt(state.anchor[0],state.anchor[1]+.35,state.anchor[2]);const a=camera.getEulerAngles();yaw=a.y;pitch=a.x;canvas.focus()}
+ }
  let net=null,walker=null,eye=camera.getPosition().toArray(),third=false,viewWas=false,autoQuality=false,slowWindows=0,fastWindows=0
  const avatars=new Map()
  const lit=new pc.Entity('Avatar lighting')
@@ -134,7 +154,8 @@ try {
      onPlayers:list=>{peers=list},
      onStatus:message=>status.textContent=message,
      onGuide:message=>document.getElementById('answer').textContent=message,
-     onTask:receiveTask
+     onTask:receiveTask,
+     onWorkbench:renderWorkbench
    })
    leaveSession=()=>session.close()
    document.getElementById('guide').hidden=destination==='hall'
@@ -168,6 +189,7 @@ try {
      const input=document.getElementById('question'),q=input.value.trim()
      if(!q)return
      input.value='';canvas.focus()
+     if(/^workbench:\s*/i.test(q)){taskButton.hidden=true;taskTrace=null;document.getElementById('answer').textContent=session.workbench(q.replace(/^workbench:\s*/i,''))?'Ari is checking the research chamber…':'Task unavailable while disconnected.';return}
      if(/^task:\s*/i.test(q)){taskButton.hidden=true;taskTrace=null;document.getElementById('answer').textContent=session.task(q.replace(/^task:\s*/i,''))?'Ari is checking the research chamber…':'Task unavailable while disconnected.';return}
      if(!localAI){session.ask(q);return}
      busy=true
@@ -273,7 +295,7 @@ try {
   if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now;if(autoQuality){slowWindows=fps<24?slowWindows+1:0;fastWindows=fps>50?fastWindows+1:0;const next=net.graphicsScale(ratio,fps,slowWindows,fastWindows);if(next!==ratio){ratio=next;resize();slowWindows=fastWindows=0}}}
  })
  if(!session)status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),destination,detail:lowDetail?'low':'high',walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),destination,detail:lowDetail?'low':'high',walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,workbench:()=>workbenchState?{version:workbenchState.version,completed:workbenchState.completed,cargo:workbenchState.cargo,goal:workbenchState.goal,rendered:workbenchRoot?.children.length||0}:null,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
