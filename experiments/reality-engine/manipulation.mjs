@@ -137,7 +137,7 @@ export function generateTask(seed,index){
  const path=directPath(pick,place)
  for(const q of path.slice(1,-1)){
   const center=joints(q)[2],candidate={center,radius:.30}
-  if([HOME,pick,place].every(p=>clearPose(p,[candidate],radius))){task.obstacles.push(candidate);break}
+  if(clearPose(HOME,[candidate],0)&&[pick,place].every(p=>clearPose(p,[candidate],radius))){task.obstacles.push(candidate);break}
  }
  return task
 }
