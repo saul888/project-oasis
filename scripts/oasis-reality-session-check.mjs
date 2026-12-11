@@ -27,7 +27,7 @@ try{
  await page.waitForFunction(()=>window.__realityLab.avatars().some(a=>a.id==='reality-guide-01'&&a.joints>=6&&a.enabled),{},{timeout:60000})
  console.log('PASS real skinned guide model instantiated with six animation joints')
  await page.locator('#question').fill('How do I use a gamepad?')
- await page.locator('#guide button').click()
+ await page.locator('#guide button[type="submit"]').click()
  await page.waitForFunction(()=>document.getElementById('answer').textContent.includes('left stick'))
  console.log('PASS interactive local guide dialogue')
  const self=await page.evaluate(()=>window.__realityLab.session())
