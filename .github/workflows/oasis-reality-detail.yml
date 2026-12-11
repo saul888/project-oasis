@@ -1,0 +1,50 @@
+name: OASIS captured scene detail comparison
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - .github/workflows/oasis-reality-detail.yml
+      - scripts/prepare-reality-reduced.sh
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-reality-detail-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  reality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Browser tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Launch and test real captured scene
+        shell: bash
+        run: |
+          set -euo pipefail
+          setsid env OASIS_BUILD_REDUCED=1 bash scripts/oasis-start-reality-lab.sh > "$RUNNER_TEMP/reality.log" 2>&1 &
+          pid=$!
+          trap 'kill -- -"$pid" 2>/dev/null || true; tail -n 80 "$RUNNER_TEMP/reality.log"' EXIT
+          ready=0
+          for i in $(seq 1 150); do
+            if curl -fsS http://127.0.0.1:3000/capture.json >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          test "$ready" = 1
+          OASIS_COMPARE_DETAIL=1 OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-reality-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-reality-detail-evidence
+          path: |
+            world-reality-lab/capture.json
+            world-reality-lab/reduced.json
+            world-reality-lab/reality-compare-*.png
+          retention-days: 7
