@@ -4,7 +4,7 @@ on:
     branches: [oasis/secure-preview-realism]
     paths:
       - experiments/reality-engine/active-perception*
-      - experiments/reality-engine/perception.mjs
+      - experiments/reality-engine/perception*
       - scripts/oasis-active-perception-check.mjs
       - .github/workflows/oasis-active-perception.yml
   workflow_dispatch:
@@ -26,9 +26,50 @@ jobs:
         run: |
           set -o pipefail
           node scripts/oasis-active-perception-check.mjs | tee "$RUNNER_TEMP/active-perception-results.txt"
+      - name: Verify browser controls and recovery from missing camera
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/active-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/active-browser/node_modules/.bin/playwright" install --with-deps chromium
+          python3 -m http.server 3000 --bind 127.0.0.1 --directory experiments/reality-engine > "$RUNNER_TEMP/active-http.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:3000/perception.html >/dev/null 2>&1; then break; fi; sleep 1; done
+          cd "$RUNNER_TEMP/active-browser"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict'
+          import {chromium} from 'playwright'
+          const browser=await chromium.launch({headless:true})
+          try{
+            const page=await browser.newPage({viewport:{width:1200,height:950}})
+            const errors=[]
+            page.on('pageerror',e=>errors.push(e.message))
+            await page.goto('http://127.0.0.1:3000/perception.html')
+            await page.locator('#occlude').click()
+            await page.locator('#scan').click()
+            assert.match(await page.locator('#status').textContent(),/Declined/)
+            await page.locator('#active').click()
+            assert.match(await page.locator('#view-count').textContent(),/[456] of 6 viewpoints used/)
+            assert.ok(await page.locator('#extra canvas').count()>=1)
+            assert.match(await page.locator('#evidence').textContent(),/xz-reverse/)
+            assert.match(await page.locator('#status').textContent(),/Validated cargo placement|Declined:/)
+            for(let i=0;i<5;i++){
+              await page.locator('#next').click()
+              await page.locator('#occlude').click()
+              await page.locator('#active').click()
+              if((await page.locator('#status').textContent()).includes('Validated cargo placement'))break
+            }
+            assert.match(await page.locator('#status').textContent(),/Validated cargo placement/)
+            assert.deepEqual(errors,[])
+            await page.screenshot({path:process.env.RUNNER_TEMP+'/active-perception.png',fullPage:true})
+            console.log('PASS browser recovery controls, extra camera images and independent validation')
+          }finally{await browser.close()}
+          JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: active-perception-evidence
-          path: ${{ runner.temp }}/active-perception-results.txt
+          path: |
+            ${{ runner.temp }}/active-perception-results.txt
+            ${{ runner.temp }}/active-perception.png
           retention-days: 7
