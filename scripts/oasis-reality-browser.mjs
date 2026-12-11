@@ -12,9 +12,11 @@ try{
   page.on('console',m=>{if(m.type()==='error')console.log('BROWSER_ERROR '+m.text().slice(0,500))})
   await page.goto('http://127.0.0.1:3000/?backend='+requested,{waitUntil:'domcontentloaded'})
   await page.waitForFunction(()=>window.__realityLab!==undefined,{timeout:180000})
-  const result=await page.evaluate(()=>({ready:window.__realityLab.ready,backend:window.__realityLab.backend,error:window.__realityLab.error}))
+  const result=await page.evaluate(()=>({ready:window.__realityLab.ready,backend:window.__realityLab.backend,fallback:window.__realityLab.fallback,error:window.__realityLab.error,resolution:window.__realityLab.resolution?.()}))
   assert.ok(result.ready,JSON.stringify(result))
   if(requested==='webgl')assert.equal(result.backend,'WebGL2')
+  else if(result.backend!=='WebGPU')assert.ok(result.fallback,'Unexpected unreported WebGPU fallback')
+  assert.deepEqual(result.resolution,[960,540],'Render buffer does not match requested resolution')
   await page.waitForTimeout(6000)
   const image=await page.screenshot({timeout:90000,path:'world-reality-lab/reality-'+requested+'.png'})
   const stats=await page.evaluate(async data=>{
@@ -35,7 +37,7 @@ try{
   assert.ok(Math.hypot(...end.map((v,i)=>v-start[i]))>.1,'No camera movement')
   await page.screenshot({timeout:90000,path:'world-reality-lab/reality-'+requested+'-moved.png'})
   assert.deepEqual(errors,[])
-  console.log('REALITY_PASS '+JSON.stringify({requested,actual:result.backend,...stats,start,end}))
+  console.log('REALITY_PASS '+JSON.stringify({requested,actual:result.backend,fallback:result.fallback,resolution:result.resolution,...stats,start,end}))
   await page.close()
  }
 }finally{await browser.close()}
