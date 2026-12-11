@@ -94,15 +94,14 @@ export function collectProbes(w,limit=120){
 }
 export function identify(learner,w,budget=250){
  // Probe snapshots use the actual rule engine, not a lookup of the hidden rule fields.
- // Cycle through observations until a unique hypothesis is supported.
+ // Validate the entire bounded observation set, including contact interventions.
  const samples=collectProbes(w,budget)
- const used=[]
- for(const s of samples){
-  used.push(s)
-  const models=learner.infer(used)
-  if(models.length===1)return {model:models[0],samples:used}
- }
- return {model:null,samples:used,hypotheses:learner.infer(used)}
+ // Never stop on an early unique hypothesis: later observations can falsify it.
+ // Also prioritize contact interventions at the crate before the broad position sweep.
+ const contact=samples.filter(s=>s.action!=='wait'&&eq(plus(s.before.agent,V[s.action]),s.before.crate))
+ const ordered=[...contact,...samples.filter(s=>!contact.includes(s))]
+ const models=learner.infer(ordered)
+ return {model:models.length===1?models[0]:null,samples:ordered,hypotheses:models}
 }
 export function plan(visible,model,maxStates=10000){
  if(!model)return null
