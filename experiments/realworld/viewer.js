@@ -6,8 +6,8 @@ try {
  const device=await pc.createGraphicsDevice(canvas,{deviceTypes:[requested==='webgpu'?pc.DEVICETYPE_WEBGPU:pc.DEVICETYPE_WEBGL2],antialias:false})
  const options=new pc.AppOptions()
  options.graphicsDevice=device
- options.componentSystems=[pc.CameraComponentSystem,pc.GSplatComponentSystem]
- options.resourceHandlers=[pc.TextureHandler,pc.GSplatHandler,pc.BinaryHandler]
+ options.componentSystems=[pc.CameraComponentSystem,pc.GSplatComponentSystem,pc.RenderComponentSystem,pc.LightComponentSystem]
+ options.resourceHandlers=[pc.TextureHandler,pc.GSplatHandler,pc.BinaryHandler,pc.ContainerHandler]
  const app=new pc.AppBase(canvas)
  app.init(options)
  let ratio=1
@@ -29,9 +29,20 @@ try {
  splat.setEulerAngles(180,0,0)
  splat.addComponent('gsplat',{asset})
  app.root.addChild(splat)
- let session=null, peers=[]
+ let session=null, peers=[],collision=null,human=null,boneNames=null
+ const avatars=new Map()
+ const lit=new pc.Entity('Avatar lighting')
+ lit.addComponent('light',{type:'directional',color:new pc.Color(1,.95,.88),intensity:1.4})
+ lit.setEulerAngles(40,35,0);app.root.addChild(lit)
+ app.scene.ambientLight=new pc.Color(.45,.45,.45)
  if(params.get('session')==='1'){
    const net=await import('./session.js')
+   const get=async name=>{const r=await fetch('./'+name);if(!r.ok)throw Error(name+' HTTP '+r.status);return r.json()}
+   const [grid,manifest,rig]=await Promise.all([get('collision.json'),get('capture.json'),get('human.json')])
+   if(grid.captureSha256!==manifest.sha256)throw Error('Capture collision mismatch')
+   collision=net.createRealityCollision(grid)
+   boneNames=rig.bones
+   human=await new Promise((resolve,reject)=>app.assets.loadFromUrl('./human.glb','container',(err,a)=>err?reject(err):resolve(a)))
    session=net.connectReality({
      onCorrection:p=>camera.setPosition(...p),
      onPlayers:list=>{peers=list},
@@ -40,6 +51,40 @@ try {
    document.getElementById('reset').onclick=()=>location.reload()
  }
  const markers=new Map()
+ function syncHumans(dt){
+   for(const [id,entry] of avatars)if(!peers.some(p=>p.id===id)){entry.entity.destroy();avatars.delete(id)}
+   for(const peer of peers){
+     if(!human)continue
+     let entry=avatars.get(peer.id)
+     if(!entry){
+       const entity=human.resource.instantiateRenderEntity({castShadows:false,receiveShadows:false})
+       app.root.addChild(entity)
+       entity.setPosition(peer.position[0],peer.position[1]-1.55,peer.position[2])
+       const joints={}
+       for(const key of ['leftUpperLeg','rightUpperLeg','leftLowerLeg','rightLowerLeg','leftUpperArm','rightUpperArm']){
+         const joint=entity.findByName(boneNames[key]);if(joint)joints[key]={node:joint,rest:joint.getLocalRotation().clone()}
+       }
+       entry={entity,joints,phase:0,target:peer.position.slice(),moving:false};avatars.set(peer.id,entry)
+     }
+     const p=entry.entity.getPosition(),target=new pc.Vec3(peer.position[0],peer.position[1]-1.55,peer.position[2])
+     const d=target.clone().sub(p),distance=d.length()
+     entry.moving=distance>.025
+     if(entry.moving){
+       if(Math.hypot(d.x,d.z)>.01)entry.entity.setEulerAngles(0,Math.atan2(d.x,d.z)*180/Math.PI,0)
+       entry.entity.setPosition(p.clone().lerp(p,target,Math.min(1,dt*8)))
+       entry.phase+=dt*9
+     }
+     const stride=entry.moving?Math.sin(entry.phase):0
+     for(const [key,joint] of Object.entries(entry.joints)){
+       const side=key.startsWith('left')?1:-1
+       const amplitude=key.includes('UpperLeg')?22:key.includes('LowerLeg')?13:12
+       const angle=stride*side*amplitude*(key.includes('Arm')?-1:1)
+       joint.node.setLocalRotation(joint.rest.clone().mul(new pc.Quat().setFromEulerAngles(angle,0,0)))
+     }
+     // Hide overlapping remote character at identical spawn, rather than intersecting camera.
+     entry.entity.enabled=target.clone().sub(camera.getPosition()).length()>1.7
+   }
+ }
  function renderMarkers(){
    for(const [id,node] of markers)if(!peers.some(p=>p.id===id)){node.remove();markers.delete(id)}
    for(const peer of peers){
@@ -74,18 +119,19 @@ try {
   const speed=(keys.has('ShiftLeft')||keys.has('ShiftRight')||p?.buttons[5]?.pressed?3:1.5)*dt
   // Limit combined input speed, then apply the shared exploration boundaries.
   const magnitude=Math.max(1,Math.hypot(x,y,z))
+  const before=camera.getPosition().toArray()
   camera.translateLocal(x*speed/magnitude,0,z*speed/magnitude);camera.translate(0,y*speed/magnitude,0)
   if(session){
-    const p=camera.getPosition()
-    camera.setPosition(Math.max(-5,Math.min(5,p.x)),Math.max(-2,Math.min(3,p.y)),Math.max(-5,Math.min(9,p.z)))
+    camera.setPosition(...collision.slide(before,camera.getPosition().toArray()))
     session.send(camera.getPosition().toArray())
+    syncHumans(dt)
     renderMarkers()
   }
   frames++;const now=performance.now()
   if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now}
  })
  if(!session)status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
