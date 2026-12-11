@@ -2,6 +2,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import * as THREE from 'three'
+import {embedArchitecture} from './embed-genesis-architecture.mjs'
 
 const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
 if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
@@ -118,6 +119,14 @@ for(let i=-17;i<=17;i+=2){
   box('paving-joint-x',i,.002,0,.025,.004,36,mortar)
   box('paving-joint-z',0,.003,i,36,.004,.025,mortar)
 }
+if(process.env.OASIS_REALISTIC_ARCHITECTURE==='1'){
+  // Solid backing shells preserve collision and provide dark depth behind the detailed facade.
+  box('north-building-back',-1.5,3.65,-15.6,25,7.3,5.4,stone,true,[12,4])
+  box('north-roof-cap',-1.5,7.35,-15.6,25.2,.15,5.6,white)
+  box('west-building-back',-15.6,3.65,1.5,5.4,7.3,22,stone,true,[11,4])
+  box('west-roof-cap',-15.6,7.35,1.5,5.6,.15,22.2,white)
+  await embedArchitecture({out,gltf,append,manifest})
+}else{
 // Original courtyard architecture: two facades, human-scale bays, recessed glazing.
 box('north-building',0,3.5,-15,26,7,5,stone,true,[13,3.5])
 box('north-roof-cap',0,7.05,-15,26.3,.18,5.3,white)
@@ -135,6 +144,7 @@ for(let z=-9;z<=9;z+=2.25){
 }
 box('canopy',0,3.4,-10.6,16,.18,3.4,white)
 for(const x of [-7.5,-2.5,2.5,7.5])box('canopy-column',x,1.7,-9.05,.2,3.4,.2,frame,true)
+}
 // Deterministic branching tree with individual curved leaf meshes, batched by material.
 // No additional runtime dependencies or external tree licenses.
 function makeTree(seed,x,z){
