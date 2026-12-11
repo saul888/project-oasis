@@ -17,7 +17,8 @@ import { Storage } from './Storage'
 import { assets } from './assets'
 import { collections } from './collections'
 import { cleaner } from './cleaner'
-import { readJWT } from '../core/utils-server'
+import { randomUUID } from 'node:crypto'
+import { readJWT, createJWT } from '../core/utils-server'
 import { REALITY_WORLD } from '../core/extras/realitySpace'
 import { seedGenesis } from './seedGenesis'
 
@@ -169,6 +170,16 @@ if (process.env.WORLD === REALITY_WORLD) {
     fastify.get('/reality/'+route, async (req,reply)=>{
       const stat=await fs.stat(source).catch(()=>null)
       if(!stat?.isFile()) return reply.code(404).send()
+      if(route===''){
+        const token=realityCookie(req)
+        const claims=token?await readJWT(token):null
+        if(!validRealityIdentity(claims)){
+          const issued=await createJWT({purpose:'oasis-reality-visitor',userId:randomUUID(),exp:Math.floor(Date.now()/1000)+30*86400})
+          const secure=process.env.PUBLIC_WS_URL.startsWith('wss:')?'; Secure':''
+          reply.header('Set-Cookie','oasis_reality='+issued+'; HttpOnly; SameSite=Strict; Path=/; Max-Age=2592000'+secure)
+        }
+        reply.header('Cache-Control','no-store')
+      }
       return reply.type(type).send(fs.createReadStream(source))
     })
   }
@@ -297,9 +308,21 @@ try {
   process.exit(1)
 }
 
+function realityCookie(req) {
+  const match=String(req.headers.cookie||'').match(/(?:^|;\s*)oasis_reality=([A-Za-z0-9_.-]{1,2048})(?:;|$)/)
+  return match?.[1]||null
+}
+function validRealityIdentity(claims) {
+  return claims?.purpose==='oasis-reality-visitor'&&typeof claims.userId==='string'&&/^[0-9a-f-]{36}$/.test(claims.userId)&&Number.isFinite(claims.exp)&&claims.exp>Date.now()/1000
+}
 async function worldNetwork(fastify) {
   fastify.get('/ws', { websocket: true }, (ws, req) => {
-    world.network.onConnection(ws, req.query)
+    if(process.env.WORLD===REALITY_WORLD){
+      const origin=req.headers.origin
+      const expected=new URL(process.env.PUBLIC_WS_URL.replace(/^ws/,'http')).origin
+      if(origin&&origin!==expected){ws.close(1008,'Invalid origin');return}
+      world.network.onConnection(ws,{...req.query,realityCookie:realityCookie(req)})
+    }else world.network.onConnection(ws, req.query)
   })
 }
 
