@@ -151,8 +151,8 @@ try{
  }finally{hallPeer.close()}
  // Exercise actual server-side worker through the existing guide form.
  await page.setViewportSize({width:1000,height:760})
- async function requestTask(instruction){
-   await page.locator('#question').fill('task: '+instruction)
+ async function requestTask(instruction,prefix='task'){
+   await page.locator('#question').fill(prefix+': '+instruction)
    await page.locator('#guide button[type="submit"]').click()
    await page.waitForFunction(()=>!document.getElementById('answer').textContent.includes('checking the research chamber'),undefined,{timeout:20000})
    return await page.locator('#answer').textContent()
@@ -189,4 +189,47 @@ try{
  assert.equal(await page.locator('#task-evidence').isVisible(),false)
  assert.deepEqual(errors,[])
  console.log('PASS integrated resident worker, validated task trace, database memory across reconnect and bounded command refusal')
+ // The shared workbench is a versioned scene, not the private experiment.
+ let before=await page.evaluate(()=>window.__realityLab.workbench())
+ assert.ok(before&&before.cargo.length===3)
+ assert.equal(before.rendered,6,'Shared workbench must instantiate six scene meshes')
+ const observer=new WebSocket('ws://127.0.0.1:3000/ws?zone=apartment')
+ observer.binaryType='arraybuffer'
+ const observed=[]
+ observer.addEventListener('message',e=>observed.push(readPacket(Buffer.from(e.data))))
+ async function observerNext(method,predicate=()=>true){
+  for(let i=0;i<800;i++){const n=observed.findIndex(([m,d])=>m===method&&predicate(d));if(n>=0)return observed.splice(n,1)[0][1];await sleep(25)}
+  throw Error('Missing observer '+method)
+ }
+ try{
+  const snap=await observerNext('onSnapshot')
+  assert.equal(snap.workbench.version,before.version)
+  assert.equal(snap.workbench.coefficient,undefined)
+  observer.send(writePacket('realityWorkbench',{version:99999,cargo:[]}))
+  observer.send(writePacket('ping',777))
+  await observerNext('onPong',d=>d===777)
+  assert.equal(await page.evaluate(()=>window.__realityLab.workbench().version),before.version)
+  let after=null
+  for(let i=0;i<4;i++){
+   await sleep(2300)
+   await requestTask('Move the cube to the goal','workbench')
+   after=await page.evaluate(()=>window.__realityLab.workbench())
+   if(after.completed)break
+   assert.equal(after.version,before.version,'Declined tasks must not commit world changes')
+   await sleep(2300)
+   assert.match(await requestTask('reset','workbench'),/Shared workbench reset/)
+   before=await page.evaluate(()=>window.__realityLab.workbench())
+  }
+  assert.ok(after?.completed)
+  assert.equal(after.version,before.version+1)
+  const committed=await observerNext('onRealityWorkbench',d=>d.version===after.version)
+  assert.equal(committed.completed,true)
+  assert.deepEqual(committed.cargo,after.cargo)
+  assert.ok(Math.hypot(...after.cargo.find(o=>o.shape==='cube').center.map((x,i)=>x-after.goal.center[i]))<.08)
+  assert.equal(after.rendered,6)
+  await page.reload()
+  await page.waitForFunction(v=>window.__realityLab?.workbench()?.version===v,after.version,{timeout:180000})
+  assert.deepEqual(await page.evaluate(()=>window.__realityLab.workbench()),after)
+  console.log('PASS server-authoritative shared object placement, observer synchronization, spoof rejection and reconnect persistence')
+ }finally{observer.close()}
 }finally{peer?.close();await browser.close()}
