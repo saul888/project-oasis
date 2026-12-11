@@ -2,6 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 node scripts/prepare-reality-lab.mjs
+if [[ "${OASIS_BUILD_HALL:-0}" == 1 ]]; then node scripts/prepare-reality-hall.mjs; fi
 if [[ "${OASIS_BUILD_REDUCED:-0}" == 1 ]]; then bash scripts/prepare-reality-reduced.sh; fi
 out=world-reality-lab
 mkdir -p "$out/engine"
