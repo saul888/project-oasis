@@ -6,7 +6,8 @@ const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
 if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
 const out=path.join(folder,name==='potted_plant_01'?'scan-candidate':name==='tree_small_02'?'tree-candidate':'architecture-candidate')
 const headers={'User-Agent':'ProjectOASIS/0.4 (private development; Powered by Poly Haven)'}
-const max=(name==='potted_plant_01'?8:32)*1024*1024
+// Large source meshes are allowed only in the offline optimization job, never served raw.
+const max=(name==='potted_plant_01'?8:name==='tree_small_02'&&process.env.OASIS_OFFLINE_OPTIMIZE==='1'?512:32)*1024*1024
 let remaining=max
 const sources=[]
 async function download(spec){
