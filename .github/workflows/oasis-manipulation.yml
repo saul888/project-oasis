@@ -1,0 +1,69 @@
+name: OASIS adaptive manipulation
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/reality-engine/manipulation*
+      - scripts/oasis-manipulation-check.mjs
+      - .github/workflows/oasis-manipulation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-manipulation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Manipulation and transfer benchmark
+        run: |
+          set -o pipefail
+          node scripts/oasis-manipulation-check.mjs | tee "$RUNNER_TEMP/manipulation-results.txt"
+      - name: Browser visualization and incompatible capability rejection
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/arm-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/arm-browser/node_modules/.bin/playwright" install --with-deps chromium
+          bash scripts/oasis-start-reality-chamber.sh > "$RUNNER_TEMP/arm.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; tail -n 30 "$RUNNER_TEMP/arm.log"' EXIT
+          for i in $(seq 1 60); do if curl -fsS http://127.0.0.1:3000/manipulation.html >/dev/null 2>&1; then break; fi; sleep 1; done
+          curl -fsS http://127.0.0.1:3000/manipulation.html >/dev/null
+          cd "$RUNNER_TEMP/arm-browser"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict'
+          import {chromium} from 'playwright'
+          const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
+          try{
+            const page=await browser.newPage({viewport:{width:1120,height:850}})
+            const errors=[];page.on('pageerror',e=>errors.push(e.message))
+            await page.goto('http://127.0.0.1:3000/manipulation.html')
+            await page.waitForFunction(()=>document.querySelector('canvas'))
+            await page.locator('#learn').click()
+            await page.locator('#run').click()
+            await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Cargo placed'),undefined,{timeout:90000})
+            assert.match(await page.locator('#status').textContent(),/2 calibration probes/)
+            await page.screenshot({path:process.env.RUNNER_TEMP+'/manipulation.png',fullPage:true})
+            await page.locator('#incompatible').click()
+            await page.locator('#run').click()
+            await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Cargo placed'),undefined,{timeout:90000})
+            assert.match(await page.locator('#status').textContent(),/13 calibration probes/)
+            assert.match(await page.locator('#evidence').textContent(),/Capability rejected/)
+            assert.deepEqual(errors,[])
+            console.log('PASS articulated arm browser demonstration, grasp transfer and fallback')
+          }finally{await browser.close()}
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: manipulation-evidence
+          path: |
+            ${{ runner.temp }}/manipulation-results.txt
+            ${{ runner.temp }}/manipulation.png
+          retention-days: 7

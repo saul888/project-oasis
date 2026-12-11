@@ -1,0 +1,46 @@
+name: OASIS reduced-detail capture candidate
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths: [.github/workflows/oasis-reality-lod.yml, scripts/prepare-reality-lab.mjs]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  optimize:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Generate smaller candidate using pinned offline tool
+        run: |
+          set -euo pipefail
+          node scripts/prepare-reality-lab.mjs
+          npm install --prefix "$RUNNER_TEMP/splat-tools" --no-audit --no-fund --save-exact @playcanvas/splat-transform@3.13.1
+          CLI="$RUNNER_TEMP/splat-tools/node_modules/.bin/splat-transform"
+          "$CLI" -g cpu world-reality-lab/apartment.sog --decimate 240000 "$RUNNER_TEMP/apartment-reduced.ply"
+          "$CLI" -g cpu "$RUNNER_TEMP/apartment-reduced.ply" --filter-harmonics 0 world-reality-lab/apartment-reduced.sog
+          python3 - <<'PY'
+          import hashlib,json,zipfile,pathlib
+          root=pathlib.Path('world-reality-lab')
+          original=json.loads((root/'capture.json').read_text())
+          p=root/'apartment-reduced.sog'
+          data=p.read_bytes()
+          assert len(data)<original['bytes']
+          with zipfile.ZipFile(p) as z:
+              meta=json.loads(z.read('meta.json'))
+          assert 0<meta['count']<=240000
+          result={'source':original['source'],'author':original['author'],'license':original['license'],'derivedFrom':original['sha256'],'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'count':meta['count'],'changes':'merged Gaussians to <=240000; removed view-dependent spherical harmonics'}
+          (root/'reduced.json').write_text(json.dumps(result,indent=2))
+          print('REALITY_REDUCED',json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reality-reduced-candidate
+          path: |
+            world-reality-lab/apartment-reduced.sog
+            world-reality-lab/reduced.json
+          retention-days: 7

@@ -1,0 +1,31 @@
+name: OASIS hall calibration
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - scripts/prepare-reality-hall-collision.py
+      - scripts/prepare-reality-hall.mjs
+      - .github/workflows/oasis-hall-calibration.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  calibrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - run: node scripts/prepare-reality-hall.mjs
+      - name: Analyze photographed geometry
+        run: |
+          python3 -m venv "$RUNNER_TEMP/oasis-calibration"
+          "$RUNNER_TEMP/oasis-calibration/bin/pip" install --disable-pip-version-check Pillow==12.0.0
+          "$RUNNER_TEMP/oasis-calibration/bin/python" scripts/prepare-reality-hall-collision.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hall-collision-candidate
+          path: world-reality-lab/hall-collision-candidate.json
+          retention-days: 7

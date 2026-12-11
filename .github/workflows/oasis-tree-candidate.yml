@@ -1,0 +1,50 @@
+name: OASIS optimized real tree candidate
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths: [.github/workflows/oasis-tree-candidate.yml, scripts/prepare-genesis-scan.mjs]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  asset:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Fetch detailed source in disposable runner
+        run: OASIS_OFFLINE_OPTIMIZE=1 OASIS_ASSET_KIND=tree node scripts/prepare-genesis-scan.mjs
+      - name: Reduce geometry and texture size with isolated glTF tooling
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/oasis-gltf-tools" --no-audit --no-fund @gltf-transform/cli@4.1.1
+          CLI="$RUNNER_TEMP/oasis-gltf-tools/node_modules/.bin/gltf-transform"
+          INPUT=world-genesis/tree-candidate
+          mkdir -p "$INPUT/optimized"
+          "$CLI" simplify "$INPUT/model.gltf" "$RUNNER_TEMP/tree-simplified.glb" --ratio 0.025 --error 0.025
+          "$CLI" resize "$RUNNER_TEMP/tree-simplified.glb" "$INPUT/optimized/tree.glb" --width 512 --height 512
+          python3 - <<'PY'
+          import pathlib, json, struct, hashlib
+          p=pathlib.Path('world-genesis/tree-candidate/optimized/tree.glb')
+          data=p.read_bytes()
+          assert len(data)<=8*1024*1024, 'Tree exceeds isolated model budget'
+          magic,version,length=struct.unpack_from('<III',data)
+          assert magic==0x46546c67 and version==2 and length==len(data)
+          n,kind=struct.unpack_from('<II',data,12)
+          assert kind==0x4e4f534a
+          model=json.loads(data[20:20+n])
+          triangles=sum(model['accessors'][prim['indices']]['count']//3 for mesh in model['meshes'] for prim in mesh['primitives'])
+          assert triangles<=150000, f'Tree exceeds triangle budget: {triangles}'
+          source=json.loads((p.parent.parent/'manifest.json').read_text())
+          out={'source':source['source'],'license':'CC0','sourceHashes':source['sources'],'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'triangles':triangles}
+          (p.parent/'manifest.json').write_text(json.dumps(out,indent=2))
+          print('OPTIMIZED_TREE',json.dumps({k:v for k,v in out.items() if k!='sourceHashes'}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-tree-candidate
+          path: world-genesis/tree-candidate/optimized/
+          retention-days: 7

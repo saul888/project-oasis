@@ -1,0 +1,74 @@
+name: OASIS continuous reality
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/reality-engine/continuous.mjs
+      - experiments/reality-engine/chamber*
+      - scripts/oasis-continuous-check.mjs
+      - scripts/oasis-start-reality-chamber.sh
+      - .github/workflows/oasis-continuous-reality.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-continuous-reality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  chamber:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Continuous transfer benchmark
+        run: |
+          set -o pipefail
+          node scripts/oasis-continuous-check.mjs | tee "$RUNNER_TEMP/continuous-results.txt"
+      - name: Browser demonstration
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/chamber-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/chamber-browser/node_modules/.bin/playwright" install --with-deps chromium
+          bash scripts/oasis-start-reality-chamber.sh > "$RUNNER_TEMP/chamber.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true; tail -n 30 "$RUNNER_TEMP/chamber.log"' EXIT
+          for i in $(seq 1 60); do if curl -fsS http://127.0.0.1:3000/chamber.html >/dev/null 2>&1; then break; fi; sleep 1; done
+          curl -fsS http://127.0.0.1:3000/chamber.html >/dev/null
+          cd "$RUNNER_TEMP/chamber-browser"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict'
+          import {chromium} from 'playwright'
+          const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
+          try{
+            const page=await browser.newPage({viewport:{width:1200,height:850}})
+            const errors=[];page.on('pageerror',e=>errors.push(e.message))
+            await page.goto('http://127.0.0.1:3000/chamber.html')
+            await page.waitForFunction(()=>document.querySelectorAll('canvas').length===2)
+            await page.locator('#fork').click()
+            await page.locator('#learn').click()
+            await page.locator('#transfer').click()
+            await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Goal reached'),undefined,{timeout:90000})
+            assert.match(await page.locator('#status').textContent(),/4 total probes · original tick 0/)
+            assert.match(await page.locator('#branch-state').textContent(),/Gravity \[0, 3, 0\]/)
+            await page.screenshot({path:process.env.RUNNER_TEMP+'/continuous-chamber.png',fullPage:true})
+            await page.locator('#changed').check()
+            await page.locator('#fork').click()
+            await page.locator('#transfer').click()
+            await page.waitForFunction(()=>document.getElementById('status').textContent.includes('Goal reached'),undefined,{timeout:90000})
+            assert.match(await page.locator('#status').textContent(),/10 total probes · original tick 0/)
+            assert.match(await page.locator('#evidence').textContent(),/Transfer: rejected/)
+            assert.deepEqual(errors,[])
+            console.log('PASS WebGL chamber, compatible transfer, incompatible transfer rejection and fallback')
+          }finally{await browser.close()}
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: continuous-reality-evidence
+          path: |
+            ${{ runner.temp }}/continuous-results.txt
+            ${{ runner.temp }}/continuous-chamber.png
+          retention-days: 7

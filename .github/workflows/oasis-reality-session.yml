@@ -1,0 +1,67 @@
+name: OASIS captured-world multiplayer
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/realworld/**
+      - experiments/reality-engine/resident-worker.mjs
+      - experiments/reality-engine/adaptive-task.mjs
+      - experiments/reality-engine/object-discovery.mjs
+      - src/core/extras/realityTaskService.js
+      - scripts/prepare-reality-lab.mjs
+      - scripts/oasis-start-reality-lab.sh
+      - scripts/oasis-start-reality-session.sh
+      - scripts/oasis-reality-session-check.mjs
+      - src/core/extras/realitySpace.js
+      - src/core/systems/ServerNetwork.js
+      - src/server/index.js
+      - .github/workflows/oasis-reality-session.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: reality-session-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  session:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+          cache: npm
+      - name: Install browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify captured world and two synchronized sessions
+        shell: bash
+        run: |
+          set -euo pipefail
+          setsid bash scripts/oasis-start-reality-session.sh > "$RUNNER_TEMP/reality-session.log" 2>&1 &
+          pid=$!
+          trap 'kill -- -"$pid" 2>/dev/null || true; tail -n 60 "$RUNNER_TEMP/reality-session.log"' EXIT
+          ready=0
+          for i in $(seq 1 150); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          test "$ready" = 1
+          bash scripts/oasis-preview-check.sh
+          OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-reality-session-check.mjs
+          test -f world-reality-session/db.sqlite
+          test ! -e world-genesis/db.sqlite
+          test ! -e world-genesis-next/db.sqlite
+          echo 'PASS captured world uses separate database'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reality-session-evidence
+          path: |
+            world-reality-lab/capture.json
+            world-reality-lab/reality-session.png
+            world-reality-lab/reality-task.png
+          retention-days: 7

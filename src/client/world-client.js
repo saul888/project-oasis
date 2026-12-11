@@ -27,7 +27,7 @@ export function Client({ wsUrl, onSetup }) {
       const baseEnvironment = {
         model: '/base-environment.glb',
         bg: null, // '/day2-2k.jpg',
-        hdr: '/Clear_08_4pm_LDR.hdr',
+        hdr: globalThis.env?.PUBLIC_OASIS_PHOTO_SKY || '/Clear_08_4pm_LDR.hdr',
         rotationY: 0,
         sunDirection: new THREE.Vector3(-1, -2, -2).normalize(),
         sunIntensity: 1,

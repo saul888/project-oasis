@@ -1,0 +1,25 @@
+name: OASIS architecture candidate
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - .github/workflows/oasis-architecture-candidate.yml
+      - scripts/prepare-genesis-scan.mjs
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  asset:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - run: OASIS_ASSET_KIND=architecture node scripts/prepare-genesis-scan.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genesis-architecture-candidate
+          path: world-genesis/architecture-candidate/
+          retention-days: 7

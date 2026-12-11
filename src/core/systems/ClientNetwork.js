@@ -46,13 +46,17 @@ export class ClientNetwork extends System {
   }
 
   async upload(file) {
+    const token = storage.get('authToken')
+    if (!token) throw new Error('Sign in before uploading assets')
+    const headers = { Authorization: `Bearer ${token}` }
     {
       // first check if we even need to upload it
       const hash = await hashFile(file)
       const ext = file.name.split('.').pop().toLowerCase()
       const filename = `${hash}.${ext}`
       const url = `${this.apiUrl}/upload-check?filename=${filename}`
-      const resp = await fetch(url)
+      const resp = await fetch(url, { headers })
+      if (!resp.ok) throw new Error(`Asset check failed (${resp.status})`)
       const data = await resp.json()
       if (data.exists) return // console.log('already uploaded:', filename)
     }
@@ -60,10 +64,12 @@ export class ClientNetwork extends System {
     const form = new FormData()
     form.append('file', file)
     const url = `${this.apiUrl}/upload`
-    await fetch(url, {
+    const response = await fetch(url, {
       method: 'POST',
+      headers,
       body: form,
     })
+    if (!response.ok) throw new Error(`Asset upload failed (${response.status})`)
   }
 
   enqueue(method, data) {

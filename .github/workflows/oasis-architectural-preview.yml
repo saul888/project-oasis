@@ -1,0 +1,74 @@
+name: OASIS architectural realism preview
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - .github/workflows/oasis-architectural-preview.yml
+      - scripts/embed-genesis-architecture.mjs
+      - scripts/optimize-genesis-architecture.py
+      - scripts/generate-genesis.mjs
+      - scripts/oasis-genesis-check.mjs
+      - scripts/oasis-genesis-browser.mjs
+      - scripts/prepare-genesis-sky.mjs
+      - scripts/oasis-photo-sun-check.mjs
+      - src/core/extras/photoSun.js
+      - src/core/systems/ClientEnvironment.js
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OASIS_GENESIS_DIR: world-genesis-next
+      OASIS_RESIDENTS: '1'
+      OASIS_REALISTIC_ARCHITECTURE: '1'
+      OASIS_SUNNY_SKY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+          cache: npm
+      - name: Browser tooling
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-browser" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Prepare detailed architectural modules
+        run: |
+          OASIS_ASSET_KIND=architecture node scripts/prepare-genesis-scan.mjs
+          python3 -m venv "$RUNNER_TEMP/oasis-image-tools"
+          "$RUNNER_TEMP/oasis-image-tools/bin/pip" install Pillow==12.0.0
+          "$RUNNER_TEMP/oasis-image-tools/bin/python" scripts/optimize-genesis-architecture.py
+      - name: Launch integrated private world
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e world-genesis/db.sqlite
+          setsid env OASIS_PRODUCTION=1 bash scripts/oasis-start-next.sh > "$RUNNER_TEMP/oasis-next.log" 2>&1 &
+          pid=$!
+          trap 'kill -- -"$pid" 2>/dev/null || true; tail -n 80 "$RUNNER_TEMP/oasis-next.log"' EXIT
+          ready=0
+          for i in $(seq 1 150); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          test "$ready" = 1
+          node scripts/oasis-photo-sun-check.mjs
+          node scripts/oasis-gamepad-check.mjs
+          node scripts/oasis-genesis-check.mjs
+          node scripts/oasis-multiplayer-check.mjs
+          OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-browser" node scripts/oasis-genesis-browser.mjs
+          test ! -e world-genesis/db.sqlite
+          test -f world-genesis-next/db.sqlite
+          echo 'PASS integrated preview uses independent database'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: genesis-architecture-evidence
+          path: |
+            world-genesis-next/genesis-*.json
+            world-genesis-next/genesis-*.png
+          retention-days: 7
