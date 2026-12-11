@@ -30,27 +30,39 @@ try {
  splat.addComponent('gsplat',{asset})
  app.root.addChild(splat)
  let session=null, peers=[],collision=null,human=null,boneNames=null
+ let net=null,walker=null,eye=camera.getPosition().toArray(),third=false,viewWas=false,autoQuality=false,slowWindows=0,fastWindows=0
  const avatars=new Map()
  const lit=new pc.Entity('Avatar lighting')
  lit.addComponent('light',{type:'directional',color:new pc.Color(1,.95,.88),intensity:1.4})
  lit.setEulerAngles(40,35,0);app.root.addChild(lit)
  app.scene.ambientLight=new pc.Color(.45,.45,.45)
  if(params.get('session')==='1'){
-   const net=await import('./session.js')
+   net=await import('./session.js')
    const get=async name=>{const r=await fetch('./'+name);if(!r.ok)throw Error(name+' HTTP '+r.status);return r.json()}
    const [grid,manifest,rig]=await Promise.all([get('collision.json'),get('capture.json'),get('human.json')])
    if(grid.captureSha256!==manifest.sha256)throw Error('Capture collision mismatch')
    collision=net.createRealityCollision(grid)
    boneNames=rig.bones
+   if(params.get('mode')==='walk')walker=net.createWalker(collision,net.REALITY_SPAWN)
+   autoQuality=params.get('auto')!=='0'&&!!walker
    human=await new Promise((resolve,reject)=>app.assets.loadFromUrl('./human.glb','container',(err,a)=>err?reject(err):resolve(a)))
    session=net.connectReality({
-     onCorrection:p=>camera.setPosition(...p),
+     onCorrection:p=>{eye=p.slice();walker?.correct(p);camera.setPosition(...p)},
      onPlayers:list=>{peers=list},
      onStatus:message=>status.textContent=message,
      onGuide:message=>document.getElementById('answer').textContent=message
    })
    document.getElementById('guide').hidden=false
    document.getElementById('human-credit').hidden=false
+   document.getElementById('mode').hidden=false
+   document.getElementById('mode').textContent=walker?'Switch to free flight':'Try grounded walking'
+   document.getElementById('mode').onclick=()=>{params.set('mode',walker?'fly':'walk');location.replace(location.pathname+'?'+params)}
+   document.getElementById('view').hidden=!walker
+   document.getElementById('view').onclick=()=>{third=!third}
+   document.getElementById('auto-quality').hidden=false
+   document.getElementById('auto-quality').textContent=autoQuality?'Auto quality: on':'Auto quality: off'
+   document.getElementById('auto-quality').onclick=()=>{autoQuality=!autoQuality;slowWindows=fastWindows=0;document.getElementById('auto-quality').textContent=autoQuality?'Auto quality: on':'Auto quality: off'}
+   document.getElementById('walk-status').textContent=walker?'Grounded mode: provisional floor, Space/A jumps, V/Y changes camera.':params.get('mode')==='walk'?'Grounded spawn blocked; using free flight safely.':'Free-flight mode; grounded walking available as an experiment.'
    let localAI=null,busy=false
    const aiButton=document.getElementById('local-ai'),aiStatus=document.getElementById('ai-status')
    aiButton.onclick=async()=>{
@@ -83,8 +95,10 @@ try {
  }
  const markers=new Map()
  function syncHumans(dt){
-   for(const [id,entry] of avatars)if(!peers.some(p=>p.id===id)){entry.entity.destroy();avatars.delete(id)}
-   for(const peer of peers){
+   const self=session?.state()?.id
+   const visiblePeers=third&&self?[...peers,{id:self,name:'You',position:eye.slice()}]:peers
+   for(const [id,entry] of avatars)if(!visiblePeers.some(p=>p.id===id)){entry.entity.destroy();avatars.delete(id)}
+   for(const peer of visiblePeers){
      if(!human)continue
      let entry=avatars.get(peer.id)
      if(!entry){
@@ -129,14 +143,14 @@ try {
    }
  }
  const keys=new Set(),dead=v=>Math.abs(v||0)<.18?0:v
- addEventListener('keydown',e=>{if(e.target?.matches?.('input,textarea,select,[contenteditable=true]'))return;if(['KeyW','KeyA','KeyS','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}})
+ addEventListener('keydown',e=>{if(e.target?.matches?.('input,textarea,select,[contenteditable=true]'))return;if(['KeyW','KeyA','KeyS','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight','Space','KeyV'].includes(e.code)){keys.add(e.code);e.preventDefault()}})
  addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear())
  let drag=false
  canvas.addEventListener('pointerdown',e=>{drag=true;canvas.setPointerCapture(e.pointerId);canvas.focus()})
  canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointercancel',()=>drag=false)
  canvas.addEventListener('pointermove',e=>{if(drag){yaw-=e.movementX*.12;pitch=Math.max(-85,Math.min(85,pitch-e.movementY*.12))}})
  document.getElementById('reset').onclick=session?()=>location.reload():reset
- document.getElementById('quality').onclick=()=>{ratio=ratio===1?.65:1;resize();document.getElementById('quality').textContent=ratio===1?'Reduce resolution':'Restore resolution'}
+ document.getElementById('quality').onclick=()=>{autoQuality=false;document.getElementById('auto-quality').textContent='Auto quality: off';ratio=ratio===1?.65:1;resize();document.getElementById('quality').textContent=ratio===1?'Reduce resolution':'Restore resolution'}
  const backend=device.isWebGPU?'WebGPU':'WebGL2'
  let frames=0,windowStart=performance.now(),fps=0
  app.on('update',dt=>{
@@ -150,19 +164,30 @@ try {
   const speed=(keys.has('ShiftLeft')||keys.has('ShiftRight')||p?.buttons[5]?.pressed?3:1.5)*dt
   // Limit combined input speed, then apply the shared exploration boundaries.
   const magnitude=Math.max(1,Math.hypot(x,y,z))
-  const before=camera.getPosition().toArray()
-  camera.translateLocal(x*speed/magnitude,0,z*speed/magnitude);camera.translate(0,y*speed/magnitude,0)
+  if(walker){
+    const toggle=keys.has('KeyV')||!!p?.buttons[3]?.pressed
+    if(toggle&&!viewWas)third=!third
+    viewWas=toggle
+    const a=yaw*Math.PI/180
+    eye=walker.step({x:x*Math.cos(a)+z*Math.sin(a),z:z*Math.cos(a)-x*Math.sin(a),jump:keys.has('Space')||!!p?.buttons[0]?.pressed,run:keys.has('ShiftLeft')||keys.has('ShiftRight')||!!p?.buttons[5]?.pressed,dt})
+    camera.setPosition(...eye)
+    if(third){const behind=camera.forward.clone().mulScalar(-2.6);const desired=[eye[0]+behind.x,eye[1]+behind.y+.25,eye[2]+behind.z];camera.setPosition(...net.safeCameraOffset(collision,eye,desired))}
+  }else{
+    const before=camera.getPosition().toArray()
+    camera.translateLocal(x*speed/magnitude,0,z*speed/magnitude);camera.translate(0,y*speed/magnitude,0)
+    if(session)camera.setPosition(...collision.slide(before,camera.getPosition().toArray()))
+    eye=camera.getPosition().toArray()
+  }
   if(session){
-    camera.setPosition(...collision.slide(before,camera.getPosition().toArray()))
-    session.send(camera.getPosition().toArray())
+    session.send(eye)
     syncHumans(dt)
     renderMarkers()
   }
   frames++;const now=performance.now()
-  if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now}
+  if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now;if(autoQuality){slowWindows=fps<24?slowWindows+1:0;fastWindows=fps>50?fastWindows+1:0;const next=net.graphicsScale(ratio,fps,slowWindows,fastWindows);if(next!==ratio){ratio=next;resize();slowWindows=fastWindows=0}}}
  })
  if(!session)status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
