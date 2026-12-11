@@ -1,5 +1,5 @@
 import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
-import { REALITY_GUIDE, GUIDE_NAME, realityResident, guidePose, answerRealityGuide } from '../extras/realityResident'
+import { REALITY_GUIDE, GUIDE_NAME, realityResident, chooseGuideRoute, guidePose, answerRealityGuide } from '../extras/realityResident'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
 import fs from 'node:fs/promises'
@@ -89,7 +89,9 @@ export class ServerNetwork extends System {
       const data=realityResident()
       if(!this.realityCollision.hit(data.position)){
         data.avatar='asset://avatar.vrm'
+        this.realityRoute=chooseGuideRoute(data.position,this.realityCollision)
         this.realityGuide=this.world.entities.add(data,false)
+        console.log('REALITY_GUIDE_ROUTE '+JSON.stringify(this.realityRoute))
         this.realityGuideStart=this.getTime()
         this.realityGuideNext=this.realityGuideStart
       }
@@ -107,7 +109,7 @@ export class ServerNetwork extends System {
     const now = this.getTime()
     if (this.realityGuide && now>=this.realityGuideNext){
       this.realityGuideNext=now+.2
-      const p=guidePose(now-this.realityGuideStart,this.realityCollision)
+      const p=guidePose(now-this.realityGuideStart,this.realityRoute)
       if(p&&this.realityCollision.clear(this.realityGuide.data.position,p)){
         const pose={id:REALITY_GUIDE,p}
         this.realityGuide.modify(pose)
