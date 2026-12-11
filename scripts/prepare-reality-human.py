@@ -1,6 +1,7 @@
-import hashlib,json,struct
+import hashlib,json,struct,os
 from pathlib import Path
-root=Path("world-reality-lab")
+root=Path(os.environ.get("OASIS_HUMAN_DIR","world-reality-lab"))
+assert str(root) in ("world-reality-lab","world-human-studio")
 raw=(root/"genesis-human.vrm").read_bytes()
 meta=json.loads((root/"genesis-human.json").read_text())
 assert hashlib.sha256(raw).hexdigest()==meta["sha256"]
