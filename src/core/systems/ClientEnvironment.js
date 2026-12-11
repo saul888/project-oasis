@@ -1,5 +1,6 @@
 import * as THREE from '../extras/three'
 
+import { measurePhotoSun } from '../extras/photoSun'
 import { System } from './System'
 
 import { CSM } from '../libs/csm/CSM'
@@ -134,8 +135,8 @@ export class ClientEnvironment extends System {
     const bgUrl = node?._bg || base.bg
     const hdrUrl = node?._hdr || base.hdr
     const rotationY = isNumber(node?._rotationY) ? node._rotationY : base.rotationY
-    const sunDirection = node?._sunDirection || base.sunDirection
-    const sunIntensity = isNumber(node?._sunIntensity) ? node._sunIntensity : base.sunIntensity
+    let sunDirection = node?._sunDirection || base.sunDirection
+    let sunIntensity = isNumber(node?._sunIntensity) ? node._sunIntensity : base.sunIntensity
     const sunColor = isString(node?._sunColor) ? node._sunColor : base.sunColor
     const fogNear = isNumber(node?._fogNear) ? node._fogNear : base.fogNear
     const fogFar = isNumber(node?._fogFar) ? node._fogFar : base.fogFar
@@ -200,6 +201,18 @@ export class ClientEnvironment extends System {
     this.sky.rotation.y = rotationY
     this.sky.matrixWorld.compose(this.sky.position, this.sky.quaternion, this.sky.scale)
 
+    // Match directional shadows to the photographed sun, only for the opt-in realism preview.
+    if (hdrTexture && globalThis.env?.PUBLIC_OASIS_SUNNY === '1' && hdrUrl === globalThis.env?.PUBLIC_OASIS_PHOTO_SKY && !node?._sunDirection) {
+      const image = hdrTexture.image
+      const decode = hdrTexture.type === THREE.HalfFloatType ? THREE.DataUtils.fromHalfFloat : x => x
+      const measured = measurePhotoSun(image?.data,image?.width,image?.height,decode)
+      if (measured) {
+        sunDirection = new THREE.Vector3(...measured.towardsSun).applyAxisAngle(new THREE.Vector3(0,1,0),rotationY).negate()
+        sunIntensity = 3
+        scene.environmentIntensity = .65
+        console.log('OASIS_PHOTO_SUN '+JSON.stringify({direction:sunDirection.toArray(),contrast:measured.contrast}))
+      }
+    }
     this.csm.lightDirection = sunDirection
 
     for (const light of this.csm.lights) {
