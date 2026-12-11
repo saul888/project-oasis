@@ -28,7 +28,8 @@ export class RealityTaskService{
  }
  async resetWorkbench(){
   if(this.busy)return {error:'Workbench is busy.'}
-  if(!this.workbench?.completed)return {error:'Finish the current workbench task before starting a new scene.'}
+  if(Date.now()-this.last<1500)return {error:'Wait before resetting the shared workbench.'}
+  this.last=Date.now()
   this.busy=true
   try{await this.newWorkbench();return {workbench:this.publicWorkbench()}}catch{return {error:'Unable to create workbench.'}}finally{this.busy=false}
  }
