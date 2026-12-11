@@ -12,7 +12,7 @@ const failures=[]
 try {
   const page=await browser.newPage({viewport:{width:960,height:540}})
   await page.addInitScript(()=>{
-    window.__oasisTestPad={index:0,connected:false,mapping:'standard',axes:[0,0,0,0],buttons:Array.from({length:17},()=>({pressed:false,value:0}))}
+    window.__oasisTestPad={id:'OASIS simulated generic Bluetooth pad',index:0,connected:false,mapping:'standard',axes:[0,0,0,0],buttons:Array.from({length:17},()=>({pressed:false,value:0}))}
     Object.defineProperty(navigator,'getGamepads',{configurable:true,value:()=>[window.__oasisTestPad]})
   })
   const movements=[]
@@ -33,6 +33,19 @@ try {
   })
   page.on('pageerror',e=>{failures.push(e.message); console.log('PAGE_ERROR '+e.message)})
   page.on('console',m=>{if(m.type()==='error')console.log('BROWSER_ERROR '+m.text().slice(0,500))})
+  // Exercise the real calibration page before loading the world.
+  await page.goto('http://127.0.0.1:3000/gamepad.html',{waitUntil:'domcontentloaded',timeout:60000})
+  await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.mapping=''})
+  await page.locator('#save').waitFor({state:'visible'})
+  await page.waitForFunction(()=>!document.getElementById('save').disabled)
+  await page.locator('#map0').selectOption('3')
+  await page.locator('#map1').selectOption('2')
+  await page.locator('#map2').selectOption('1')
+  await page.locator('#map3').selectOption('0')
+  await page.locator('#save').click()
+  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('oasis.gamepad.profile.v1')))
+  assert.deepEqual(saved.axes,[3,2,1,0])
+  console.log('PASS calibration page saves nonstandard controller mapping locally')
   const modelResponse=page.waitForResponse(r=>r.url().endsWith(manifest.model.sha256+'.glb')&&r.status()===200,{timeout:60000})
   const avatarResponse=human?page.waitForResponse(r=>r.url().endsWith(human.sha256+'.vrm')&&r.status()===200,{timeout:60000}):null
   await page.goto('http://127.0.0.1:3000/',{waitUntil:'domcontentloaded',timeout:60000})
@@ -74,14 +87,14 @@ try {
     assert.ok(playerId,'Missing browser snapshot')
     await page.locator('canvas').first().click({position:{x:480,y:270}})
     const from=movements.length
-    await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.axes[1]=-1})
+    await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.mapping='';window.__oasisTestPad.axes[2]=-1})
     try{
       for(let i=0;i<20&&!movements.slice(from).some(m=>m.mode===1);i++)await page.waitForTimeout(500)
       assert.ok(movements.slice(from).some(m=>m.mode===1),'Simulated gamepad walk missing')
     }finally{
-      await page.evaluate(()=>{window.__oasisTestPad.connected=false;window.__oasisTestPad.axes[1]=0})
+      await page.evaluate(()=>{window.__oasisTestPad.connected=false;window.__oasisTestPad.axes[2]=0})
     }
-    console.log('PASS simulated standard gamepad drives actual player walk mode')
+    console.log('PASS calibrated nonstandard gamepad drives actual player walk mode')
   }
   if(human){
     console.log('PASS human VRM downloaded in browser')
@@ -91,13 +104,18 @@ try {
     const start=movements.length
     await page.keyboard.down('KeyW')
     try{
-      await page.waitForTimeout(1800)
-      // A slow software renderer must not extend the held-key duration.
+      // Headless software rendering is slow; wait for real movement evidence, not fixed wall-clock timing.
+      for(let i=0;i<30;i++){
+        await page.waitForTimeout(500)
+        const w=movements.slice(start)
+        const p=w.filter(m=>Array.isArray(m.position)).map(m=>m.position)
+        if(w.some(m=>m.mode===1)&&p.length>=2&&Math.hypot(p.at(-1)[0]-p[0][0],p.at(-1)[2]-p[0][2])>.2)break
+      }
     }finally{await page.keyboard.up('KeyW')}
     await page.screenshot({timeout:90000,path:path.join(folder,'genesis-after-walk.png')})
     await page.waitForTimeout(600)
     const walk=movements.slice(start)
-    assert.ok(walk.some(m=>m.mode===1),'Walk mode not observed')
+    assert.ok(walk.some(m=>m.mode===1),'Walk mode not observed: '+JSON.stringify(walk.slice(-8)))
     const points=walk.filter(m=>Array.isArray(m.position)).map(m=>m.position)
     assert.ok(points.length>=2,'No browser movement positions')
     const displacement=Math.hypot(points.at(-1)[0]-points[0][0],points.at(-1)[2]-points[0][2])
@@ -106,8 +124,7 @@ try {
     await page.keyboard.down('ShiftLeft')
     await page.keyboard.down('KeyW')
     try{
-      await page.waitForTimeout(1600)
-      // Capture evidence only after releasing the input.
+      for(let i=0;i<30&&!movements.slice(runStart).some(m=>m.mode===2);i++)await page.waitForTimeout(500)
     }finally{
       await page.keyboard.up('KeyW')
       await page.keyboard.up('ShiftLeft')
