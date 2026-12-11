@@ -1,3 +1,4 @@
+import { findWalkingSpawn, bodyClear } from '../extras/realityWalk'
 import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
 import { REALITY_GUIDE, GUIDE_NAME, realityResident, chooseGuideRoute, guidePose, answerRealityGuide } from '../extras/realityResident'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
@@ -54,6 +55,10 @@ export class ServerNetwork extends System {
       if(grid.captureSha256!==capture.sha256)throw Error('Collision capture mismatch')
       this.realityCollision=createRealityCollision(grid)
       if(this.realityCollision.hit(REALITY_SPAWN))throw Error('Captured spawn obstructed')
+      const spawn=findWalkingSpawn(this.realityCollision,REALITY_SPAWN)
+      if(!spawn)throw Error('No body-clear walking spawn found')
+      this.spawn.position=spawn
+      console.log('REALITY_WALK_SPAWN '+JSON.stringify(spawn))
     }
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
@@ -552,7 +557,7 @@ export class ServerNetwork extends System {
       const elapsed=now-(socket.realityMotionTime??now-.1)
       if(elapsed<.05)return
       socket.realityMotionTime=now
-      if(!validRealityMotion(entity.data.position,data.p,elapsed)||!this.realityCollision.clear(entity.data.position,data.p)){
+      if(!validRealityMotion(entity.data.position,data.p,elapsed)||!bodyClear(this.realityCollision,entity.data.position,data.p)){
         socket.send('entityModified',{id:data.id,p:entity.data.position})
         return
       }
