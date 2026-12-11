@@ -1,0 +1,34 @@
+name: OASIS adaptive task
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/reality-engine/object-discovery.mjs
+      - experiments/reality-engine/adaptive-task*
+      - scripts/oasis-adaptive-task-check.mjs
+      - .github/workflows/oasis-adaptive-task.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-adaptive-task-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify adaptive task completion
+        run: |
+          set -o pipefail
+          node scripts/oasis-adaptive-task-check.mjs | tee "$RUNNER_TEMP/adaptive-task-results.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adaptive-task-evidence
+          path: ${{ runner.temp }}/adaptive-task-results.txt
+          retention-days: 7
