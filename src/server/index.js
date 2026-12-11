@@ -154,6 +154,8 @@ if (process.env.WORLD === REALITY_WORLD) {
     'engine/LICENSE': ['engine/LICENSE','text/plain; charset=utf-8'],
     'session.js': ['session.js','text/javascript; charset=utf-8'],
     'apartment.sog': ['apartment.sog','application/octet-stream'],
+    'apartment-reduced.sog': ['apartment-reduced.sog','application/octet-stream'],
+    'reduced.json': ['reduced.json','application/json'],
     'capture.json': ['capture.json','application/json'],
     'collision.json': ['collision.json','application/json'],
     'human.glb': ['human.glb','model/gltf-binary'],
