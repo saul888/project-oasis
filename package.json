@@ -39,7 +39,7 @@
     "@fastify/compress": "^8.0.1",
     "@fastify/cors": "^10.0.1",
     "@fastify/multipart": "^9.0.1",
-    "@fastify/static": "^8.0.1",
+    "@fastify/static": "11.0.0",
     "@fastify/websocket": "^11.0.1",
     "@firebolt-dev/css": "^0.4.3",
     "@firebolt-dev/jsx": "^0.4.3",
@@ -78,7 +78,7 @@
   "devDependencies": {
     "@babel/eslint-parser": "^7.23.10",
     "@babel/preset-react": "^7.23.10",
-    "esbuild": "^0.24.0",
+    "esbuild": "0.28.2",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react": "^7.34.0",
@@ -87,7 +87,7 @@
   },
   "engines": {
     "npm": ">=10.0.0",
-    "node": "22.11.0"
+    "node": "22.24.0"
   },
   "overrides": {
     "three": "^0.173.0"
