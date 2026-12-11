@@ -18,7 +18,7 @@ function cameraPixels(objects,cam,seed){
  const random=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return rng/4294967296}
  for(let i=0;i<data.length;i+=3){const b=12+Math.floor(random()*16);data.set([b,b,b],i)}
  // Draw far-to-near; occlusions must be detected by the perception pipeline.
- const sorted=objects.slice().sort((a,b)=>a.position[cam.depth]-b.position[cam.depth])
+ const sorted=objects.slice().sort((a,b)=>(cam.reverse?-1:1)*(a.position[cam.depth]-b.position[cam.depth]))
  for(const o of sorted){
   const [a,b]=cam.axes.map(i=>toPixel(shift(o.position,i))),r=o.radius/unit
   for(let y=Math.max(0,Math.floor(b-r));y<Math.min(SENSOR_SIZE,Math.ceil(b+r));y++)for(let x=Math.max(0,Math.floor(a-r));x<Math.min(SENSOR_SIZE,Math.ceil(a+r));x++){
@@ -32,9 +32,13 @@ function cameraPixels(objects,cam,seed){
  return {name:cam.name,width:SENSOR_SIZE,height:SENSOR_SIZE,data}
 }
 // Simulator-side sensor adapter. The planner gets pixels and calibrated camera metadata only.
-export function captureTask(task,seed=17){
+export function captureTask(task,seed=17,views=['xz','xy','zy']){
  const objects=[{role:'cargo',position:joints(task.pick)[2],radius:task.radius},{role:'goal',position:joints(task.place)[2],radius:.19},...task.obstacles.map(o=>({role:'obstacle',position:o.center,radius:o.radius}))]
- return cameras.map((cam,i)=>cameraPixels(objects,cam,seed+i))
+ return views.map((name,i)=>{
+  const base=cameras.find(c=>c.name===name||c.name+'-reverse'===name)
+  if(!base)throw Error('Unknown calibrated viewpoint')
+  return cameraPixels(objects,{...base,name,reverse:name.endsWith('-reverse')},seed+i)
+ })
 }
 function classify(r,g,b){
  if(b>r*2&&b>g*1.35&&b>100)return 'cargo'
@@ -101,7 +105,9 @@ export function inverseTarget(position,obstacles,radius=0){
 }
 // No original joint targets, object coordinates or hidden contact law passed to the planner.
 export function planFromImages(frames,start=HOME){
- const seen=reconstruct(frames)
+ return planFromReconstruction(reconstruct(frames),start)
+}
+export function planFromReconstruction(seen,start=HOME){
  if(!seen.ok)return seen
  const {cargo,goal,obstacle}=seen.objects
  const obstacles=obstacle?[{center:obstacle.position,radius:obstacle.radius+obstacle.uncertainty}]:[]
