@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OASIS controller setup</title>
+<style>body{font:16px system-ui;background:#111827;color:#e5e7eb;margin:32px auto;max-width:680px;padding:0 20px}h1{font-size:28px}fieldset{border:1px solid #475569;border-radius:12px;padding:16px;margin:16px 0}label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0}select,button{font:inherit;padding:8px;color:inherit;background:#263247;border:1px solid #64748b;border-radius:6px}pre{overflow:auto;white-space:pre-wrap;color:#cbd5e1}button{cursor:pointer}a{color:#93c5fd}.muted{color:#94a3b8}</style>
+<h1>OASIS controller setup</h1><p>Pair your Bluetooth controller in Windows, click this page, and press any controller button. Use the live values to identify your sticks and buttons.</p>
+<p id="status" role="status">Waiting for controller input.</p><label>Controller<select id="device"></select></label><pre id="live"></pre>
+<fieldset><legend>Custom mapping</legend><p class="muted">Standard controllers work automatically. Save a custom mapping only if the default layout is incorrect.</p><div id="mapping"></div><button id="save" disabled>Save mapping</button> <button id="reset">Use default mapping</button></fieldset>
+<p id="result" role="status"></p><p><a href="/">Return to OASIS</a></p>
+<script>
+const key='oasis.gamepad.profile.v1', el=id=>document.getElementById(id), axes=['Move left/right','Move forward/back','Look left/right','Look up/down'], buttons=['Jump','Sprint','Toggle camera'];
+const map=el('mapping');
+for(let i=0;i<7;i++){
+ const label=document.createElement('label'), title=document.createElement('span'), field=document.createElement('select');title.textContent=(i<4?axes[i]:buttons[i-4]);field.id='map'+i;label.append(title,field);
+ if(i<4){const inv=document.createElement('input');inv.type='checkbox';inv.id='inv'+i;inv.setAttribute('aria-label','Invert '+axes[i]);label.append('Invert',inv)}
+ map.append(label)
+}
+let previous='',selected=null;
+function options(field,n,value){field.replaceChildren();for(let i=0;i<n;i++){const option=document.createElement('option');option.value=i;option.textContent=String(i);field.append(option)}field.value=String(Math.min(value,Math.max(n-1,0)))}
+function configure(p){let profile;try{profile=JSON.parse(localStorage.getItem(key))}catch{}const matching=profile?.id===p.id;
+ for(let i=0;i<4;i++){options(el('map'+i),p.axes.length,matching?profile.axes[i]:i);el('inv'+i).checked=matching?!!profile.invert[i]:false}
+ for(let i=0;i<3;i++)options(el('map'+(4+i)),p.buttons.length,matching?profile.buttons[i]:[0,5,3][i]);
+}
+function loop(){
+ try{
+  const pads=Array.from(navigator.getGamepads?.()||[]).filter(p=>p?.connected&&p.mapping!=='xr-standard');
+  const signature=pads.map(p=>p.index+':'+p.id).join('|');
+  if(signature!==previous){previous=signature;const old=el('device').value;el('device').replaceChildren();for(const p of pads){const o=document.createElement('option');o.value=p.index;o.textContent=p.id;el('device').append(o)}if(pads.some(p=>String(p.index)===old))el('device').value=old;selected=null}
+  const p=pads.find(p=>String(p.index)===el('device').value);
+  if(!p){el('status').textContent='No controller detected. Press a button after pairing.';el('live').textContent='';el('save').disabled=true;selected=null;return}
+  el('status').textContent='Connected: '+(p.mapping||'custom / unmapped')+' layout';
+  el('live').textContent='Axes\n'+p.axes.map((v,i)=>i+': '+v.toFixed(2)).join('   ')+'\n\nButtons\n'+p.buttons.map((b,i)=>i+': '+(b.pressed?'PRESSED':b.value.toFixed(2))).join('   ');
+  if(selected!==p.index){selected=p.index;configure(p)}
+  el('save').disabled=p.axes.length<4||p.buttons.length<3;
+ }catch(e){el('status').textContent='Controller API unavailable: '+e.message;el('save').disabled=true}
+ finally{requestAnimationFrame(loop)}
+}
+el('save').onclick=()=>{const p=Array.from(navigator.getGamepads()).find(p=>p?.index===selected);if(!p)return;const a=Array.from({length:4},(_,i)=>Number(el('map'+i).value)),b=Array.from({length:3},(_,i)=>Number(el('map'+(i+4)).value));if(new Set(a).size!==4||new Set(b).size!==3){el('result').textContent='Choose distinct axes and buttons.';return}localStorage.setItem(key,JSON.stringify({id:p.id,axes:a,invert:a.map((_,i)=>el('inv'+i).checked),buttons:b}));el('result').textContent='Mapping saved on this browser. Return to OASIS.'};
+el('reset').onclick=()=>{localStorage.removeItem(key);selected=null;el('result').textContent='Default mapping restored.'};loop();
+</script></html>
