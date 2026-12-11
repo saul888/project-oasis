@@ -1,3 +1,4 @@
+export {HUMAN_JOINTS,createHumanMotion,updateHumanMotion} from '../../src/core/extras/humanMotion.js'
 import {readPacket,writePacket} from '../../src/core/packets.js'
 import {boundRealityPosition,validRealityPosition,REALITY_SPAWN,createRealityCollision} from '../../src/core/extras/realitySpace.js'
 export {boundRealityPosition,REALITY_SPAWN,createRealityCollision}
