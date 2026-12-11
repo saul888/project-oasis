@@ -157,6 +157,8 @@ if (process.env.WORLD === REALITY_WORLD) {
     'apartment-reduced.sog': ['apartment-reduced.sog','application/octet-stream'],
     'reduced.json': ['reduced.json','application/json'],
     'capture.json': ['capture.json','application/json'],
+    'hall.json': ['hall.json','application/json'],
+    'hall.sog': ['hall.sog','application/octet-stream'],
     'collision.json': ['collision.json','application/json'],
     'human.glb': ['human.glb','model/gltf-binary'],
     'human.json': ['human.json','application/json'],
