@@ -51,7 +51,34 @@ try {
    })
    document.getElementById('guide').hidden=false
    document.getElementById('human-credit').hidden=false
-   document.getElementById('guide').onsubmit=e=>{e.preventDefault();const input=document.getElementById('question');session.ask(input.value);input.value='';canvas.focus()}
+   let localAI=null,busy=false
+   const aiButton=document.getElementById('local-ai'),aiStatus=document.getElementById('ai-status')
+   aiButton.onclick=async()=>{
+     if(localAI){localAI.destroy();localAI=null;aiButton.textContent='Enable on-device AI (if already installed)';aiStatus.textContent='Default: server rule-based guide.';return}
+     aiButton.disabled=true
+     try{
+       const api=globalThis.LanguageModel
+       const config={initialPrompts:[{role:'system',content:'You are Ari, a fictional virtual-world guide. The player is exploring an apartment reconstructed from photographs. WASD and left stick move, mouse drag and right stick look, Q/E change height. Collisions are approximate. You cannot change the world, execute actions or access personal data. Be concise and acknowledge uncertainty. You are AI, not a human.'}]}
+       if(!api||await api.availability(config)!=='available'){aiStatus.textContent='No ready on-device model. No download started; using the server guide.';return}
+       localAI=await api.create(config)
+       aiStatus.textContent='Local generative AI enabled; responses are private to this browser and may be inaccurate.'
+       aiButton.textContent='Disable on-device AI'
+     }catch{aiStatus.textContent='On-device AI unavailable. Using the server guide.'}
+     finally{aiButton.disabled=false}
+   }
+   document.getElementById('guide').onsubmit=async e=>{
+     e.preventDefault();if(busy)return
+     const input=document.getElementById('question'),q=input.value.trim()
+     if(!q)return
+     input.value='';canvas.focus()
+     if(!localAI){session.ask(q);return}
+     busy=true
+     try{
+       const answer=await localAI.prompt(q,{signal:AbortSignal.timeout(20000)})
+       document.getElementById('answer').textContent='Ari (local AI): '+String(answer).slice(0,1200)
+     }catch{session.ask(q)}
+     finally{busy=false}
+   }
    document.getElementById('reset').onclick=()=>location.reload()
  }
  const markers=new Map()
