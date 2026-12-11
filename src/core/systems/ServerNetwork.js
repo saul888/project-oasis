@@ -1,3 +1,4 @@
+import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion } from '../extras/realitySpace'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
 import { writePacket } from '../packets'
@@ -44,6 +45,7 @@ export class ServerNetwork extends System {
     // get spawn
     const spawnRow = await this.db('config').where('key', 'spawn').first()
     this.spawn = JSON.parse(spawnRow?.value || defaultSpawn)
+    if (process.env.WORLD === REALITY_WORLD) this.spawn = {position:REALITY_SPAWN.slice(),quaternion:[0,0,0,1]}
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
     for (const blueprint of blueprints) {
@@ -121,6 +123,7 @@ export class ServerNetwork extends System {
   }
 
   enqueue(socket, method, data) {
+    if (process.env.WORLD === REALITY_WORLD && !['onEntityModified','onPing'].includes(method)) return
     this.queue.push([socket, method, data])
   }
 
@@ -238,6 +241,8 @@ export class ServerNetwork extends System {
       let name = params.name
       let avatar = params.avatar
 
+      if (process.env.WORLD === REALITY_WORLD) { authToken = null; name = null; avatar = null }
+
       // get or create user
       let user
       if (authToken) {
@@ -283,7 +288,7 @@ export class ServerNetwork extends System {
           quaternion: this.spawn.quaternion.slice(),
           owner: socket.id, // deprecated, same as userId
           userId: user.id, // deprecated, same as userId
-          name: name || user.name,
+          name: process.env.WORLD === REALITY_WORLD ? 'Visitor '+user.id.slice(0,6) : name || user.name,
           health: HEALTH_MAX,
           avatar: user.avatar || this.world.settings.avatar?.url || 'asset://avatar.vrm',
           sessionAvatar: avatar || null,
@@ -501,6 +506,22 @@ export class ServerNetwork extends System {
     if (!data || typeof data !== 'object' || typeof data.id !== 'string') return
     const entity = this.world.entities.get(data.id)
     if (!entity) return
+    if (process.env.WORLD === REALITY_WORLD) {
+      // Separate, private capture preview: only finite, bounded self-motion is accepted.
+      if (!entity.isPlayer || entity.data.id !== socket.player?.data.id || Object.keys(data).some(k=>!['id','p'].includes(k))) return
+      const now=this.getTime()
+      const elapsed=now-(socket.realityMotionTime??now-.1)
+      if(elapsed<.05)return
+      socket.realityMotionTime=now
+      if(!validRealityMotion(entity.data.position,data.p,elapsed)){
+        socket.send('entityModified',{id:data.id,p:entity.data.position})
+        return
+      }
+      const pose={id:data.id,p:data.p}
+      entity.modify(pose)
+      this.send('entityModified',pose,socket.id)
+      return
+    }
     // A client may update its own movement/profile, never its rank or another player.
     if (entity.isPlayer) {
       if (entity.data.id !== socket.player.data.id) return
