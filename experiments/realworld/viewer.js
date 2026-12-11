@@ -202,6 +202,41 @@ try {
    document.getElementById('reset').onclick=()=>location.reload()
  }
  const markers=new Map()
+ // Use calibrated parent-space axes, so the imported skeleton's FBX rotations
+ // do not turn a nominal knee bend into a sideways twist.
+ function buildHumanRig(entity){
+   const rig={}
+   for(const key of net.HUMAN_JOINTS){
+     const node=boneNames[key]&&entity.findByName(boneNames[key])
+     if(!node)continue
+     const rest=node.getLocalRotation().clone()
+     const inverse=node.parent.getRotation().clone().invert()
+     const axes=[new pc.Vec3(1,0,0),new pc.Vec3(0,1,0),new pc.Vec3(0,0,1)].map(axis=>inverse.transformVector(axis).normalize())
+     if(key==='leftUpperArm'||key==='rightUpperArm'){
+       const child=entity.findByName(boneNames[key.replace('Upper','Lower')])
+       if(child){
+         const direction=child.getPosition().clone().sub(node.getPosition()).normalize()
+         const sign=Math.sign(direction.x)|| (key.startsWith('left')?1:-1)
+         const relaxed=new pc.Vec3(sign*.22,-.97,0).normalize()
+         const axis=new pc.Vec3().cross(direction,relaxed)
+         if(axis.length()>.001){
+           const angle=Math.acos(Math.max(-1,Math.min(1,direction.dot(relaxed))))*180/Math.PI
+           rest.copy(new pc.Quat().setFromAxisAngle(inverse.transformVector(axis.normalize()),Math.min(100,angle)).mul(rest))
+         }
+       }
+     }
+     rig[key]={node,rest,axes}
+   }
+   return rig
+ }
+ function applyHumanPose(rig,pose){
+   for(const [key,joint] of Object.entries(rig)){
+     const angles=pose.angles[key]||[0,0,0]
+     const q=joint.rest.clone()
+     for(let i=0;i<3;i++)q.copy(new pc.Quat().setFromAxisAngle(joint.axes[i],angles[i]).mul(q))
+     joint.node.setLocalRotation(q)
+   }
+ }
  function syncHumans(dt){
    const self=session?.state()?.id
    const visiblePeers=third&&self?[...peers,{id:self,name:'You',position:eye.slice()}]:peers
@@ -213,28 +248,29 @@ try {
        const entity=human.resource.instantiateRenderEntity({castShadows:false,receiveShadows:false})
        app.root.addChild(entity)
        entity.setPosition(peer.position[0],peer.position[1]-1.55,peer.position[2])
-       const joints={}
-       for(const key of ['leftUpperLeg','rightUpperLeg','leftLowerLeg','rightLowerLeg','leftUpperArm','rightUpperArm']){
-         const joint=entity.findByName(boneNames[key]);if(joint)joints[key]={node:joint,rest:joint.getLocalRotation().clone()}
-       }
-       entry={entity,joints,phase:0,target:peer.position.slice(),moving:false};avatars.set(peer.id,entry)
+       const joints=buildHumanRig(entity)
+       entry={entity,joints,motion:net.createHumanMotion(),target:peer.position.slice(),moving:false,mode:'idle',basePosition:entity.getPosition().clone()};avatars.set(peer.id,entry)
      }
-     const p=entry.entity.getPosition(),target=new pc.Vec3(peer.position[0],peer.position[1]-1.55,peer.position[2])
-     const d=target.clone().sub(p),distance=d.length()
+     const p=entry.basePosition,target=new pc.Vec3(peer.position[0],peer.position[1]-1.55,peer.position[2])
+     const delta=target.clone().sub(p),distance=delta.length(),velocity=delta.clone().mulScalar(8)
      entry.moving=distance>.025
-     if(entry.moving){
-       if(Math.hypot(d.x,d.z)>.01)entry.entity.setEulerAngles(0,Math.atan2(d.x,d.z)*180/Math.PI,0)
-       entry.entity.setPosition(p.clone().lerp(p,target,Math.min(1,dt*8)))
-       entry.phase+=dt*9
-     }
-     const stride=entry.moving?Math.sin(entry.phase):0
-     for(const [key,joint] of Object.entries(entry.joints)){
-       const side=key.startsWith('left')?1:-1
-       const amplitude=key.includes('UpperLeg')?22:key.includes('LowerLeg')?13:12
-       const angle=stride*side*amplitude*(key.includes('Arm')?-1:1)
-       joint.node.setLocalRotation(joint.rest.clone().mul(new pc.Quat().setFromEulerAngles(angle,0,0)))
-     }
-     // Hide overlapping remote character at identical spawn, rather than intersecting camera.
+     p.lerp(p,target,1-Math.exp(-dt*8))
+     let lookYaw=null,lookPitch=0
+     // The guide turns its head toward a nearby visitor; gaze is local presentation,
+     // not a new sensor or server-side perception capability.
+     if(peer.id==='reality-guide-01'){
+       const near=[{position:eye},...peers.filter(p=>p.id!==peer.id)].sort((a,b)=>Math.hypot(...a.position.map((x,i)=>x-peer.position[i]))-Math.hypot(...b.position.map((x,i)=>x-peer.position[i])))[0]
+       if(near){
+         const v=near.position.map((x,i)=>x-peer.position[i]),horizontal=Math.hypot(v[0],v[2])
+         if(horizontal>.2&&horizontal<3.5){lookYaw=Math.atan2(v[0],v[2])*180/Math.PI;lookPitch=-Math.atan2(v[1],horizontal)*180/Math.PI}
+       }
+     }else if(peer.id===self){lookYaw=yaw+180;lookPitch=pitch}
+     const grounded=destination==='apartment'&&peer.position[1]<.48
+     const pose=net.updateHumanMotion(entry.motion,{dt,velocity:velocity.toArray(),grounded,lookYaw,lookPitch})
+     entry.mode=pose.mode
+     entry.entity.setEulerAngles(0,pose.yaw,0)
+     entry.entity.setPosition(p.x,p.y+pose.bob,p.z)
+     applyHumanPose(entry.joints,pose)
      entry.entity.enabled=target.clone().sub(camera.getPosition()).length()>1.7
    }
  }
@@ -295,7 +331,7 @@ try {
   if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now;if(autoQuality){slowWindows=fps<24?slowWindows+1:0;fastWindows=fps>50?fastWindows+1:0;const next=net.graphicsScale(ratio,fps,slowWindows,fastWindows);if(next!==ratio){ratio=next;resize();slowWindows=fastWindows=0}}}
  })
  if(!session)status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),destination,detail:lowDetail?'low':'high',walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,workbench:()=>workbenchState?{version:workbenchState.version,completed:workbenchState.completed,cargo:workbenchState.cargo,goal:workbenchState.goal,rendered:workbenchRoot?.children.length||0}:null,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),destination,detail:lowDetail?'low':'high',walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,workbench:()=>workbenchState?{version:workbenchState.version,completed:workbenchState.completed,cargo:workbenchState.cargo,goal:workbenchState.goal,rendered:workbenchRoot?.children.length||0}:null,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving,mode:e.mode,speed:e.motion.speed,phase:e.motion.phase,gazeYaw:e.motion.gazeYaw,rotations:Object.fromEntries(Object.entries(e.joints).map(([k,j])=>[k,[j.node.getLocalRotation().x,j.node.getLocalRotation().y,j.node.getLocalRotation().z,j.node.getLocalRotation().w]]))}))}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
