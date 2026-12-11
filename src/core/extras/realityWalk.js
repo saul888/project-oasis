@@ -7,6 +7,21 @@ const bodyOffsets=[0,-.42,-.84,-1.26]
 export function bodyClear(collision,from,to){
  return bodyOffsets.every(y=>collision.clear([from[0],from[1]+y,from[2]],[to[0],to[1]+y,to[2]]))
 }
+// Search near the photographed starting viewpoint for a full-body-clear spawn.
+// Require room to walk toward the capture and jump, not merely a clear camera centre.
+export function findWalkingSpawn(collision,preferred){
+ const candidates=[]
+ for(let dx=-12;dx<=12;dx++)for(let dz=-12;dz<=12;dz++){
+  const p=[preferred[0]+dx*.25,GROUND_EYE,preferred[2]+dz*.25]
+  const distance=Math.hypot(p[0],p[2])
+  if(distance<.1)continue
+  const forward=[p[0]-.75*p[0]/distance,p[1],p[2]-.75*p[2]/distance]
+  if(!bodyClear(collision,p,forward)||!bodyClear(collision,p,[p[0],p[1]+.5,p[2]])||!bodyClear(collision,forward,[forward[0],forward[1]+.5,forward[2]]))continue
+  candidates.push({p,score:dx*dx+dz*dz})
+ }
+ candidates.sort((a,b)=>a.score-b.score)
+ return candidates[0]?.p||null
+}
 export function createWalker(collision,spawn){
  const initial=[spawn[0],GROUND_EYE,spawn[2]]
  if(!bodyClear(collision,initial,initial))return null
