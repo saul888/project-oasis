@@ -50,6 +50,7 @@ export function createDiscoveryOracle(scene,{move=false,unavailable=false,instru
    const t=target()
    if(!t||!clearEdge(q,next,t.obstacles,held?t.selected.radius:0))return {ok:false,reason:'collision interlock'}
    q=next.slice();steps++
+   if(held){t.selected.center=joints(q)[2];t.selected.q=q.slice()}
    if(move&&!changed&&!held){changed=true;moveTarget()}
    return {ok:true,revision:world.revision}
   },
