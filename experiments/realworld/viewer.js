@@ -1,8 +1,8 @@
 import * as pc from './engine/playcanvas.mjs'
 const canvas=document.getElementById('scene'), status=document.getElementById('status'), metrics=document.getElementById('metrics')
+const params=new URLSearchParams(location.search)
+const requested=params.get('backend')==='webgl'?'webgl':'webgpu'
 try {
- const params=new URLSearchParams(location.search)
- const requested=params.get('backend')==='webgl'?'webgl':'webgpu'
  const device=await pc.createGraphicsDevice(canvas,{deviceTypes:[requested==='webgpu'?pc.DEVICETYPE_WEBGPU:pc.DEVICETYPE_WEBGL2],antialias:false})
  const options=new pc.AppOptions()
  options.graphicsDevice=device
@@ -11,7 +11,7 @@ try {
  const app=new pc.AppBase(canvas)
  app.init(options)
  let ratio=1
- function resize(){device.maxPixelRatio=ratio;app.resizeCanvas(Math.floor(innerWidth*ratio),Math.floor(innerHeight*ratio))}
+ function resize(){device.maxPixelRatio=1;app.setCanvasResolution(pc.RESOLUTION_FIXED,Math.max(1,Math.floor(innerWidth*ratio)),Math.max(1,Math.floor(innerHeight*ratio)))}
  resize();addEventListener('resize',resize)
  const camera=new pc.Entity('Camera')
  camera.addComponent('camera',{clearColor:new pc.Color(.12,.14,.17),fov:60,nearClip:.03,farClip:150})
@@ -51,9 +51,20 @@ try {
   const speed=(keys.has('ShiftLeft')||keys.has('ShiftRight')||p?.buttons[5]?.pressed?3:1.5)*dt
   camera.translateLocal(x*speed,0,z*speed);camera.translate(0,y*speed,0)
   frames++;const now=performance.now()
-  if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now}
+  if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now}
  })
  status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,position:()=>camera.getPosition().toArray(),fps:()=>fps}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height]}
  console.log('REALITY_READY '+backend)
-} catch(e){status.textContent='Unable to load scene: '+e.message;console.error(e);window.__realityLab={ready:false,error:e.message}}
+ } catch(e){
+ const message=e?.message||String(e)
+ if(requested==='webgpu'&&!params.has('strict')){
+   status.textContent='WebGPU unavailable; switching to WebGL2…'
+   params.set('backend','webgl');params.set('fallback','1')
+   location.replace(location.pathname+'?'+params)
+ }else{
+   status.textContent='Unable to load scene: '+message
+   console.error(e)
+   window.__realityLab={ready:false,error:message}
+ }
+}
