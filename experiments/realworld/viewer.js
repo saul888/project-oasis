@@ -18,6 +18,8 @@ try {
  app.root.addChild(camera)
  let yaw=0,pitch=0
  let destination='apartment',hall=null
+ let leaveSession=async()=>{}
+ const navigate=async()=>{await leaveSession();location.replace(location.pathname+'?'+params)}
  const destinationButton=document.getElementById('destination')
  // The hall has its own camera calibration; never apply apartment physics to it.
  {
@@ -30,7 +32,7 @@ try {
          destination=params.get('scene')==='hall'?'hall':'apartment'
          destinationButton.hidden=false
          destinationButton.textContent=destination==='hall'?'Return to apartment':'Visit community hall'
-         destinationButton.onclick=()=>{params.set('scene',destination==='hall'?'apartment':'hall');params.delete('detail');location.replace(location.pathname+'?'+params)}
+         destinationButton.onclick=()=>{params.set('scene',destination==='hall'?'apartment':'hall');params.delete('detail');navigate()}
        }
      }
    }catch{}
@@ -53,7 +55,7 @@ try {
        lowDetail=params.get('detail')==='low'
        detailButton.hidden=false
        detailButton.textContent=lowDetail?'Use original detail':'Use reduced-detail scene'
-       detailButton.onclick=()=>{params.set('detail',lowDetail?'high':'low');location.replace(location.pathname+'?'+params)}
+       detailButton.onclick=()=>{params.set('detail',lowDetail?'high':'low');navigate()}
      }
    }
  }catch{}
@@ -101,11 +103,12 @@ try {
      onStatus:message=>status.textContent=message,
      onGuide:message=>document.getElementById('answer').textContent=message
    })
+   leaveSession=()=>session.close()
    document.getElementById('guide').hidden=destination==='hall'
    document.getElementById('human-credit').hidden=false
    document.getElementById('mode').hidden=destination==='hall'
    document.getElementById('mode').textContent=walker?'Switch to free flight':'Try grounded walking'
-   document.getElementById('mode').onclick=()=>{params.set('mode',walker?'fly':'walk');location.replace(location.pathname+'?'+params)}
+   document.getElementById('mode').onclick=()=>{params.set('mode',walker?'fly':'walk');navigate()}
    document.getElementById('view').hidden=!walker
    document.getElementById('view').onclick=()=>{third=!third}
    document.getElementById('auto-quality').hidden=false
@@ -198,7 +201,7 @@ try {
  canvas.addEventListener('pointerdown',e=>{drag=true;canvas.setPointerCapture(e.pointerId);canvas.focus()})
  canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointercancel',()=>drag=false)
  canvas.addEventListener('pointermove',e=>{if(drag){yaw-=e.movementX*.12;pitch=Math.max(-85,Math.min(85,pitch-e.movementY*.12))}})
- document.getElementById('reset').onclick=session?()=>location.reload():reset
+ document.getElementById('reset').onclick=session?navigate:reset
  document.getElementById('quality').onclick=()=>{autoQuality=false;document.getElementById('auto-quality').textContent='Auto quality: off';ratio=ratio===1?.65:1;resize();document.getElementById('quality').textContent=ratio===1?'Reduce resolution':'Restore resolution'}
  const backend=device.isWebGPU?'WebGPU':'WebGL2'
  let frames=0,windowStart=performance.now(),fps=0
