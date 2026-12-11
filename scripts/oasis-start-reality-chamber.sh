@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 out=world-reality-chamber
 mkdir -p "$out/vendor"
-cp experiments/reality-engine/{index.html,engine.mjs,demo.mjs,chamber.html,chamber-ui.mjs,continuous.mjs,manipulation.html,manipulation-ui.mjs,manipulation.mjs,perception.html,perception-ui.mjs,perception.mjs} "$out/"
+cp experiments/reality-engine/{index.html,engine.mjs,demo.mjs,chamber.html,chamber-ui.mjs,continuous.mjs,manipulation.html,manipulation-ui.mjs,manipulation.mjs,perception.html,perception-ui.mjs,perception.mjs,active-perception.mjs} "$out/"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 npm install --prefix "$tmp" --no-audit --no-fund --save-exact three@0.173.0
