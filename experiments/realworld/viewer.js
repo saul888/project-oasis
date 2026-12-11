@@ -29,6 +29,29 @@ try {
  splat.setEulerAngles(180,0,0)
  splat.addComponent('gsplat',{asset})
  app.root.addChild(splat)
+ let session=null, peers=[]
+ if(params.get('session')==='1'){
+   const net=await import('./session.js')
+   session=net.connectReality({
+     onCorrection:p=>camera.setPosition(...p),
+     onPlayers:list=>{peers=list},
+     onStatus:message=>status.textContent=message
+   })
+   document.getElementById('reset').onclick=()=>location.reload()
+ }
+ const markers=new Map()
+ function renderMarkers(){
+   for(const [id,node] of markers)if(!peers.some(p=>p.id===id)){node.remove();markers.delete(id)}
+   for(const peer of peers){
+     let node=markers.get(peer.id)
+     if(!node){node=document.createElement('div');node.className='peer-marker';node.textContent=peer.name;document.body.append(node);markers.set(peer.id,node)}
+     const pos=new pc.Vec3(...peer.position), delta=pos.clone().sub(camera.getPosition())
+     const screen=camera.camera.worldToScreen(pos)
+     const visible=delta.dot(camera.forward)>.15&&screen.x>=0&&screen.x<canvas.clientWidth&&screen.y>=0&&screen.y<canvas.clientHeight
+     node.hidden=!visible
+     if(visible){node.style.left=screen.x+'px';node.style.top=screen.y+'px'}
+   }
+ }
  const keys=new Set(),dead=v=>Math.abs(v||0)<.18?0:v
  addEventListener('keydown',e=>{if(['KeyW','KeyA','KeyS','KeyD','KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(e.code)){keys.add(e.code);e.preventDefault()}})
  addEventListener('keyup',e=>keys.delete(e.code));addEventListener('blur',()=>keys.clear())
@@ -36,7 +59,7 @@ try {
  canvas.addEventListener('pointerdown',e=>{drag=true;canvas.setPointerCapture(e.pointerId);canvas.focus()})
  canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointercancel',()=>drag=false)
  canvas.addEventListener('pointermove',e=>{if(drag){yaw-=e.movementX*.12;pitch=Math.max(-85,Math.min(85,pitch-e.movementY*.12))}})
- document.getElementById('reset').onclick=reset
+ document.getElementById('reset').onclick=session?()=>location.reload():reset
  document.getElementById('quality').onclick=()=>{ratio=ratio===1?.65:1;resize();document.getElementById('quality').textContent=ratio===1?'Reduce resolution':'Restore resolution'}
  const backend=device.isWebGPU?'WebGPU':'WebGL2'
  let frames=0,windowStart=performance.now(),fps=0
@@ -49,12 +72,20 @@ try {
   yaw-=dead(p?.axes[2])*110*dt;pitch=Math.max(-85,Math.min(85,pitch-dead(p?.axes[3])*85*dt))
   camera.setEulerAngles(pitch,yaw,0)
   const speed=(keys.has('ShiftLeft')||keys.has('ShiftRight')||p?.buttons[5]?.pressed?3:1.5)*dt
-  camera.translateLocal(x*speed,0,z*speed);camera.translate(0,y*speed,0)
+  // Limit combined input speed, then apply the shared exploration boundaries.
+  const magnitude=Math.max(1,Math.hypot(x,y,z))
+  camera.translateLocal(x*speed/magnitude,0,z*speed/magnitude);camera.translate(0,y*speed/magnitude,0)
+  if(session){
+    const p=camera.getPosition()
+    camera.setPosition(Math.max(-5,Math.min(5,p.x)),Math.max(-2,Math.min(3,p.y)),Math.max(-5,Math.min(9,p.z)))
+    session.send(camera.getPosition().toArray())
+    renderMarkers()
+  }
   frames++;const now=performance.now()
   if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now}
  })
- status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height]}
+ if(!session)status.textContent='Captured scene loaded'
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>camera.getPosition().toArray(),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
