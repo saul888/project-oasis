@@ -64,6 +64,17 @@ export class ServerNetwork extends System {
       const hall=await fs.readFile('world-reality-lab/hall.json','utf8').then(JSON.parse).catch(()=>null)
       this.realityHallEnabled=hall?.sha256===HALL_SHA
       this.realityTasks=new RealityTaskService(this.db)
+      await this.realityTasks.initWorkbench()
+      // Locate a small non-solid research hologram in surveyed free cells near the spawn.
+      this.workbenchAnchor=null
+      const [sx,sy,sz]=spawn
+      for(const dx of [0,.5,-.5,1,-1])for(const dz of [-1.5,-2,-1,-2.5]){
+        if(this.workbenchAnchor)continue
+        const p=[sx+dx,sy-.55,sz+dz]
+        const samples=[p,...[-.65,0,.65].flatMap(x=>[-.65,0,.65].flatMap(z=>[0,.5,1].map(y=>[p[0]+x,p[1]+y,p[2]+z])))]
+        if(samples.every(v=>!this.realityCollision.hit(v)))this.workbenchAnchor=p
+      }
+      console.log('REALITY_WORKBENCH_ANCHOR '+JSON.stringify(this.workbenchAnchor))
     }
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
@@ -370,7 +381,7 @@ export class ServerNetwork extends System {
         ai: this.world.ai.serialize(),
         blueprints: this.world.blueprints.serialize(),
         entities: this.world.entities.serialize().filter(e=>!reality||(e.type==='player'&&e.zone===zone)),
-        ...(reality?{zone}:{}),
+        ...(reality?{zone,...(zone==='apartment'?{workbench:{...this.realityTasks.publicWorkbench(),anchor:this.workbenchAnchor}}:{})}:{}),
         livekit,
         authToken: reality?null:authToken,
         hasAdminCode: reality?false:!!process.env.ADMIN_CODE,
@@ -402,14 +413,20 @@ export class ServerNetwork extends System {
     if (!Array.isArray(args) || !args.length || args.length > 30 || args.some(a=>typeof a!=='string'||a.length>180)) return
     if (process.env.WORLD === REALITY_WORLD){
       if(!this.realityGuide||socket.realityZone!=='apartment')return
-      if(args[0]==='task'){
+      if(args[0]==='task'||args[0]==='workbench'){
+        const shared=args[0]==='workbench'
         const now=this.getTime()
         if(now-(socket.realityTaskLast??-Infinity)<2)return
         socket.realityTaskLast=now
-        const evidence=await this.realityTasks.run(socket.id,args.slice(1).join(' '))
+        const instruction=args.slice(1).join(' ')
+        const evidence=shared&&instruction.trim().toLowerCase()==='reset'?await this.realityTasks.resetWorkbench():await this.realityTasks.run(socket.id,instruction,{shared})
+        if(evidence.workbench){
+          const update={...evidence.workbench,anchor:this.workbenchAnchor}
+          for(const peer of this.sockets.values())if(peer.realityZone==='apartment'&&!peer.closed)peer.send('realityWorkbench',update)
+        }
         if(socket.closed||this.sockets.get(socket.id)!==socket)return
-        const body=evidence.error||('Research chamber: '+(evidence.result.success?'validated placement':'declined — '+evidence.result.reason)+'. '+evidence.result.probes+' calibration probes; '+evidence.result.replans+' replans. Saved experience records: '+evidence.experienceCount+'.')
-        socket.send('chatAdded',{id:uuid(),from:GUIDE_NAME,fromId:REALITY_GUIDE,body,taskEvidence:evidence,createdAt:new Date().toISOString()})
+        const body=evidence.error||(!evidence.result?'Shared workbench reset.':('Research chamber: '+(evidence.result.success?'validated placement':'declined — '+evidence.result.reason)+'. '+evidence.result.probes+' calibration probes; '+evidence.result.replans+' replans. Saved experience records: '+evidence.experienceCount+'.'))
+        socket.send('chatAdded',{id:uuid(),from:GUIDE_NAME,fromId:REALITY_GUIDE,body,taskEvidence:{...evidence,workbench:undefined},createdAt:new Date().toISOString()})
         return
       }
       if(args[0]!=='guide')return
