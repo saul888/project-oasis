@@ -1,6 +1,38 @@
 import * as pc from './engine/playcanvas.mjs'
 const canvas=document.getElementById('scene'), status=document.getElementById('status'), metrics=document.getElementById('metrics')
 const params=new URLSearchParams(location.search)
+let taskTrace=null,taskAnimation=0
+const taskDialog=document.getElementById('task-dialog'),taskButton=document.getElementById('task-evidence')
+function drawTaskFrame(e,index){
+ const c=document.getElementById('task-preview'),ctx=c.getContext('2d'),f=e.frames[index]
+ if(!f)return
+ const project=p=>[280+46*(p[0]-.65*p[2]),256-46*(p[1]+.27*p[0]+.27*p[2])]
+ function line(points,color,width){ctx.beginPath();points.forEach((p,i)=>{const [x,y]=project(p);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.stroke()}
+ function circle(p,r,color){const [x,y]=project(p);ctx.beginPath();ctx.arc(x,y,r*46,0,2*Math.PI);ctx.fillStyle=color;ctx.fill()}
+ ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle='#0b1521';ctx.fillRect(0,0,c.width,c.height)
+ for(let i=-3;i<=3;i++){line([[i,0,-3],[i,0,3]],'#253a4f',1);line([[-3,0,i],[3,0,i]],'#253a4f',1)}
+ for(const o of e.geometry.obstacles)circle(o.center,o.radius,'#c18d4b')
+ circle(e.geometry.goal,.14,'#65dca5')
+ line(f.arm,'#b4c8db',9);for(const p of f.arm)circle(p,.12,'#6b8cab')
+ circle(f.cargo,e.geometry.radius,'#46a8fa')
+ ctx.fillStyle='#e2edf9';ctx.font='14px system-ui';ctx.fillText('Verified joint state '+(index+1)+' / '+e.frames.length+' · scene revision '+f.revision,12,22)
+}
+function playTask(){
+ if(!taskTrace||!taskDialog.open)return
+ const token=++taskAnimation,e=taskTrace
+ let i=0
+ const tick=()=>{if(token!==taskAnimation||!taskDialog.open)return;drawTaskFrame(e,i++);if(i<e.frames.length)setTimeout(tick,120)}
+ tick()
+}
+taskButton.onclick=()=>{if(taskTrace){taskDialog.showModal();playTask()}}
+document.getElementById('task-replay').onclick=playTask
+document.getElementById('task-close').onclick=()=>{taskAnimation++;taskDialog.close()}
+function receiveTask(e,message){
+ document.getElementById('answer').textContent=message
+ taskTrace=e?.result&&Array.isArray(e.frames)&&e.frames.length&&e.geometry?e:null
+ taskButton.hidden=!taskTrace
+ if(taskTrace)document.getElementById('task-summary').textContent=JSON.stringify({result:e.result,events:e.events,stored:e.stored,experienceCount:e.experienceCount},null,2)
+}
 const requested=params.get('backend')==='webgl'?'webgl':'webgpu'
 try {
  const device=await pc.createGraphicsDevice(canvas,{deviceTypes:[requested==='webgpu'?pc.DEVICETYPE_WEBGPU:pc.DEVICETYPE_WEBGL2],antialias:false})
@@ -101,7 +133,8 @@ try {
      onCorrection:p=>{eye=p.slice();walker?.correct(p);camera.setPosition(...p)},
      onPlayers:list=>{peers=list},
      onStatus:message=>status.textContent=message,
-     onGuide:message=>document.getElementById('answer').textContent=message
+     onGuide:message=>document.getElementById('answer').textContent=message,
+     onTask:receiveTask
    })
    leaveSession=()=>session.close()
    document.getElementById('guide').hidden=destination==='hall'
@@ -135,6 +168,7 @@ try {
      const input=document.getElementById('question'),q=input.value.trim()
      if(!q)return
      input.value='';canvas.focus()
+     if(/^task:\\s*/i.test(q)){taskButton.hidden=true;taskTrace=null;document.getElementById('answer').textContent=session.task(q.replace(/^task:\\s*/i,''))?'Ari is checking the research chamber…':'Task unavailable while disconnected.';return}
      if(!localAI){session.ask(q);return}
      busy=true
      try{
