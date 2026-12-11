@@ -1,0 +1,33 @@
+name: OASIS adaptive manipulation
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/reality-engine/manipulation*
+      - scripts/oasis-manipulation-check.mjs
+      - .github/workflows/oasis-manipulation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-manipulation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Manipulation and transfer benchmark
+        run: |
+          set -o pipefail
+          node scripts/oasis-manipulation-check.mjs | tee "$RUNNER_TEMP/manipulation-results.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: manipulation-evidence
+          path: ${{ runner.temp }}/manipulation-results.txt
+          retention-days: 7
