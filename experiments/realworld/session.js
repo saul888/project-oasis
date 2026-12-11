@@ -39,7 +39,7 @@ export function connectReality({onCorrection,onPlayers,onStatus,onGuide,zone='ap
  return {
   send(p){const now=performance.now();if(closed||!id||ws.readyState!==WebSocket.OPEN||now-lastSend<100||ws.bufferedAmount>8192||!validZonePosition(zone,p))return;lastSend=now;ws.send(writePacket('entityModified',{id,p}))},
   ask(question){if(id&&ws.readyState===WebSocket.OPEN&&typeof question==='string'&&question.trim()&&question.length<=180)ws.send(writePacket('command',{args:['guide',question.trim()]}))},
-  close(){ws.close()},
+  close(){return new Promise(resolve=>{if(ws.readyState===WebSocket.CLOSED){resolve();return}const timer=setTimeout(resolve,1500);ws.addEventListener('close',()=>{clearTimeout(timer);resolve()},{once:true});ws.close()})},
   state(){return {connected:!!id,id,zone,peers:[...peers.values()].map(p=>({...p,position:p.position.slice()}))}}
  }
 }
