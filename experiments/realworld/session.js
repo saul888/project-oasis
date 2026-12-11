@@ -1,0 +1,38 @@
+import {readPacket,writePacket} from '../../src/core/packets.js'
+import {boundRealityPosition,validRealityPosition,REALITY_SPAWN} from '../../src/core/extras/realitySpace.js'
+export {boundRealityPosition,REALITY_SPAWN}
+export function connectReality({onCorrection,onPlayers,onStatus}){
+ const peers=new Map()
+ let id=null,lastSend=0,closed=false
+ const url=new URL('/ws',location.href)
+ url.protocol=location.protocol==='https:'?'wss:':'ws:'
+ const ws=new WebSocket(url)
+ ws.binaryType='arraybuffer'
+ const emit=()=>onPlayers([...peers.values()])
+ const add=p=>{
+  if(p?.type==='player'&&p.id!==id&&validRealityPosition(p.position))
+   peers.set(p.id,{id:p.id,name:String(p.name||'Visitor').slice(0,80),position:p.position.slice()})
+ }
+ ws.addEventListener('message',e=>{
+  if(!(e.data instanceof ArrayBuffer))return
+  const [method,data]=readPacket(new Uint8Array(e.data))
+  if(method==='onSnapshot'){
+   id=data.id;peers.clear()
+   for(const p of data.entities||[])add(p)
+   const self=data.entities?.find(p=>p.id===id)
+   if(self&&validRealityPosition(self.position))onCorrection(self.position)
+   onStatus('Connected to private multiplayer realm');emit()
+  }else if(method==='onEntityAdded'){add(data);emit()}
+  else if(method==='onEntityModified'&&validRealityPosition(data?.p)){
+   if(data.id===id)onCorrection(data.p)
+   else if(peers.has(data.id)){peers.get(data.id).position=data.p.slice();emit()}
+  }else if(method==='onEntityRemoved'){peers.delete(data);emit()}
+ })
+ ws.addEventListener('error',()=>onStatus('Connection error — local preview only'))
+ ws.addEventListener('close',()=>{closed=true;id=null;peers.clear();emit();onStatus('Disconnected — reload to reconnect')})
+ return {
+  send(p){const now=performance.now();if(closed||!id||ws.readyState!==WebSocket.OPEN||now-lastSend<100||ws.bufferedAmount>8192||!validRealityPosition(p))return;lastSend=now;ws.send(writePacket('entityModified',{id,p}))},
+  close(){ws.close()},
+  state(){return {connected:!!id,id,peers:[...peers.values()].map(p=>({...p,position:p.position.slice()}))}}
+ }
+}
