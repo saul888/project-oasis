@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import path from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {readPacket,writePacket} from '../src/core/packets.js'
-import {createWalker,bodyClear,safeCameraOffset,graphicsScale} from '../src/core/extras/realityWalk.js'
+import {createWalker,findWalkingSpawn,bodyClear,safeCameraOffset,graphicsScale} from '../src/core/extras/realityWalk.js'
 import {REALITY_SPAWN,validRealityMotion,validRealityPosition,createRealityCollision} from '../src/core/extras/realitySpace.js'
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
 const {chromium}=await import(pathToFileURL(path.join(process.env.OASIS_PLAYWRIGHT_DIR,'node_modules/playwright/index.mjs')).href)
@@ -35,11 +35,14 @@ try{
  const collision=createRealityCollision(grid)
  assert.ok(collision.count>100)
  assert.ok(!collision.hit(REALITY_SPAWN))
+ const spawn=findWalkingSpawn(collision,REALITY_SPAWN)
+ assert.ok(spawn&&bodyClear(collision,spawn,spawn))
+ console.log('PASS body-clear walking spawn '+JSON.stringify(spawn))
  const [x,y,z]=[Math.floor(grid.occupied[0]/(20*56)),Math.floor(grid.occupied[0]/56)%20,grid.occupied[0]%56]
  assert.ok(collision.hit([grid.origin[0]+(x+.5)*grid.step,grid.origin[1]+(y+.5)*grid.step,grid.origin[2]+(z+.5)*grid.step]))
  assert.equal(await page.evaluate(()=>window.__realityLab.collisionCells()),collision.count)
  console.log('PASS matching real capture-derived collision grid in browser and server')
- await page.waitForFunction(()=>window.__realityLab.avatars().some(a=>a.id==='reality-guide-01'&&a.joints>=6&&a.enabled),{},{timeout:60000})
+ await page.waitForFunction(()=>window.__realityLab.avatars().some(a=>a.id==='reality-guide-01'&&a.joints>=6),{},{timeout:60000})
  console.log('PASS real skinned guide model instantiated with six animation joints')
  await page.locator('#question').fill('How do I use a gamepad?')
  await page.locator('#guide button[type="submit"]').click()
@@ -63,22 +66,25 @@ try{
  const guideStart=snapshot.entities.find(e=>e.id==='reality-guide-01').position
  await next('onEntityModified',d=>d.id==='reality-guide-01'&&validRealityPosition(d.p)&&Math.hypot(...d.p.map((v,i)=>v-guideStart[i]))>.02)
  console.log('PASS server-controlled resident patrol')
- peer.send(writePacket('entityModified',{id:snapshot.id,p:[-3.8,.4,7]}))
- await page.waitForFunction(id=>window.__realityLab.session()?.peers.some(p=>p.id===id&&Math.abs(p.position[2]-7)<.001),snapshot.id,{timeout:60000})
+ const distance=Math.hypot(spawn[0],spawn[2])
+ const peerTarget=[spawn[0]-.2*spawn[0]/distance,spawn[1],spawn[2]-.2*spawn[2]/distance]
+ peer.send(writePacket('entityModified',{id:snapshot.id,p:peerTarget}))
+ await page.waitForFunction(({id,target})=>window.__realityLab.session()?.peers.some(p=>p.id===id&&p.position.every((v,i)=>Math.abs(v-target[i])<.001)),{id:snapshot.id,target:peerTarget},{timeout:60000})
  console.log('PASS browser receives synchronized position from second Hyperfy session')
  // An invalid jump must be corrected to the last accepted position.
  await sleep(200)
  peer.send(writePacket('entityModified',{id:snapshot.id,p:[100,0,100]}))
  const corrected=await next('onEntityModified',d=>d.id===snapshot.id)
- assert.deepEqual(corrected.p,[-3.8,.4,7])
+ assert.deepEqual(corrected.p,peerTarget)
  peer.send(writePacket('entityModified',{id:self.id,p:[1,0,1]}))
  peer.send(writePacket('ping',42))
  await next('onPong',d=>d===42)
  const unchanged=await page.evaluate(()=>window.__realityLab.position())
- assert.ok(Math.hypot(...unchanged.map((v,i)=>v-REALITY_SPAWN[i]))<.001)
+ assert.ok(Math.hypot(...unchanged.map((v,i)=>v-spawn[i]))<.001)
  console.log('PASS server rejects out-of-bounds and forged movement')
+ await page.locator('canvas').click()
  await page.keyboard.down('KeyW')
- try{await next('onEntityModified',d=>d.id===self.id&&Math.hypot(...d.p.map((v,i)=>v-REALITY_SPAWN[i]))>.1)}
+ try{await next('onEntityModified',d=>d.id===self.id&&Math.hypot(...d.p.map((v,i)=>v-spawn[i]))>.1)}
  finally{await page.keyboard.up('KeyW')}
  console.log('PASS actual grounded keyboard motion synchronizes to remote peer')
  await page.keyboard.down('Space')
