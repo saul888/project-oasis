@@ -12,7 +12,7 @@ import zipfile
 SOURCE = "https://shapeweld.com/media/vrm/rocketbox-male-adult-01/rocketbox-male-adult-01.zip?v=20261124"
 LIMIT = 24 * 1024 * 1024
 OUT = pathlib.Path(os.environ.get("OASIS_GENESIS_DIR", "world-genesis"))
-if str(OUT) not in ("world-genesis", "world-genesis-next", "world-reality-lab"):
+if str(OUT) not in ("world-genesis", "world-genesis-next", "world-reality-lab", "world-human-studio"):
     raise ValueError("Unexpected Genesis directory")
 
 def main():
