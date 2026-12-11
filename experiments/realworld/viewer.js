@@ -19,7 +19,22 @@ try {
  let yaw=0,pitch=0
  function reset(){camera.setPosition(-3.8,.4,7.2);camera.lookAt(0,.4,0);const e=camera.getEulerAngles();yaw=e.y;pitch=e.x}
  reset()
- const asset=new pc.Asset('Apartment','gsplat',{url:'./apartment.sog'})
+ // A reduced capture is optional and must match the original collision coordinates.
+ let lowDetail=false
+ const detailButton=document.getElementById('scene-detail')
+ try{
+   const [a,b]=await Promise.all([fetch('./capture.json'),fetch('./reduced.json')])
+   if(a.ok&&b.ok){
+     const full=await a.json(),reduced=await b.json()
+     if(reduced.derivedFrom===full.sha256&&reduced.count===240000&&reduced.bytes<full.bytes){
+       lowDetail=params.get('detail')==='low'
+       detailButton.hidden=false
+       detailButton.textContent=lowDetail?'Use original detail':'Use reduced-detail scene'
+       detailButton.onclick=()=>{params.set('detail',lowDetail?'high':'low');location.replace(location.pathname+'?'+params)}
+     }
+   }
+ }catch{}
+ const asset=new pc.Asset('Apartment','gsplat',{url:lowDetail?'./apartment-reduced.sog':'./apartment.sog'})
  app.assets.add(asset)
  const ready=new Promise((resolve,reject)=>{asset.ready(resolve);asset.once('error',reject)})
  app.assets.load(asset)
@@ -191,7 +206,7 @@ try {
   if(now-windowStart>=1000){fps=frames*1000/(now-windowStart);metrics.textContent=backend+(params.has('fallback')?' (fallback)':'')+' · '+fps.toFixed(1)+' FPS · '+canvas.width+'×'+canvas.height;frames=0;windowStart=now;if(autoQuality){slowWindows=fps<24?slowWindows+1:0;fastWindows=fps>50?fastWindows+1:0;const next=net.graphicsScale(ratio,fps,slowWindows,fastWindows);if(next!==ratio){ratio=next;resize();slowWindows=fastWindows=0}}}
  })
  if(!session)status.textContent='Captured scene loaded'
- window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
+ window.__realityLab={backend,ready:true,fallback:params.has('fallback')||(requested==='webgpu'&&!device.isWebGPU),position:()=>eye.slice(),detail:lowDetail?'low':'high',walk:()=>({enabled:!!walker,grounded:walker?.grounded()??null,third,qualityScale:ratio,autoQuality}),fps:()=>fps,resolution:()=>[canvas.width,canvas.height],session:()=>session?.state()||null,collisionCells:()=>collision?.count||0,avatars:()=>[...avatars].map(([id,e])=>({id,joints:Object.keys(e.joints).length,enabled:e.entity.enabled,moving:e.moving}))}
  console.log('REALITY_READY '+backend)
  } catch(e){
  const message=e?.message||String(e)
