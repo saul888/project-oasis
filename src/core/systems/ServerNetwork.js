@@ -1,7 +1,7 @@
 import { RealityTaskService } from '../extras/realityTaskService'
 import { HALL_SHA, HALL_SPAWN, validZone, validZoneMotion } from '../extras/realityZones'
 import { findWalkingSpawn, bodyClear } from '../extras/realityWalk'
-import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
+import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision, findWorkbenchAnchor } from '../extras/realitySpace'
 import { REALITY_GUIDE, GUIDE_NAME, realityResident, chooseGuideRoute, guidePose, answerRealityGuide } from '../extras/realityResident'
 import { makeResident, residentPose, guideReply, RESIDENT_ID, RESIDENT_NAME } from '../extras/genesisResident'
 import moment from 'moment'
@@ -65,15 +65,7 @@ export class ServerNetwork extends System {
       this.realityHallEnabled=hall?.sha256===HALL_SHA
       this.realityTasks=new RealityTaskService(this.db)
       await this.realityTasks.initWorkbench()
-      // Locate a small non-solid research hologram in surveyed free cells near the spawn.
-      this.workbenchAnchor=null
-      const [sx,sy,sz]=spawn
-      for(const dx of [0,.5,-.5,1,-1])for(const dz of [-1.5,-2,-1,-2.5]){
-        if(this.workbenchAnchor)continue
-        const p=[sx+dx,sy-.55,sz+dz]
-        const samples=[p,...[-.65,0,.65].flatMap(x=>[-.65,0,.65].flatMap(z=>[0,.5,1].map(y=>[p[0]+x,p[1]+y,p[2]+z])))]
-        if(samples.every(v=>!this.realityCollision.hit(v)))this.workbenchAnchor=p
-      }
+      this.workbenchAnchor=findWorkbenchAnchor(this.realityCollision,spawn)
       console.log('REALITY_WORKBENCH_ANCHOR '+JSON.stringify(this.workbenchAnchor))
     }
     // hydrate blueprints
@@ -416,7 +408,7 @@ export class ServerNetwork extends System {
       if(args[0]==='task'||args[0]==='workbench'){
         const shared=args[0]==='workbench'
         const now=this.getTime()
-        if(now-(socket.realityTaskLast??-Infinity)<2)return
+        if(now-(socket.realityTaskLast??-Infinity)<2){socket.send('chatAdded',{id:uuid(),from:GUIDE_NAME,fromId:REALITY_GUIDE,body:'Please allow two seconds between task requests.',taskEvidence:{error:'Rate limited'},createdAt:new Date().toISOString()});return}
         socket.realityTaskLast=now
         const instruction=args.slice(1).join(' ')
         const evidence=shared&&instruction.trim().toLowerCase()==='reset'?await this.realityTasks.resetWorkbench():await this.realityTasks.run(socket.id,instruction,{shared})
