@@ -39,6 +39,15 @@ try {
       }
     }
   }
+  if(manifest.architecture){
+    assert.equal(manifest.architecture.instances,105)
+    assert.ok(manifest.architecture.uniqueTriangles<=35000)
+    assert.equal(model.nodes.filter(n=>n.name.startsWith('real-facade-')).length,105)
+    assert.ok(model.nodes.some(n=>n.name.startsWith('north-building-back-collider')))
+    assert.ok(model.nodes.some(n=>n.name.startsWith('west-building-back-collider')))
+    assert.equal(model.nodes.filter(n=>n.name.startsWith('window-surround-')).length,0)
+    console.log('PASS detailed architectural modules and retained collision shells')
+  }
   if(manifest.scan){
     assert.equal(manifest.scan.instances,2)
     assert.ok(manifest.scan.triangles<=200000)
