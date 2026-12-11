@@ -23,3 +23,13 @@ Run `bash scripts/oasis-start-reality-engine.sh` after stopping the previous por
 5. Compare against current counterfactual simulation, world models and embodied learning literature before asserting a novel contribution. No claim of unprecedented technology or AGI is warranted by this prototype.
 
 No external AI API, cloud GPU, paid deployment or public release is required for this experiment.
+
+## Experiment 002 — continuous 3D chamber
+
+The second experiment uses a continuous translational state (3D position and velocity), 60 Hz integration, directional gravity, linear drag, bounded axis-wise force and a spherical body's collisions with a box boundary. An anchored actuator controller moves cargo to a target and must settle within position and velocity tolerances. There are no articulated limbs, general object manipulation, clutter collisions or learned visual perception.
+
+The source calibration estimates effective axis accelerations from resettable interventions. A transferable capability stores *relative* axis response, not absolute mass: mass and actuator gain are not separately identifiable from acceleration alone. In a new world the learner measures gravity, drag and one axis response, predicts the other two axes from that capability, and tests its prediction against an independent mixed-force observation. Incompatible transfers must be rejected and fresh calibration attempted. The held-out residual is a deterministic consistency check, not a statistical confidence interval.
+
+Run `node scripts/oasis-continuous-check.mjs` for 120 trials using four specified random seeds. Compare against full recalibration, stale closed-loop control and fixed action replay. Count all probes including failed attempts and the six source probes when amortizing transfer cost. Both adaptive and fresh calibration use the same controller. The resettable probes and known state measurements are privileges of this research sandbox, not demonstrated capabilities of a real robot. The task is a bounded point-to-point control problem; no claim of AGI or novel scientific result is justified.
+
+Run `bash scripts/oasis-start-reality-chamber.sh` and open `/chamber.html` on the private forwarded port 3000. This is isolated from the photographic world; no database or existing dependency lockfile is changed. The browser uses Three.js for rendering only and the same simulator as the benchmark.
