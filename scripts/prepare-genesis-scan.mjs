@@ -1,12 +1,12 @@
 import fs from 'node:fs/promises'
 import crypto from 'node:crypto'
 import path from 'node:path'
-const name='potted_plant_01'
+const name=process.env.OASIS_ASSET_KIND==='architecture'?'modular_urban_apartments_facade':'potted_plant_01'
 const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
 if(!['world-genesis','world-genesis-next'].includes(folder))throw Error('Unexpected Genesis directory')
-const out=path.join(folder,'scan-candidate')
+const out=path.join(folder,name==='potted_plant_01'?'scan-candidate':'architecture-candidate')
 const headers={'User-Agent':'ProjectOASIS/0.4 (private development; Powered by Poly Haven)'}
-const max=8*1024*1024
+const max=(name==='potted_plant_01'?8:32)*1024*1024
 let remaining=max
 const sources=[]
 async function download(spec){
@@ -52,3 +52,4 @@ for(const [uri,bytes] of files){
 const manifest={name,source:'https://polyhaven.com/a/'+name,license:'CC0',credit:'Powered by Poly Haven',bytes:max-remaining,sources,meshes:gltf.meshes?.length||0,materials:gltf.materials?.length||0}
 await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2)+'\n')
 console.log('GENESIS_SCAN_CANDIDATE '+JSON.stringify(manifest))
+console.log('ASSET_LAYOUT '+JSON.stringify({nodes:gltf.nodes?.map((n,i)=>({i,name:n.name,mesh:n.mesh,children:n.children,translation:n.translation,scale:n.scale})),extensions:gltf.extensionsUsed,materials:gltf.materials?.map(m=>({name:m.name,extensions:m.extensions,alphaMode:m.alphaMode}))}))
