@@ -168,7 +168,7 @@ try {
      const input=document.getElementById('question'),q=input.value.trim()
      if(!q)return
      input.value='';canvas.focus()
-     if(/^task:\\s*/i.test(q)){taskButton.hidden=true;taskTrace=null;document.getElementById('answer').textContent=session.task(q.replace(/^task:\\s*/i,''))?'Ari is checking the research chamber…':'Task unavailable while disconnected.';return}
+     if(/^task:\s*/i.test(q)){taskButton.hidden=true;taskTrace=null;document.getElementById('answer').textContent=session.task(q.replace(/^task:\s*/i,''))?'Ari is checking the research chamber…':'Task unavailable while disconnected.';return}
      if(!localAI){session.ask(q);return}
      busy=true
      try{
