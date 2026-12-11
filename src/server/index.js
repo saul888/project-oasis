@@ -109,14 +109,19 @@ fastify.get('/', async (req, reply) => {
   html = html.replaceAll('{image}', image)
   reply.type('text/html').send(html)
 })
+// Static v11 supplies a Fastify reply instead of a raw Node response.
+function setStaticHeader(response, name, value) {
+  if (typeof response.header === 'function') response.header(name, value)
+  else response.setHeader(name, value)
+}
 fastify.register(statics, {
   root: path.join(__dirname, 'public'),
   prefix: '/',
   decorateReply: false,
   setHeaders: res => {
-    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate')
-    res.setHeader('Pragma', 'no-cache')
-    res.setHeader('Expires', '0')
+    setStaticHeader(res, 'Cache-Control', 'no-cache, no-store, must-revalidate')
+    setStaticHeader(res, 'Pragma', 'no-cache')
+    setStaticHeader(res, 'Expires', '0')
   },
 })
 if (world.assetsDir) {
@@ -126,8 +131,8 @@ if (world.assetsDir) {
     decorateReply: false,
     setHeaders: res => {
       // all assets are hashed & immutable so we can use aggressive caching
-      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable') // 1 year
-      res.setHeader('Expires', new Date(Date.now() + 31536000000).toUTCString()) // older browsers
+      setStaticHeader(res, 'Cache-Control', 'public, max-age=31536000, immutable') // 1 year
+      setStaticHeader(res, 'Expires', new Date(Date.now() + 31536000000).toUTCString()) // older browsers
     },
   })
 }
