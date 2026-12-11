@@ -45,3 +45,20 @@ export function createRealityCollision(doc){
   }
   return {hit,clear,slide,count:cells.size}
 }
+
+// Small non-solid research model: check a bounded envelope against the capture proxy.
+// This is an approximate visual placement, not a surveyed or physical work surface.
+export const WORKBENCH_SCALE=.12
+export function findWorkbenchAnchor(collision,spawn){
+ const candidates=[]
+ for(let x=-4.5;x<=4.5;x+=.25)for(let z=-4.5;z<=8.5;z+=.25){
+  const d=Math.hypot(x-spawn[0],z-spawn[2]);if(d>=.9&&d<=5)candidates.push({p:[x,spawn[1]-.25,z],d})
+ }
+ candidates.sort((a,b)=>a.d-b.d)
+ for(const {p} of candidates){
+  let clear=true
+  for(const dx of [-.4,-.2,0,.2,.4])for(const dz of [-.4,-.2,0,.2,.4])for(const dy of [-.04,.1,.25,.4,.55])if(collision.hit([p[0]+dx,p[1]+dy,p[2]+dz]))clear=false
+  if(clear)return p
+ }
+ return null
+}
