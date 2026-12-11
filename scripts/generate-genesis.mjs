@@ -116,6 +116,7 @@ function cylinder(name,x,y,z,r1,r2,h,m){add(name,new THREE.CylinderGeometry(r1,r
 box('plaza',0,-.12,0,38,.24,38,paving,true,[19,19])
 // Separate paving strips and narrow expansion joints.
 for(let i=-17;i<=17;i+=2){
+  if(process.env.OASIS_SUNNY_SKY==='1')continue // the photographic paving already contains real joints
   box('paving-joint-x',i,.002,0,.025,.004,36,mortar)
   box('paving-joint-z',0,.003,i,36,.004,.025,mortar)
 }
