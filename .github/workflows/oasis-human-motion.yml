@@ -1,0 +1,54 @@
+name: OASIS humanoid motion
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - src/core/extras/humanMotion.js
+      - experiments/realworld/**
+      - scripts/oasis-human-motion-check.mjs
+      - scripts/prepare-reality-human.py
+      - .github/workflows/oasis-human-motion.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-human-motion-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  avatar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+          cache: npm
+      - name: Motion model tests
+        run: node scripts/oasis-human-motion-check.mjs
+      - name: Install browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-avatar" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-avatar/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Test actual captured-world humanoid
+        run: |
+          set -euo pipefail
+          setsid bash scripts/oasis-start-reality-session.sh > "$RUNNER_TEMP/human-motion.log" 2>&1 &
+          pid=$!
+          trap 'kill -- -"$pid" 2>/dev/null || true; tail -n 30 "$RUNNER_TEMP/human-motion.log"' EXIT
+          ready=0
+          for i in $(seq 1 150); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/health >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          test "$ready" = 1
+          OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-avatar" node scripts/oasis-human-motion-check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: humanoid-motion-evidence
+          path: |
+            world-reality-lab/human-motion.png
+            world-reality-lab/human.json
+          retention-days: 7
