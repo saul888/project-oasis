@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict'
+import path from 'node:path'
+import {pathToFileURL} from 'node:url'
+const {chromium}=await import(pathToFileURL(path.join(process.env.OASIS_PLAYWRIGHT_DIR,'node_modules/playwright/index.mjs')).href)
+const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
+try{
+ const page=await browser.newPage({viewport:{width:1000,height:720}})
+ const errors=[],requests=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()))
+ await page.goto('http://127.0.0.1:3000/?backend=webgl')
+ await page.waitForFunction(()=>window.__humanStudio?.ready===true,undefined,{timeout:120000})
+ const studio=()=>page.evaluate(()=>({joints:window.__humanStudio.joints,height:window.__humanStudio.height,...window.__humanStudio.state()}))
+ const before=await studio();assert.ok(before.joints.length>=15);assert.ok(before.height>1)
+ await page.waitForFunction(()=>window.__humanStudio.state().animation==='idle')
+ await page.screenshot({path:'world-human-studio/human-stand.png',timeout:90000})
+ await page.getByRole('button',{name:'Walk',exact:true}).click()
+ await page.waitForFunction(()=>window.__humanStudio.state().animation==='walk',undefined,{timeout:60000})
+ const walk=await studio();assert.ok(walk.speed>.08);assert.notDeepEqual(walk.rotations,before.rotations)
+ await page.getByRole('button',{name:'Run',exact:true}).click()
+ await page.waitForFunction(()=>window.__humanStudio.state().animation==='run',undefined,{timeout:60000})
+ await page.getByRole('button',{name:'Stand',exact:true}).click()
+ await page.waitForFunction(()=>window.__humanStudio.state().animation==='idle',undefined,{timeout:60000})
+ await page.getByRole('button',{name:'Face',exact:true}).click()
+ assert.ok((await studio()).zoom<before.zoom)
+ await page.locator('#gaze').fill('40')
+ await page.waitForFunction(()=>window.__humanStudio.state().gaze>20,undefined,{timeout:60000})
+ await page.screenshot({path:'world-human-studio/human-face.png',timeout:90000})
+ await page.getByRole('button',{name:'Side',exact:true}).click()
+ assert.equal((await studio()).azimuth,90)
+ assert.deepEqual(errors,[])
+ assert.ok(!requests.some(u=>/\.sog(?:\?|$)|\/ws(?:\?|$)|collision\.json/.test(u)))
+ console.log('PASS isolated human rig, idle/walk/run, face zoom, head turn and orbit; no world or multiplayer requests')
+}finally{await browser.close()}
