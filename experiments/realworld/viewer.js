@@ -20,7 +20,7 @@ try {
  let destination='apartment',hall=null
  const destinationButton=document.getElementById('destination')
  // The hall has its own camera calibration; never apply apartment physics to it.
- if(params.get('session')!=='1'){
+ {
    try{
      const response=await fetch('./hall.json')
      if(response.ok){
@@ -38,7 +38,7 @@ try {
  const initialPosition=destination==='hall'?hall.view.position:[-3.8,.4,7.2]
  const initialTarget=destination==='hall'?hall.view.target:[0,.4,0]
  if(destination==='hall'){
-   document.getElementById('credit').textContent='Knock Community Hall capture by scbenoit · CC BY 4.0 · standalone exploration, no multiplayer or calibrated physics.'
+   document.getElementById('credit').textContent='Knock Community Hall capture by scbenoit · CC BY 4.0 · free-flight exploration; hall collision geometry is not yet calibrated.'
  }
  function reset(){camera.setPosition(...initialPosition);camera.lookAt(...initialTarget);const e=camera.getEulerAngles();yaw=e.y;pitch=e.x}
  reset()
@@ -77,26 +77,33 @@ try {
  if(params.get('session')==='1'){
    net=await import('./session.js')
    const get=async name=>{const r=await fetch('./'+name);if(!r.ok)throw Error(name+' HTTP '+r.status);return r.json()}
-   const [grid,manifest,rig]=await Promise.all([get('collision.json'),get('capture.json'),get('human.json')])
-   if(grid.captureSha256!==manifest.sha256)throw Error('Capture collision mismatch')
-   collision=net.createRealityCollision(grid)
+   const rig=await get('human.json')
    boneNames=rig.bones
-   const spawn=net.findWalkingSpawn(collision,net.REALITY_SPAWN)
-   if(!spawn)throw Error('No body-clear spawn')
-   eye=spawn.slice();camera.setPosition(...spawn);camera.lookAt(0,spawn[1],0)
+   let spawn
+   if(destination==='hall'){
+     spawn=net.HALL_SPAWN.slice()
+   }else{
+     const [grid,manifest]=await Promise.all([get('collision.json'),get('capture.json')])
+     if(grid.captureSha256!==manifest.sha256)throw Error('Capture collision mismatch')
+     collision=net.createRealityCollision(grid)
+     spawn=net.findWalkingSpawn(collision,net.REALITY_SPAWN)
+     if(!spawn)throw Error('No body-clear spawn')
+   }
+   eye=spawn.slice();camera.setPosition(...spawn);camera.lookAt(...(destination==='hall'?initialTarget:[0,spawn[1],0]))
    const angles=camera.getEulerAngles();yaw=angles.y;pitch=angles.x
-   if(params.get('mode')==='walk')walker=net.createWalker(collision,spawn)
+   if(collision&&params.get('mode')==='walk')walker=net.createWalker(collision,spawn)
    autoQuality=params.get('auto')!=='0'&&!!walker
    human=await new Promise((resolve,reject)=>app.assets.loadFromUrl('./human.glb','container',(err,a)=>err?reject(err):resolve(a)))
    session=net.connectReality({
+     zone:destination,
      onCorrection:p=>{eye=p.slice();walker?.correct(p);camera.setPosition(...p)},
      onPlayers:list=>{peers=list},
      onStatus:message=>status.textContent=message,
      onGuide:message=>document.getElementById('answer').textContent=message
    })
-   document.getElementById('guide').hidden=false
+   document.getElementById('guide').hidden=destination==='hall'
    document.getElementById('human-credit').hidden=false
-   document.getElementById('mode').hidden=false
+   document.getElementById('mode').hidden=destination==='hall'
    document.getElementById('mode').textContent=walker?'Switch to free flight':'Try grounded walking'
    document.getElementById('mode').onclick=()=>{params.set('mode',walker?'fly':'walk');location.replace(location.pathname+'?'+params)}
    document.getElementById('view').hidden=!walker
@@ -104,7 +111,7 @@ try {
    document.getElementById('auto-quality').hidden=false
    document.getElementById('auto-quality').textContent=autoQuality?'Auto quality: on':'Auto quality: off'
    document.getElementById('auto-quality').onclick=()=>{autoQuality=!autoQuality;slowWindows=fastWindows=0;document.getElementById('auto-quality').textContent=autoQuality?'Auto quality: on':'Auto quality: off'}
-   document.getElementById('walk-status').textContent=walker?'Grounded mode: provisional floor, Space/A jumps, V/Y changes camera.':params.get('mode')==='walk'?'Grounded spawn blocked; using free flight safely.':'Free-flight mode; grounded walking available as an experiment.'
+   document.getElementById('walk-status').textContent=destination==='hall'?'Multiplayer hall: bounded free flight; collisions not calibrated.':walker?'Grounded mode: provisional floor, Space/A jumps, V/Y changes camera.':params.get('mode')==='walk'?'Grounded spawn blocked; using free flight safely.':'Free-flight mode; grounded walking available as an experiment.'
    let localAI=null,busy=false
    const aiButton=document.getElementById('local-ai'),aiStatus=document.getElementById('ai-status')
    aiButton.onclick=async()=>{
@@ -217,7 +224,7 @@ try {
   }else{
     const before=camera.getPosition().toArray()
     camera.translateLocal(x*speed/magnitude,0,z*speed/magnitude);camera.translate(0,y*speed/magnitude,0)
-    if(session)camera.setPosition(...collision.slide(before,camera.getPosition().toArray()))
+    if(session)camera.setPosition(...(collision?collision.slide(before,camera.getPosition().toArray()):net.boundHall(camera.getPosition().toArray())))
     eye=camera.getPosition().toArray()
   }
   if(session){
