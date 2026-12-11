@@ -155,6 +155,10 @@ if (process.env.WORLD === REALITY_WORLD) {
     'session.js': ['session.js','text/javascript; charset=utf-8'],
     'apartment.sog': ['apartment.sog','application/octet-stream'],
     'capture.json': ['capture.json','application/json'],
+    'collision.json': ['collision.json','application/json'],
+    'human.glb': ['human.glb','model/gltf-binary'],
+    'human.json': ['human.json','application/json'],
+    'human-license.txt': ['genesis-human-LICENSE.txt','text/plain; charset=utf-8'],
   }
   for (const [route,[file,type]] of Object.entries(allowedFiles)) {
     const source = path.join(rootDir,'world-reality-lab',file)
