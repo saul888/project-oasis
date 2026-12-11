@@ -160,6 +160,7 @@ if (['world-genesis','world-genesis-next'].includes(process.env.WORLD)) {
     const skyBytes = await fs.readFile(skyPath)
     if (skyBytes.length <= 8*1024*1024 && /^#\?(RADIANCE|RGBE)/.test(skyBytes.subarray(0,20).toString())) {
       publicEnvs.PUBLIC_OASIS_PHOTO_SKY = '/oasis/sky.hdr'
+      if (process.env.OASIS_SUNNY_SKY === '1') publicEnvs.PUBLIC_OASIS_SUNNY = '1'
       fastify.get('/oasis/sky.hdr', async (req,reply)=>reply.type('application/octet-stream').send(skyBytes))
     }
   }
