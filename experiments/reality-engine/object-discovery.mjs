@@ -37,7 +37,7 @@ export function makeDiscoveryScene(seed,index=1){
   let found=null
   for(let i=0;i<poses.length;i++){
    const q=poses[(offset+i)%poses.length],o=body(shape,q,shape==='sphere'?.20:.26,color())
-   if([goal,obstacle,...cargo].every(other=>separated(o,other))&&clearPose(q,[{center:obstacle.center,radius:obstacle.radius}],o.radius)){found=o;break}
+   if([goal,obstacle,...cargo].every(other=>separated(o,other))&&clearPose(q,[{center:obstacle.center,radius:obstacle.radius}],o.radius)&&clearPose(HOME,[{center:o.center,radius:o.radius}],0)&&[base.pick,base.place].every(p=>clearPose(p,[{center:o.center,radius:o.radius}],primary.radius))){found=o;break}
   }
   if(!found)return null
   cargo.push(found)
