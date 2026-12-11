@@ -128,7 +128,7 @@ export function execute(w,actions){
 // Restricted command grammar. No eval, script injection or LLM required.
 export function parseLaw(text){
  const s=String(text).trim().toLowerCase().replace(/[.!]$/,'')
- const m=s.match(/^(?:set gravity(?: to)?|make gravity pull(?: everything)?(?: toward| towards)?) (up|down|left|right|none|ceiling|floor)$/)
+ const m=s.match(/^(?:set gravity(?: to)?|make gravity pull(?: everything)?(?: toward| towards)?(?: the)?) (up|down|left|right|none|ceiling|floor)$/)
  if(!m)throw Error('Try: Set gravity up / Make gravity pull toward the ceiling')
  return {gravity:({ceiling:'up',floor:'down'})[m[1]]||m[1]}
 }
