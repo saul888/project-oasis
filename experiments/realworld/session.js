@@ -1,7 +1,7 @@
 import {readPacket,writePacket} from '../../src/core/packets.js'
 import {boundRealityPosition,validRealityPosition,REALITY_SPAWN,createRealityCollision} from '../../src/core/extras/realitySpace.js'
 export {boundRealityPosition,REALITY_SPAWN,createRealityCollision}
-export {createWalker,safeCameraOffset,graphicsScale} from '../../src/core/extras/realityWalk.js'
+export {createWalker,findWalkingSpawn,safeCameraOffset,graphicsScale} from '../../src/core/extras/realityWalk.js'
 export function connectReality({onCorrection,onPlayers,onStatus,onGuide}){
  const peers=new Map()
  let id=null,lastSend=0,closed=false
