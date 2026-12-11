@@ -1,3 +1,4 @@
+import { HALL_SHA, HALL_SPAWN, validZone, validZoneMotion } from '../extras/realityZones'
 import { findWalkingSpawn, bodyClear } from '../extras/realityWalk'
 import { REALITY_WORLD, REALITY_SPAWN, validRealityMotion, createRealityCollision } from '../extras/realitySpace'
 import { REALITY_GUIDE, GUIDE_NAME, realityResident, chooseGuideRoute, guidePose, answerRealityGuide } from '../extras/realityResident'
@@ -59,6 +60,8 @@ export class ServerNetwork extends System {
       if(!spawn)throw Error('No body-clear walking spawn found')
       this.spawn.position=spawn
       console.log('REALITY_WALK_SPAWN '+JSON.stringify(spawn))
+      const hall=await fs.readFile('world-reality-lab/hall.json','utf8').then(JSON.parse).catch(()=>null)
+      this.realityHallEnabled=hall?.sha256===HALL_SHA
     }
     // hydrate blueprints
     const blueprints = await this.db('blueprints')
@@ -92,6 +95,7 @@ export class ServerNetwork extends System {
     }
     if (process.env.WORLD === REALITY_WORLD) {
       const data=realityResident()
+      data.zone='apartment'
       if(!this.realityCollision.hit(data.position)){
         data.avatar='asset://avatar.vrm'
         this.realityRoute=chooseGuideRoute(data.position,this.realityCollision)
@@ -132,8 +136,12 @@ export class ServerNetwork extends System {
   send(name, data, ignoreSocketId) {
     // console.log('->>>', name, data)
     const packet = writePacket(name, data)
+    const scoped=process.env.WORLD===REALITY_WORLD&&['entityAdded','entityModified','entityRemoved'].includes(name)
+    const entityId=name==='entityRemoved'?data:data?.id
+    const zone=scoped?(data?.zone||this.sockets.get(entityId)?.realityZone||(entityId===REALITY_GUIDE?'apartment':null)):null
     this.sockets.forEach(socket => {
       if (socket.id === ignoreSocketId) return
+      if(scoped&&(!zone||socket.realityZone!==zone))return
       socket.sendPacket(packet)
     })
   }
@@ -275,7 +283,12 @@ export class ServerNetwork extends System {
       let name = params.name
       let avatar = params.avatar
 
-      if (process.env.WORLD === REALITY_WORLD) { authToken = null; name = null; avatar = null }
+      const reality=process.env.WORLD===REALITY_WORLD
+      const zone=reality?(params.zone||'apartment'):null
+      if(reality){
+        if(!validZone(zone)||(zone==='hall'&&!this.realityHallEnabled)){ws.send(writePacket('kick','invalid_destination'));ws.close();return}
+        authToken=null;name=null;avatar=null
+      }
 
       // get or create user
       let user
@@ -313,12 +326,14 @@ export class ServerNetwork extends System {
       // create socket
       const socket = new Socket({ id: user.id, ws, network: this })
 
+      if(reality)socket.realityZone=zone
       // spawn player
       socket.player = this.world.entities.add(
         {
           id: user.id,
           type: 'player',
-          position: this.spawn.position.slice(),
+          position: reality&&zone==='hall'?HALL_SPAWN.slice():this.spawn.position.slice(),
+          ...(reality?{zone}:{}),
           quaternion: this.spawn.quaternion.slice(),
           owner: socket.id, // deprecated, same as userId
           userId: user.id, // deprecated, same as userId
@@ -344,7 +359,8 @@ export class ServerNetwork extends System {
         chat: this.world.chat.serialize(),
         ai: this.world.ai.serialize(),
         blueprints: this.world.blueprints.serialize(),
-        entities: this.world.entities.serialize(),
+        entities: this.world.entities.serialize().filter(e=>!reality||(e.type==='player'&&e.zone===zone)),
+        ...(reality?{zone}:{}),
         livekit,
         authToken,
         hasAdminCode: !!process.env.ADMIN_CODE,
@@ -375,7 +391,7 @@ export class ServerNetwork extends System {
     const { args } = data || {}
     if (!Array.isArray(args) || !args.length || args.length > 30 || args.some(a=>typeof a!=='string'||a.length>180)) return
     if (process.env.WORLD === REALITY_WORLD){
-      if(args[0]!=='guide'||!this.realityGuide)return
+      if(args[0]!=='guide'||!this.realityGuide||socket.realityZone!=='apartment')return
       const now=this.getTime()
       if(now-(socket.realityGuideLast??-Infinity)<2)return
       socket.realityGuideLast=now
@@ -557,7 +573,7 @@ export class ServerNetwork extends System {
       const elapsed=now-(socket.realityMotionTime??now-.1)
       if(elapsed<.05)return
       socket.realityMotionTime=now
-      if(!validRealityMotion(entity.data.position,data.p,elapsed)||!bodyClear(this.realityCollision,entity.data.position,data.p)){
+      if(!validZoneMotion(socket.realityZone,entity.data.position,data.p,elapsed)||(socket.realityZone==='apartment'&&!bodyClear(this.realityCollision,entity.data.position,data.p))){
         socket.send('entityModified',{id:data.id,p:entity.data.position})
         return
       }
