@@ -320,7 +320,14 @@ async function worldNetwork(fastify) {
     if(process.env.WORLD===REALITY_WORLD){
       const origin=req.headers.origin
       const expected=new URL(process.env.PUBLIC_WS_URL.replace(/^ws/,'http')).origin
-      if(origin&&origin!==expected){ws.close(1008,'Invalid origin');return}
+      const allowedOrigins=new Set([expected])
+      // Accept the other explicit loopback alias only for a local HTTP development origin.
+      const configured=new URL(expected)
+      if(configured.protocol==='http:'&&['localhost','127.0.0.1'].includes(configured.hostname)){
+        configured.hostname=configured.hostname==='localhost'?'127.0.0.1':'localhost'
+        allowedOrigins.add(configured.origin)
+      }
+      if(origin&&!allowedOrigins.has(origin)){ws.close(1008,'Invalid origin');return}
       world.network.onConnection(ws,{...req.query,realityCookie:realityCookie(req)})
     }else world.network.onConnection(ws, req.query)
   })
