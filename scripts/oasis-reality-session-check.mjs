@@ -51,6 +51,10 @@ try{
  assert.equal(await page.evaluate(()=>window.__realityLab.walk().enabled),true,'Provisional grounded spawn must be clear')
  const self=await page.evaluate(()=>window.__realityLab.session())
  assert.ok(self.id)
+ const cookie=(await page.context().cookies()).find(c=>c.name==='oasis_reality')
+ assert.ok(cookie?.httpOnly&&cookie.sameSite==='Strict')
+ assert.ok(!(await page.evaluate(()=>document.cookie)).includes('oasis_reality='))
+ console.log('PASS persistent identity cookie protected from client scripts')
  const messages=[]
  peer=new WebSocket('ws://127.0.0.1:3000/ws')
  peer.binaryType='arraybuffer'
@@ -130,6 +134,7 @@ try{
    await page.waitForFunction(()=>window.__realityLab?.destination==='hall'&&window.__realityLab.session()?.connected,undefined,{timeout:180000})
    const visitor=await page.evaluate(()=>window.__realityLab.session())
    assert.equal(visitor.zone,'hall')
+   assert.equal(visitor.id,self.id,'Visitor identity must survive travel')
    assert.ok(visitor.peers.some(p=>p.id===hs.id))
    assert.ok(!visitor.peers.some(p=>p.id==='reality-guide-01'||p.id===self.id))
    await hallNext('onEntityAdded',d=>d.id===visitor.id)
@@ -141,6 +146,7 @@ try{
    await page.waitForFunction(()=>window.__realityLab?.destination==='apartment'&&window.__realityLab.session()?.connected,undefined,{timeout:180000})
    assert.ok(!(await page.evaluate(id=>window.__realityLab.session().peers.some(p=>p.id===id),hs.id)))
    await hallNext('onEntityRemoved',d=>d===visitor.id)
-   console.log('PASS return to apartment removes hall presence')
+   assert.equal(await page.evaluate(()=>window.__realityLab.session().id),self.id)
+   console.log('PASS return to apartment removes hall presence and preserves visitor identity')
  }finally{hallPeer.close()}
 }finally{peer?.close();await browser.close()}
