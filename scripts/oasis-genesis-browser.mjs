@@ -6,6 +6,7 @@ import {readPacket} from '../src/core/packets.js'
 const {chromium}=await import(pathToFileURL(path.join(process.env.OASIS_PLAYWRIGHT_DIR,'node_modules/playwright/index.mjs')).href)
 const folder=process.env.OASIS_GENESIS_DIR||'world-genesis'
 const manifest=JSON.parse(await fs.readFile(path.join(folder,'genesis-manifest.json'),'utf8'))
+const sunny=process.env.OASIS_SUNNY_SKY==='1'
 const human=await fs.readFile(path.join(folder,'genesis-human.json'),'utf8').then(JSON.parse).catch(()=>null)
 const browser=await chromium.launch({headless:true,args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']})
 const failures=[]
@@ -16,6 +17,7 @@ try {
     Object.defineProperty(navigator,'getGamepads',{configurable:true,value:()=>[window.__oasisTestPad]})
   })
   const movements=[]
+  let photoSun=null
   let playerId=null
   page.on('websocket',ws=>{
     ws.on('framereceived',({payload})=>{
@@ -32,7 +34,14 @@ try {
     })
   })
   page.on('pageerror',e=>{failures.push(e.message); console.log('PAGE_ERROR '+e.message)})
-  page.on('console',m=>{if(m.type()==='error')console.log('BROWSER_ERROR '+m.text().slice(0,500))})
+  page.on('console',m=>{
+    const line=m.text()
+    if(m.type()==='error')console.log('BROWSER_ERROR '+line.slice(0,500))
+    if(line.startsWith('OASIS_PHOTO_SUN ')){
+      photoSun=JSON.parse(line.slice('OASIS_PHOTO_SUN '.length))
+      console.log(line)
+    }
+  })
   // Exercise the real calibration page before loading the world.
   await page.goto('http://127.0.0.1:3000/gamepad.html',{waitUntil:'domcontentloaded',timeout:60000})
   await page.evaluate(()=>{window.__oasisTestPad.connected=true;window.__oasisTestPad.mapping=''})
@@ -46,12 +55,14 @@ try {
   const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('oasis.gamepad.profile.v1')))
   assert.deepEqual(saved.axes,[3,2,1,0])
   console.log('PASS calibration page saves nonstandard controller mapping locally')
+  const sunnyResponse=sunny?page.waitForResponse(r=>r.url().endsWith('/oasis/sky.hdr')&&r.status()===200,{timeout:60000}):null
   const modelResponse=page.waitForResponse(r=>r.url().endsWith(manifest.model.sha256+'.glb')&&r.status()===200,{timeout:60000})
   const avatarResponse=human?page.waitForResponse(r=>r.url().endsWith(human.sha256+'.vrm')&&r.status()===200,{timeout:60000}):null
   await page.goto('http://127.0.0.1:3000/',{waitUntil:'domcontentloaded',timeout:60000})
   await page.locator('canvas').first().waitFor({state:'visible',timeout:60000})
   await modelResponse
   if(avatarResponse)await avatarResponse
+  if(sunnyResponse)await sunnyResponse
   const view=await page.locator('canvas').first().boundingBox()
   assert.ok(view&&view.width>100&&view.height>100)
   // Asset HTTP success does not imply the scene has actually rendered.
@@ -83,6 +94,14 @@ try {
   assert.ok(metrics.sky>.7,'Top sky region still dark: '+metrics.sky)
   assert.ok(metrics.geometry>.35&&metrics.colors>=12,'Scene missing or blank: '+JSON.stringify(metrics))
   console.log('PASS visible daylight and nonblank scene '+JSON.stringify(metrics))
+  if(sunny){
+    for(let i=0;i<20&&!photoSun;i++)await page.waitForTimeout(500)
+    assert.ok(photoSun?.contrast>8,'Photographic sun not measured; fallback is not acceptable')
+    assert.ok(photoSun.direction[1]<0&&Math.abs(Math.hypot(...photoSun.direction)-1)<1e-5)
+    const skyManifest=JSON.parse(await fs.readFile(path.join(folder,'genesis-sky.json'),'utf8'))
+    assert.ok(skyManifest.source.endsWith('/kloofendal_43d_clear_puresky'))
+    console.log('PASS real sunny HDR downloaded and directional light aligned')
+  }
   if(!human){
     assert.ok(playerId,'Missing browser snapshot')
     await page.locator('canvas').first().click({position:{x:480,y:270}})
