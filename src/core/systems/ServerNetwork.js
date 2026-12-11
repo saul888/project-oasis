@@ -292,6 +292,14 @@ export class ServerNetwork extends System {
 
       // get or create user
       let user
+      let realityId=null
+      if(reality&&typeof params.realityCookie==='string'){
+        const claims=await readJWT(params.realityCookie)
+        if(claims?.purpose==='oasis-reality-visitor'&&typeof claims.userId==='string'&&/^[0-9a-f-]{36}$/.test(claims.userId)&&Number.isFinite(claims.exp)&&claims.exp>Date.now()/1000){
+          realityId=claims.userId
+          user=await this.db('users').where('id',realityId).first()
+        }
+      }
       if (authToken) {
         try {
           const { userId } = await readJWT(authToken)
@@ -302,14 +310,14 @@ export class ServerNetwork extends System {
       }
       if (!user) {
         user = {
-          id: uuid(),
+          id: realityId||uuid(),
           name: 'Anonymous',
           avatar: null,
           rank: 0,
           createdAt: moment().toISOString(),
         }
-        await this.db('users').insert(user)
-        authToken = await createJWT({ userId: user.id })
+        if(reality){await this.db('users').insert(user).onConflict('id').ignore();user=await this.db('users').where('id',user.id).first()}
+        else{await this.db('users').insert(user);authToken=await createJWT({userId:user.id})}
       }
 
       // disconnect if user already in this world
@@ -341,7 +349,7 @@ export class ServerNetwork extends System {
           health: HEALTH_MAX,
           avatar: user.avatar || this.world.settings.avatar?.url || 'asset://avatar.vrm',
           sessionAvatar: avatar || null,
-          rank: user.rank,
+          rank: reality?0:user.rank,
           enteredAt: Date.now(),
         },
         true
@@ -362,8 +370,8 @@ export class ServerNetwork extends System {
         entities: this.world.entities.serialize().filter(e=>!reality||(e.type==='player'&&e.zone===zone)),
         ...(reality?{zone}:{}),
         livekit,
-        authToken,
-        hasAdminCode: !!process.env.ADMIN_CODE,
+        authToken: reality?null:authToken,
+        hasAdminCode: reality?false:!!process.env.ADMIN_CODE,
       })
 
       this.sockets.set(socket.id, socket)
