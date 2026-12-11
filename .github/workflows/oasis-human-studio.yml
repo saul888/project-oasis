@@ -1,0 +1,53 @@
+name: OASIS Human Studio
+on:
+  push:
+    branches: [oasis/secure-preview-realism]
+    paths:
+      - experiments/human-studio/**
+      - scripts/oasis-start-human-studio.sh
+      - scripts/oasis-human-studio-check.mjs
+      - scripts/prepare-genesis-avatar.py
+      - scripts/prepare-reality-human.py
+      - src/core/extras/humanMotion.js
+      - .github/workflows/oasis-human-studio.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-human-studio-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  studio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Install browser test tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oasis-studio" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/oasis-studio/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify human-only browser preview
+        run: |
+          set -euo pipefail
+          setsid bash scripts/oasis-start-human-studio.sh > "$RUNNER_TEMP/human-studio.log" 2>&1 &
+          pid=$!
+          trap 'kill -- -"$pid" 2>/dev/null || true; tail -n 20 "$RUNNER_TEMP/human-studio.log"' EXIT
+          ready=0
+          for i in $(seq 1 90); do
+            if curl -fsS --max-time 2 http://127.0.0.1:3000/ >/dev/null 2>&1; then ready=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 2
+          done
+          test "$ready" = 1
+          OASIS_PLAYWRIGHT_DIR="$RUNNER_TEMP/oasis-studio" node scripts/oasis-human-studio-check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: human-studio-evidence
+          path: |
+            world-human-studio/human-stand.png
+            world-human-studio/human-face.png
+          retention-days: 7
