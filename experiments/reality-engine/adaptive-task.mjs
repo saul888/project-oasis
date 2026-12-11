@@ -24,9 +24,9 @@ function truth(scene,shape){
  return {selected,obstacles:[scene.obstacle,...scene.cargo.filter(c=>c!==selected)].map(o=>({center:o.center,radius:o.radius}))}
 }
 // World-side sensor. Only pixels, revision, joint encoders and a load-probe interface are exposed.
-export function createDiscoveryOracle(scene,{move=false,unavailable=false}={}){
+export function createDiscoveryOracle(scene,{move=false,unavailable=false,instruction=scene.request}={}){
  let world=copy(scene),q=HOME.slice(),held=false,steps=0,changed=false,placed=false,frames=0
- const request=parseInstruction(world.request)
+ const request=parseInstruction(instruction)
  const target=()=>truth(world,request?.shape)
  function moveTarget(){
   const current=target()?.selected
