@@ -7,7 +7,7 @@ export DB_URI=local
 export ASSETS=local
 export CLEAN=false
 bash scripts/oasis-cloud-setup.sh
-OASIS_PREPARE_ONLY=1 bash scripts/oasis-start-reality-lab.sh
+OASIS_BUILD_HALL=1 OASIS_PREPARE_ONLY=1 bash scripts/oasis-start-reality-lab.sh
 image_tools=$(mktemp -d)
 trap 'rm -rf "$image_tools"' EXIT
 python3 -m venv "$image_tools/venv"
