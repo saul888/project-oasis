@@ -86,7 +86,7 @@ try{
  const unchanged=await page.evaluate(()=>window.__realityLab.position())
  assert.ok(Math.hypot(...unchanged.map((v,i)=>v-spawn[i]))<.001)
  console.log('PASS server rejects out-of-bounds and forged movement')
- await page.locator('canvas').click({position:{x:600,y:180}})
+ await page.locator('#scene').click({position:{x:600,y:180}})
  assert.equal(await page.evaluate(()=>document.activeElement.id),'scene')
  await page.keyboard.down('KeyW')
  try{await next('onEntityModified',d=>d.id===self.id&&Math.hypot(...d.p.map((v,i)=>v-spawn[i]))>.1)}
@@ -149,4 +149,44 @@ try{
    assert.equal(await page.evaluate(()=>window.__realityLab.session().id),self.id)
    console.log('PASS return to apartment removes hall presence and preserves visitor identity')
  }finally{hallPeer.close()}
+ // Exercise actual server-side worker through the existing guide form.
+ await page.setViewportSize({width:1000,height:760})
+ async function requestTask(instruction){
+   await page.locator('#question').fill('task: '+instruction)
+   await page.locator('#guide button[type="submit"]').click()
+   await page.waitForFunction(()=>!document.getElementById('answer').textContent.includes('checking the research chamber'),undefined,{timeout:20000})
+   return await page.locator('#answer').textContent()
+ }
+ let evidence=null
+ for(let i=0;i<4;i++){
+   const response=await requestTask('Move the cube to the goal')
+   assert.match(response,/Research chamber:/)
+   await page.locator('#task-evidence').click()
+   evidence=JSON.parse(await page.locator('#task-summary').textContent())
+   assert.equal(evidence.stored,true)
+   assert.ok(evidence.experienceCount>=1)
+   if(evidence.result.success)break
+   await page.locator('#task-close').click()
+   await sleep(2200)
+ }
+ assert.ok(evidence.result.success&&evidence.result.placed)
+ assert.ok(evidence.result.replans>=1)
+ assert.ok(evidence.events.some(e=>e.type==='replan'))
+ await page.screenshot({timeout:90000,path:'world-reality-lab/reality-task.png'})
+ await page.locator('#task-close').click()
+ const saved=evidence.experienceCount
+ await page.reload()
+ await page.waitForFunction(()=>window.__realityLab?.session()?.connected,undefined,{timeout:180000})
+ assert.equal(await page.evaluate(()=>window.__realityLab.session().id),self.id)
+ await sleep(2200)
+ assert.match(await requestTask('Move the cube to the goal'),/Research chamber:/)
+ await page.locator('#task-evidence').click()
+ const nextEvidence=JSON.parse(await page.locator('#task-summary').textContent())
+ assert.equal(nextEvidence.experienceCount,saved+1)
+ await page.locator('#task-close').click()
+ await sleep(2200)
+ assert.match(await requestTask('delete the world'),/Use: Move the sphere/)
+ assert.equal(await page.locator('#task-evidence').isVisible(),false)
+ assert.deepEqual(errors,[])
+ console.log('PASS integrated resident worker, validated task trace, database memory across reconnect and bounded command refusal')
 }finally{peer?.close();await browser.close()}
