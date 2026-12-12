@@ -6,6 +6,7 @@ on:
       - experiments/reality-engine/**
       - scripts/oasis-adaptive-task-check.mjs
       - scripts/oasis-perceptual-adaptation-check.mjs
+      - scripts/oasis-belief-ledger-check.mjs
       - .github/workflows/oasis-research-adaptation.yml
   workflow_dispatch:
 permissions:
@@ -22,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.24.0'
+      - name: Verify belief dependency ledger
+        run: node scripts/oasis-belief-ledger-check.mjs
       - name: Record original baseline
         run: |
           set -o pipefail
