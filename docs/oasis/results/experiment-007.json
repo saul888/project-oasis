@@ -1,0 +1,106 @@
+{
+  "experiment": "007",
+  "testedCommit": "a0f92104f2c7c9c82f0688bf724e792a7a283e8d",
+  "runId": 49033435369,
+  "jobId": 150822586269,
+  "conclusion": "success",
+  "baseline": {
+    "requested": 80,
+    "generated": 80,
+    "recognized": 80,
+    "staticCompleted": 78,
+    "movingCompleted": 78,
+    "objectMoved": 78,
+    "replanned": 78,
+    "staticReasons": {
+      "No conservative path": 2
+    },
+    "movingReasons": {
+      "No conservative path": 2
+    }
+  },
+  "pilot": {
+    "requestedScenes": 40,
+    "generatedScenes": 40,
+    "staticNoMonitor": {
+      "trials": 40,
+      "completed": 39,
+      "actualChanges": 0,
+      "detected": 0,
+      "truePositive": 0,
+      "falsePositive": 0,
+      "changedCompleted": 0,
+      "meanActions": 14.025,
+      "meanObservations": 1,
+      "meanReplans": 0,
+      "meanPlanningMs": 29.9680187250001,
+      "meanPerceptionMs": 21.047825224999848,
+      "meanElapsedMs": 51.788752874999815,
+      "failures": {
+        "Unreachable visual target": 1
+      }
+    },
+    "staticMonitor": {
+      "trials": 40,
+      "completed": 39,
+      "actualChanges": 0,
+      "detected": 0,
+      "truePositive": 0,
+      "falsePositive": 0,
+      "changedCompleted": 0,
+      "meanActions": 14.025,
+      "meanObservations": 6.75,
+      "meanReplans": 0,
+      "meanPlanningMs": 29.36699772500005,
+      "meanPerceptionMs": 135.28031882499914,
+      "meanElapsedMs": 165.55773247500002,
+      "failures": {
+        "Unreachable visual target": 1
+      }
+    },
+    "movingNoMonitor": {
+      "trials": 40,
+      "completed": 0,
+      "actualChanges": 39,
+      "detected": 0,
+      "truePositive": 0,
+      "falsePositive": 0,
+      "changedCompleted": 0,
+      "meanActions": 6.725,
+      "meanObservations": 1,
+      "meanReplans": 0,
+      "meanPlanningMs": 29.142458175000076,
+      "meanPerceptionMs": 20.115273425000037,
+      "meanElapsedMs": 49.68310240000001,
+      "failures": {
+        "Grasp rejected": 39,
+        "Unreachable visual target": 1
+      }
+    },
+    "movingMonitor": {
+      "trials": 40,
+      "completed": 39,
+      "actualChanges": 39,
+      "detected": 39,
+      "truePositive": 39,
+      "falsePositive": 0,
+      "changedCompleted": 39,
+      "meanActions": 11.425,
+      "meanObservations": 5.9,
+      "meanReplans": 0.975,
+      "meanPlanningMs": 47.462929125000045,
+      "meanPerceptionMs": 117.77674112500009,
+      "meanElapsedMs": 166.01301802500012,
+      "failures": {
+        "Unreachable visual target": 1
+      }
+    }
+  },
+  "notes": [
+    "Metrics copied from completed CI job logs; no estimates.",
+    "The original and new benchmark use different seeds and memory initialization; do not compare them as a matched superiority result.",
+    "New pilot paired conditions share scene seeds; one initial unreachable visual target prevented an intervention in each moving condition.",
+    "Perfect detected/actual change counts are under deterministic ideal depth sensing and large pre-grasp target moves only.",
+    "No selective memory invalidation or selective plan repair yet; no statistical uncertainty calibration; no real-world evidence."
+  ]
+}
