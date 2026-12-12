@@ -18,14 +18,18 @@ export function makeSchedule(seed,index,condition){
  if(condition==='mixed')return [event('goal',at),event('obstacle',later)]
  return [event(condition,at)]
 }
-export function createDisturbanceTrial(scene,{schedule=[],noise=0,noiseSeed=1}={}){
- const world=structuredClone(scene),events=structuredClone(schedule),log=[]
- let q=HOME.slice(),held=false,placed=false,moves=0,actions=0,frames=0,occluded=0,collisions=0
+export function createDisturbanceTrial(scene,{schedule=[],noise=0,noiseSeed=1,carrySchedule=[],monitorGrip=false}={}){
+ const world=structuredClone(scene),events=structuredClone(schedule),carryEvents=structuredClone(carrySchedule),log=[]
+ let q=HOME.slice(),held=false,placed=false,moves=0,actions=0,frames=0,occluded=0,collisions=0,carryMoves=0,effortHeld=0,gripInterlocks=0
  const random=seededRandom(noiseSeed)
  const request=parseInstruction(scene.request)
  const target=()=>world.cargo.find(o=>o.shape===request?.shape)
  const obstacles=()=>[world.obstacle,...world.cargo.filter(o=>o!==target())].map(o=>({center:o.center,radius:o.radius}))
  function apply(e){
+  if(e.type==='dynamics'){
+   const rules={mass:e.rules.mass??world.mass,gravity:e.rules.gravity??world.gravity,coefficient:e.rules.coefficient??world.coefficient}
+   gripOracle(rules);Object.assign(world,rules);return true
+  }
   if(e.type==='noop')return false
   if(e.type==='occlusion'){occluded=1;return true}
   const body=e.type==='target'?target():e.type==='goal'?world.goal:world.obstacle
@@ -38,7 +42,7 @@ export function createDisturbanceTrial(scene,{schedule=[],noise=0,noiseSeed=1}={
    if(dist(center,body.center)<min||others.some(o=>xz(center,o.center)<=body.radius+o.radius+.16))continue
    if(e.type==='obstacle'){
     const changed=[{center,radius:body.radius},...world.cargo.filter(o=>o!==target()).map(o=>({center:o.center,radius:o.radius}))]
-    if(!clearPose(q,changed,0)||!clearPose(target().q,changed,target().radius)||!clearPose(world.goal.q,changed,target().radius))continue
+    if(!clearPose(q,changed,held?target().radius:0)||!clearPose(target().q,changed,target().radius)||!clearPose(world.goal.q,changed,target().radius))continue
    }else if(!clearPose(next,obstacles(),target().radius))continue
    body.center=center;body.q=next.slice();return true
   }
@@ -47,7 +51,8 @@ export function createDisturbanceTrial(scene,{schedule=[],noise=0,noiseSeed=1}={
  const agent=Object.freeze({
   sense(){
    frames++
-   const frame=captureDepth(world)
+   // Idealized held-object masking is explicit in this optional sensor mode.
+   const frame=captureDepth(monitorGrip&&held?{...world,cargo:world.cargo.filter(o=>o!==target())}:world)
    if(occluded>0){
     occluded--
     // Temporarily remove the target silhouette from the sensor only.
@@ -60,24 +65,31 @@ export function createDisturbanceTrial(scene,{schedule=[],noise=0,noiseSeed=1}={
    return {frame,joint:q.slice(),held}
   },
   loadSensor(){return gripOracle(world)},
+  ...(monitorGrip?{adjustGrip(effort){
+   actions++
+   if(!held||!gripOracle(world).probe(effort))return {ok:false}
+   effortHeld=effort;return {ok:true}
+  }}:{}),
   move(next){
    actions++
+   if(monitorGrip&&held&&!gripOracle(world).probe(effortHeld)){gripInterlocks++;return {ok:false}}
    if(!clearEdge(q,next,obstacles(),held?target().radius:0)){collisions++;return {ok:false}}
    q=next.slice();moves++
-   if(held){target().center=joints(q)[2];target().q=q.slice()}
+   if(held){target().center=joints(q)[2];target().q=q.slice();carryMoves++;for(const e of carryEvents.filter(e=>e.step===carryMoves))log.push({phase:'carry',type:e.type,step:carryMoves,applied:apply(e)})}
    else for(const e of events.filter(e=>e.step===moves))log.push({type:e.type,step:moves,applied:apply(e)})
    return {ok:true}
   },
   grasp(effort){
    actions++
    if(held||dist(joints(q)[2],target().center)>.08||!gripOracle(world).probe(effort))return {ok:false}
-   held=true;return {ok:true}
+   held=true;effortHeld=effort;return {ok:true}
   },
   release(){
    actions++
+   if(monitorGrip&&held&&!gripOracle(world).probe(effortHeld)){gripInterlocks++;return {ok:false}}
    if(!held||dist(joints(q)[2],world.goal.center)>.08)return {ok:false}
    held=false;placed=true;return {ok:true}
   }
  })
- return {agent,evaluate:()=>({placed,moves,actions,frames,collisionInterlocks:collisions,events:structuredClone(log),scheduled:events.length})}
+ return {agent,evaluate:()=>({placed,moves,actions,frames,collisionInterlocks:collisions,events:structuredClone(log),scheduled:events.length+carryEvents.length,gripInterlocks,carryMoves})}
 }
