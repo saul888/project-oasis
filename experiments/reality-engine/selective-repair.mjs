@@ -2,7 +2,7 @@
 import {BeliefLedger} from './belief-ledger.mjs'
 import {detectShapes,selectObjects,parseInstruction} from './object-discovery.mjs'
 import {inverseTarget} from './perception.mjs'
-import {joints,search,validPath,freshGrip,transferGrip} from './manipulation.mjs'
+import {joints,search,validPath,clearEdge,freshGrip,transferGrip} from './manipulation.mjs'
 import {ExperienceMemory} from './adaptive-task.mjs'
 const same=(a,b)=>a?.join(',')===b?.join(',')
 const dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]))
@@ -18,8 +18,9 @@ export function createTaskLedger(){
  b.define('carry',['pick','place','geometry','radius'])
  return b
 }
-export function runSelectiveTrial(agent,instruction,{mode='selective',memory=new ExperienceMemory(),maxActions=80,maxObservations=100,maxRepairs=12}={}){
+export function runSelectiveTrial(agent,instruction,{mode='selective',memory=new ExperienceMemory(),maxActions=80,maxObservations=100,maxRepairs=12,pathSearch=search,sensing='every',positionBound=0}={}){
  if(!['selective','full','always','open-loop'].includes(mode))throw Error('Invalid policy')
+ if(!['every','fixed3','risk'].includes(sensing)||!Number.isFinite(positionBound)||positionBound<0||typeof pathSearch!=='function')throw Error('Invalid experimental options')
  const start=performance.now(),b=createTaskLedger(),metrics={actions:0,observations:0,probes:0,repairs:0,searches:0,expanded:0,ikCalls:0,pathChecks:0,reusedPaths:0,reusedIK:0,changes:0,missingFrames:0,planningMs:0,perceptionMs:0}
  const trace=[]
  const finish=(success,reason)=>({success,reason,...metrics,elapsedMs:performance.now()-start,trace})
@@ -41,7 +42,7 @@ export function runSelectiveTrial(agent,instruction,{mode='selective',memory=new
    if(!selected.ok){metrics.missingFrames++;for(const id of roots)b.unknown(id);continue}
    let changed=false,dirty=false
    for(const [id,o] of [['target',selected.cargo],['goal',selected.goal]]){
-    const e=b.observePosition(id,o)
+    const e=b.observePosition(id,{...o,uncertainty:Math.max(o.uncertainty,positionBound)})
     if(e.state==='changed'){changed=true;trace.push({kind:'change',id,action:metrics.actions,affected:e.affected})}
     if(e.state!=='consistent')dirty=true
    }
@@ -75,7 +76,7 @@ export function runSelectiveTrial(agent,instruction,{mode='selective',memory=new
    const path=(old,from,to,radius)=>{
     const candidate=force?null:suffix(old,from,to)
     if(candidate&&check(candidate,obstacles,radius)){metrics.reusedPaths++;return candidate}
-    metrics.searches++;const found=search(from,to,obstacles,radius)
+    metrics.searches++;const found=pathSearch(from,to,obstacles,radius)
     if(!found)return null
     metrics.expanded+=found.expanded;return found.path
    }
@@ -89,20 +90,33 @@ export function runSelectiveTrial(agent,instruction,{mode='selective',memory=new
  if(!s)return finish(false,'Observation unavailable')
  let p=plan(s,true)
  if(!p)return finish(false,'Initial plan unavailable')
- let cursor=0
+ let cursor=0,sinceObservation=0
  while(metrics.actions<maxActions){
   if(cursor===p.approach.length-1)break
   metrics.actions++
-  if(!agent.move(p.approach[++cursor]).ok)return finish(false,'Approach interlock')
+  const moved=agent.move(p.approach[++cursor]).ok
+  if(!moved){
+   if(sensing==='every'||mode==='open-loop')return finish(false,'Approach interlock')
+   // Boolean actuator rejection is permitted feedback; do not continue on a stale plan.
+   if(++metrics.repairs>maxRepairs)return finish(false,'Repair budget exhausted')
+   s=observe();if(!s)return finish(false,'Observation unavailable')
+   p=plan(s,mode!=='selective');cursor=0;sinceObservation=0
+   if(!p)return finish(false,'Repair plan unavailable')
+   continue
+  }
   if(mode==='open-loop')continue
-  s=observe()
+  sinceObservation++
+  const atGrasp=cursor===p.approach.length-1
+  const nearObstacle=sensing==='risk'&&!atGrasp&&!clearEdge(p.approach[cursor],p.approach[cursor+1],s.selected.obstacles.map(o=>({...o,radius:o.radius+.18})),0)
+  if(sensing!=='every'&&!atGrasp&&!nearObstacle&&sinceObservation<3)continue
+  sinceObservation=0;s=observe()
   if(!s)return finish(false,'Observation unavailable')
   const {cargo,goal,obstacles}=s.selected,r=cargo.radius+cargo.uncertainty
   // Both compared policies share fresh safety checks, same sensor cadence and repair trigger.
   const need=s.dirty||!validTarget(p.pick,cargo)||!validTarget(p.place,goal)||!check(p.approach.slice(cursor),obstacles,0)||!check(p.carry,obstacles,r)
   if(need||mode==='always'){
    if(++metrics.repairs>maxRepairs)return finish(false,'Repair budget exhausted')
-   p=plan(s,mode!=='selective');cursor=0
+   p=plan(s,mode!=='selective');cursor=0;sinceObservation=0
    if(!p)return finish(false,'Repair plan unavailable')
   }
  }
