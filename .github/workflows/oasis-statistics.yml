@@ -1,0 +1,69 @@
+name: OASIS research statistics
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - scripts/oasis-paired-analysis.mjs
+      - .github/workflows/oasis-statistics.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  statistics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - run: node scripts/oasis-paired-analysis.mjs --self-test
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49035972225
+          name: research-adaptation-evidence
+          path: evidence/009
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49036551111
+          name: sensing-evidence
+          path: evidence/010
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49036551111
+          name: changing-world-evidence
+          path: evidence/011
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49036729355
+          name: minigrid-evidence
+          path: evidence/012
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49036901421
+          name: incremental-evidence
+          path: evidence/013
+      - name: Paired scene-level descriptive intervals
+        run: |
+          mkdir -p analysis
+          node scripts/oasis-paired-analysis.mjs evidence/009/selective-results.json full selective success searches observations elapsedMs > analysis/009.json
+          node scripts/oasis-paired-analysis.mjs evidence/010/sensing.json full-astar selective-astar success searches observations elapsedMs > analysis/010-planning.json
+          node scripts/oasis-paired-analysis.mjs evidence/010/sensing.json selective-astar risk-astar success observations elapsedMs > analysis/010-sensing.json
+          node scripts/oasis-paired-analysis.mjs evidence/010/sensing.json fixed3-astar risk-astar success observations elapsedMs > analysis/010-risk-v-fixed.json
+          node scripts/oasis-paired-analysis.mjs evidence/011/world.json full selective success probes steps > analysis/011.json
+          node scripts/oasis-paired-analysis.mjs evidence/012/minigrid-results.json full selective success plans expanded steps > analysis/012.json
+          node scripts/oasis-paired-analysis.mjs evidence/013/incremental.json full-astar full-incremental success searchStats.edgeChecks planningMs > analysis/013.json
+          cat analysis/*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-statistics-evidence
+          path: |
+            analysis/
+            evidence/
+          retention-days: 30
