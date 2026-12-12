@@ -1,0 +1,41 @@
+name: OASIS research adaptation
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/**
+      - scripts/oasis-adaptive-task-check.mjs
+      - scripts/oasis-perceptual-adaptation-check.mjs
+      - .github/workflows/oasis-research-adaptation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: oasis-research-adaptation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Record original baseline
+        run: |
+          set -o pipefail
+          node scripts/oasis-adaptive-task-check.mjs | tee "$RUNNER_TEMP/original-baseline.txt"
+      - name: Run paired perception-only experiment
+        run: |
+          set -o pipefail
+          OASIS_RESULTS_PATH="$RUNNER_TEMP/perceptual-results.json" node scripts/oasis-perceptual-adaptation-check.mjs | tee "$RUNNER_TEMP/perceptual-results.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-adaptation-evidence
+          path: |
+            ${{ runner.temp }}/original-baseline.txt
+            ${{ runner.temp }}/perceptual-results.json
+            ${{ runner.temp }}/perceptual-results.txt
+          retention-days: 30
