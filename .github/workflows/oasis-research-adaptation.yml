@@ -7,6 +7,7 @@ on:
       - scripts/oasis-adaptive-task-check.mjs
       - scripts/oasis-perceptual-adaptation-check.mjs
       - scripts/oasis-belief-ledger-check.mjs
+      - scripts/oasis-selective-repair-check.mjs
       - .github/workflows/oasis-research-adaptation.yml
   workflow_dispatch:
 permissions:
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   benchmark:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,6 +34,10 @@ jobs:
         run: |
           set -o pipefail
           OASIS_RESULTS_PATH="$RUNNER_TEMP/perceptual-results.json" node scripts/oasis-perceptual-adaptation-check.mjs | tee "$RUNNER_TEMP/perceptual-results.txt"
+      - name: Run randomized paired repair pilot
+        run: |
+          set -o pipefail
+          OASIS_SELECTIVE_RESULTS_PATH="$RUNNER_TEMP/selective-results.json" node scripts/oasis-selective-repair-check.mjs | tee "$RUNNER_TEMP/selective-results.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -41,4 +46,6 @@ jobs:
             ${{ runner.temp }}/original-baseline.txt
             ${{ runner.temp }}/perceptual-results.json
             ${{ runner.temp }}/perceptual-results.txt
+            ${{ runner.temp }}/selective-results.json
+            ${{ runner.temp }}/selective-results.txt
           retention-days: 30
