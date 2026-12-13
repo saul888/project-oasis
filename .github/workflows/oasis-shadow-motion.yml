@@ -1,0 +1,33 @@
+name: OASIS shadow motion planning
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/motion_planning.py
+      - experiments/external-pybullet/unified.py
+      - .github/workflows/oasis-shadow-motion.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  motion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Compare camera-derived shadow collision checking
+        run: |
+          set -o pipefail
+          python experiments/external-pybullet/motion_planning.py --output "$RUNNER_TEMP/motion.json" | tee "$RUNNER_TEMP/motion.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shadow-motion-evidence
+          path: |
+            ${{ runner.temp }}/motion.json
+            ${{ runner.temp }}/motion.txt
+          retention-days: 30
