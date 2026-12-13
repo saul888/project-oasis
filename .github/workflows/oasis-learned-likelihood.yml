@@ -1,0 +1,32 @@
+name: OASIS learned likelihood
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/learned-likelihood-audit.mjs
+      - scripts/oasis-learned-likelihood-check.mjs
+      - .github/workflows/oasis-learned-likelihood.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  learned:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Audit learned observation models
+        run: |
+          set -o pipefail
+          OASIS_LEARNED_RESULTS_PATH="$RUNNER_TEMP/learned.json" node scripts/oasis-learned-likelihood-check.mjs | tee "$RUNNER_TEMP/learned.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learned-likelihood-evidence
+          path: |
+            ${{ runner.temp }}/learned.json
+            ${{ runner.temp }}/learned.txt
+          retention-days: 30
