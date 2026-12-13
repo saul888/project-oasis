@@ -1,0 +1,32 @@
+name: OASIS integrated joint planning
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/integrated.py
+      - .github/workflows/oasis-integrated.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Test revised controller and joint-space collision screening
+        run: |
+          set -o pipefail
+          python experiments/external-pybullet/integrated.py --output "$RUNNER_TEMP/integrated.json" | tee "$RUNNER_TEMP/integrated.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integrated-evidence
+          path: |
+            ${{ runner.temp }}/integrated.json
+            ${{ runner.temp }}/integrated.txt
+          retention-days: 30
