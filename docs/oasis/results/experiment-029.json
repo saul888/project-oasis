@@ -1,0 +1,140 @@
+{
+  "sourceCommit": "6b7ccf4938d0231193a3c2367f9f7d2fa31a1bf8",
+  "run": 49175493409,
+  "job": 151275929436,
+  "summary": {
+    "bounded/full": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 648,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.00001953298991348756
+    },
+    "bounded/task-fresh": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 216,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.00001953298991348756
+    },
+    "bounded/fixed3": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 144,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.00044734353687012887
+    },
+    "bounded/residual": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 36,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.0021578951233869126
+    },
+    "bounded/certificate": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 142,
+      "attempts": 108,
+      "certified": 108,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.0003947260613684983
+    },
+    "bounded/certificate-feedback": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 130,
+      "attempts": 108,
+      "certified": 108,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.0004984852093697863
+    },
+    "abrupt/full": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 648,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.000020851649215328074
+    },
+    "abrupt/task-fresh": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 216,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.000020851649215328074
+    },
+    "abrupt/fixed3": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 144,
+      "attempts": 108,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.0004132036262683842
+    },
+    "abrupt/residual": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 100,
+      "calibration_pulses": 52,
+      "attempts": 116,
+      "certified": 0,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.0019267411179451233
+    },
+    "abrupt/certificate": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 107,
+      "calibration_pulses": 136,
+      "attempts": 109,
+      "certified": 108,
+      "certificate_failure": 1,
+      "contradictions": 0,
+      "mean_error": 0.00044375495607968307
+    },
+    "abrupt/certificate-feedback": {
+      "tasks": 108,
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 122,
+      "attempts": 108,
+      "certified": 108,
+      "certificate_failure": 0,
+      "contradictions": 0,
+      "mean_error": 0.000535479983209481
+    }
+  },
+  "note": "Exact aggregate GitHub job log. Full per-task rows in Actions artifact, not archived in Git by this commit."
+}
