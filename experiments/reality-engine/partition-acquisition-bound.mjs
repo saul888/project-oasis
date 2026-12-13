@@ -1,5 +1,5 @@
 // Experiment 022: finite-hypothesis acquisition bound with arbitrary likelihood equivalence and terminal losses.
-export function experiment022(gripOracle,clock=()=>Date.now()){
+export function experiment022(gripOracle,clock=()=>Date.now(),options={}){
  const assert=(v,m)=>{if(!v)throw Error(m)},rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296},sum=a=>a.reduce((x,y)=>x+y,0);
  const pc=x=>{let n=0;while(x){x&=x-1;n++}return n};
  function make(seed,family){
@@ -71,8 +71,11 @@ export function experiment022(gripOracle,clock=()=>Date.now()){
   }
   return {...dfs(belief,(1<<J)-1,h),branches}
  }
- function solve(p,h,mode){
-  const start=clock(),{belief,likelihood,loss,cost,N,J}=p,stats={nodes:0,branches:0,posteriorUpdates:0,pruned:0,partitionStateVisits:0,cellRiskStateVisits:0,subsetStateVisits:0,noiselessNodes:0,boundChecks:0,maxExcess:0};
+ function solve(p,h,variant){
+  const useMemo=variant.startsWith('memo-'),hybrid=variant==='memo-hybrid';
+  const mode=hybrid?'partition':useMemo?variant.slice(5):variant;
+  const memo=new Map();
+  const start=clock(),{belief,likelihood,loss,cost,N,J}=p,stats={nodes:0,branches:0,posteriorUpdates:0,pruned:0,partitionStateVisits:0,cellRiskStateVisits:0,subsetStateVisits:0,noiselessNodes:0,boundChecks:0,maxExcess:0,memoHits:0};
   const partition=prepare(p,stats);
   const costs=Array.from({length:1<<J},(_,mask)=>cost.reduce((v,c,j)=>v+((mask&(1<<j))?c:0),0));
   function risks(b,mask){
@@ -99,16 +102,20 @@ export function experiment022(gripOracle,clock=()=>Date.now()){
    }
    return best
   }
-  function dfs(b,remaining,depth){
-   stats.nodes++;let best={...risk(b,loss),probe:null};
-   if(!depth||!remaining)return best;
+  function dfs(b,remaining,depth,history=0){
+   stats.nodes++;
+   if(useMemo&&memo.has(history)){stats.memoHits++;return memo.get(history)}
+   let best={...risk(b,loss),probe:null};
+   const finish=()=>{if(useMemo)memo.set(history,best);return best};
+   if(!depth||!remaining)return finish();
    const cache=new Map(),get=mask=>{if(!cache.has(mask))cache.set(mask,risks(b,mask));return cache.get(mask)};
    function lower(s){
     const first=1<<s;
+    if(hybrid&&depth===1)return cost[s];
     if(mode==='plain')return cost[s];
     if(mode==='noiseless')return noiselessOracle(b,remaining,depth,s);
     const free=cost[s]+sum(get(remaining).map((x,i)=>x*b[i]));
-    if(mode==='free-all')return free;
+    if(mode==='free-all'||(hybrid&&free>best.loss+1e-10))return free;
     const min=Array(N).fill(Infinity),rest=remaining^first;
     for(let sub=rest;;sub=(sub-1)&rest){
      if(pc(sub)<depth){
@@ -124,26 +131,32 @@ export function experiment022(gripOracle,clock=()=>Date.now()){
     const lb=lower(s);
     if(mode!=='audit'&&lb>best.loss+1e-10){stats.pruned++;continue}
     stats.branches++;let v=cost[s];
-    for(let y=0;y<likelihood[s][0].length;y++){const [prob,post]=observe(b,likelihood,s,y);stats.posteriorUpdates++;if(prob)v+=prob*dfs(post,remaining^(1<<s),depth-1).loss}
+    for(let y=0;y<likelihood[s][0].length;y++){const [prob,post]=observe(b,likelihood,s,y);stats.posteriorUpdates++;if(prob)v+=prob*dfs(post,remaining^(1<<s),depth-1,history+(y+1)*4**s).loss}
     if(mode==='audit'){stats.boundChecks++;stats.maxExcess=Math.max(stats.maxExcess,lb-v);assert(lb<=v+1e-9,'partition bound inadmissible')}
     if(v<best.loss-1e-11)best={loss:v,action:null,probe:s}
    }
-   return best
+   return finish()
   }
-  return {...dfs(belief,(1<<J)-1,h),...stats,elapsedMs:clock()-start}
+  return {...dfs(belief,(1<<J)-1,h),...stats,uniqueMemoEntries:memo.size,elapsedMs:clock()-start}
  }
- const rows=[],modes=['plain','free-all','partition','noiseless'];
+ const rows=[],modes=options.optimized?['memo-plain','memo-free-all','memo-partition','memo-hybrid']:['plain','free-all','partition','noiseless'];
+ const repeats=options.repeats??1;
  for(const seed of [22022,32022,42022,52022,62022,72022])for(const family of ['synergy','uninformative','mixed','random','grip'])for(const h of [2,3]){
   const p=make(seed,family),ref=reference(p,h),audit=solve(p,h,'audit'),results={};
   assert(Math.abs(audit.loss-ref.loss)<1e-9&&audit.probe===ref.probe&&audit.action===ref.action,'independent exhaustive mismatch');
   const order=(seed+h+family.length)%2?modes:[...modes].reverse();
-  for(const mode of order){const v=solve(p,h,mode);assert(Math.abs(v.loss-ref.loss)<1e-9&&v.probe===ref.probe&&v.action===ref.action,'policy mismatch '+mode);results[mode]=v}
+  const times=Object.fromEntries(modes.map(m=>[m,[]]));
+  for(let rep=0;rep<repeats;rep++)for(const mode of (rep%2?[...order].reverse():order)){
+   const v=solve(p,h,mode);assert(Math.abs(v.loss-ref.loss)<1e-9&&v.probe===ref.probe&&v.action===ref.action,'policy mismatch '+mode);
+   results[mode]??=v;times[mode].push(v.elapsedMs);
+  }
+  for(const mode of modes){const t=[...times[mode]].sort((a,b)=>a-b);results[mode].elapsedMs=t[Math.floor(t.length/2)];results[mode].timingSamples=times[mode]}
   rows.push({seed,family,h,ref,audit,...results})
  }
  const totals={};
  for(const family of ['all','synergy','uninformative','mixed','random','grip'])for(const mode of modes){
   const r=rows.filter(x=>family==='all'||x.family===family),s=k=>sum(r.map(x=>x[mode][k]));
-  totals[family+'/'+mode]={cases:r.length,loss:s('loss'),branches:s('branches'),posteriorUpdates:s('posteriorUpdates'),elapsedMs:s('elapsedMs'),partitionStateVisits:s('partitionStateVisits'),cellRiskStateVisits:s('cellRiskStateVisits'),subsetStateVisits:s('subsetStateVisits'),noiselessNodes:s('noiselessNodes')}
+  totals[family+'/'+mode]={cases:r.length,loss:s('loss'),branches:s('branches'),posteriorUpdates:s('posteriorUpdates'),elapsedMs:s('elapsedMs'),partitionStateVisits:s('partitionStateVisits'),cellRiskStateVisits:s('cellRiskStateVisits'),subsetStateVisits:s('subsetStateVisits'),noiselessNodes:s('noiselessNodes'),memoHits:s('memoHits'),uniqueMemoEntries:s('uniqueMemoEntries')}
  }
- return {cases:rows.length,boundChecks:sum(rows.map(x=>x.audit.boundChecks)),maxExcess:Math.max(...rows.map(x=>x.audit.maxExcess)),totals,rows}
+ return {cases:rows.length,repeats,optimized:!!options.optimized,boundChecks:sum(rows.map(x=>x.audit.boundChecks)),maxExcess:Math.max(...rows.map(x=>x.audit.maxExcess)),totals,rows}
 }
