@@ -1,0 +1,28 @@
+name: OASIS embodied evidence audit
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - docs/oasis/results/experiment-03*.json
+      - experiments/external-pybullet/paired_analysis.py
+      - experiments/external-pybullet/verify_evidence.py
+      - .github/workflows/oasis-evidence-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q experiments/external-pybullet
+      - run: python experiments/external-pybullet/verify_evidence.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-embodied-analysis
+          path: paired-embodied-analysis.json
+          retention-days: 30

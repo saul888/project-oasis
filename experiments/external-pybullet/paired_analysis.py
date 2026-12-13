@@ -38,13 +38,14 @@ def run(root):
              ("031","unified",["fresh","fixed-high","residual"]),
              ("032","shadow",["clearance"]),
              ("033-single","unified",["fresh","fixed-high","periodic","residual","staged-fresh"]),
-             ("033-composed","unified",["fresh","residual","staged-fresh"])]
+             ("033-composed","unified",["fresh","residual","staged-fresh"]),
+             ("034","joint-shadow",["clearance","shadow"])]
     for exp,method,baselines in configs:
         path=root/("experiment-"+exp+".json")
         if not path.exists():continue
         rows=json.loads(path.read_text())["rows"]
         metrics=["success","first_attempt","moves","frames","steps","finger_commands","tactile_reads","force_sum","retries","replans","obstacle_contact_steps","object_obstacle_steps","elapsed_ms"]
-        if exp.startswith("033"):metrics+=["drops","staged_checks","other_object_displaced"]
+        if exp.startswith("033") or exp=="034":metrics+=["drops","staged_checks","other_object_displaced"]
         result[exp]=[analyze(rows,b,method,metrics) for b in baselines]
     return result
 

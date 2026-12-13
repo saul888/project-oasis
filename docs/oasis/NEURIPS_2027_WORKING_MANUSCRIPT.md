@@ -40,3 +40,24 @@ Known shape families, finite instructions, idealized masks and grip probes, no p
 
 ## 7 Reproducibility and responsible claims
 All experiments run on CPU-only open-source code with no paid model APIs. Use commit IDs, CI logs and raw artifacts. Preserve existing OASIS Human and Worlds; do not interpret simulator interlocks as real-world safety. Do not claim AGI, novelty, or guaranteed funding.
+
+
+## 8 December 14 development update — supersedes earlier implementation limitations where applicable
+
+The earlier abstract describes Experiments 009–014; this addendum records subsequent work. The separate mathematical acquisition-cost and overlap/aging bounds in 020–027 are valid only under their stated model assumptions. They have not been established as unprecedented or transferred as a formal guarantee to physical manipulation. Experiments 028–034 use a CPU-only independent PyBullet adapter, not the same learned policy as the browser or synthetic environment. Perception is RGB-D with known colors, contact is simulated, and task commands come from a restricted place/lift grammar. The 029 actuator rig is resettable and separate from the Panda.
+
+| Development experiment | Main result | Scientific limitation |
+|---|---|---|
+| 028 | Full refresh 18/18, selective 17/18, stale 12/18 | Simple spatial baseline; one physical-change failure |
+| 029 | 1,296/1,296 eventual successes; feedback certificate 252 calibration pulses, 216/216 first attempts; residual 88 pulses, 208/216 first attempts | Known model and drift premise, resettable actuators; tradeoff rather than uniform dominance |
+| 030 | Unified 22/24, residual and fresh 23/24 | Combined heuristic did not improve task success |
+| 031 | 14/16 subgoals, 2/4 complete sequences for every policy | Restricted task composition |
+| 032 | Shadow 7/12, zero obstacle-contact steps; clearance 9/12, 799 contact steps | Conservative route rejection |
+| 033 | All 144 individual tasks and 64 persistent subgoals completed across compared policies | Unified still required more moves than residual; no improvement in completion. Corrected drop counter. |
+| 034 | Joint-shadow and clearance each 12/12, old shadow 7/12; respective robot-obstacle contact steps 0, 877, 0 | 12 paired public development cases; sampled proxy planning, no continuous collision guarantee |
+
+034 uses a second shadow simulator with an obstacle proxy obtained from RGB-D, multiple wrist yaw candidates, sampled joint-path checks, and execution of checked joint targets. It is conventional robotics engineering, not evidence of a new planning algorithm. All raw 030–034 trial rows and CI provenance are stored in docs/oasis/results; 029 raw remains in its temporary artifact and aggregate in Git. Earlier drop metric for 030–032 was flawed (intentional lowering could be counted); no comparisons using that metric. Revised first-attempt counts are observed, final pose success is evaluator-verified.
+
+Novelty review: Conlon et al. (2024), https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2023.1294533/full, already performs event-triggered task competency reassessment. CoDRA (2026), https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1847701/full, explicitly considers context-driven observation and validity duration. Li and Oliva (2025), https://proceedings.mlr.press/v258/li25h.html, model active acquisition with learned feature dependencies. Diagnose, Recover, Certify (2026 preprint), https://zenodo.org/records/21774280, addresses dormant dynamics and task readiness. The primary abstract is verified; full PDF access failed and no published-code reproduction was performed. A rigorous priority claim is not warranted. The strongest relevant engineering baselines matched or outperformed the age-based heuristic in the current grasping tasks. Do not select only favorable cases.
+
+Current engineering milestone: runnable CPU research prototype with perception, limited compositional execution, physical feedback, memory/expiration and collision-screened joint planning. General language, arbitrary unfamiliar tasks, learned causal dependency discovery, unknown laws, formal proof transfer, browser integration, full published-method comparisons and independently frozen confirmation remain unfinished. Faculty inquiry is a draft, not sent. No paper submission, authorship agreement or funding secured. See EMBODIED_RESEARCH_GATE.md and FACULTY_REVIEW_AND_CONFIRMATORY_PLAN.md.

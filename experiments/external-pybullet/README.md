@@ -14,6 +14,7 @@ python experiments/external-pybullet/composition.py --output composition.json
 python experiments/external-pybullet/motion_planning.py --output motion.json
 python experiments/external-pybullet/revision.py --output revision-single.json
 python experiments/external-pybullet/revision.py --composed --seeds 31041 41041 --modes fresh residual staged-fresh unified --output revision-composed.json
+python experiments/external-pybullet/integrated.py --output integrated.json
 python experiments/external-pybullet/paired_analysis.py --output paired-embodied-analysis.json
 ```
 
@@ -26,5 +27,6 @@ The experiments emit JSON rows and summaries. The corresponding GitHub Actions w
 - 031: persistent multi-object subgoal sequences (restricted grammar).
 - 032: approximate camera-derived shadow collision checking.
 - 033: revised approach and staged validation; corrected drop metric.
+- 034: revised controller integrated with alternative wrist orientations and checked joint targets.
 - Earlier JavaScript mathematical proofs and bounds are separate from these empirical controller heuristics; no certified general-purpose manipulation guarantee.
 - All seeds are public development cases, not independent confirmatory evaluation. See docs/oasis/FACULTY_REVIEW_AND_CONFIRMATORY_PLAN.md and docs/oasis/EMBODIED_RESEARCH_GATE.md.
