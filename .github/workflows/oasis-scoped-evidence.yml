@@ -1,0 +1,32 @@
+name: OASIS scoped evidence
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/scoped-evidence.mjs
+      - scripts/oasis-scoped-evidence-check.mjs
+      - .github/workflows/oasis-scoped-evidence.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scoped:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify scoped evidence reference
+        run: |
+          set -o pipefail
+          OASIS_SCOPED_RESULTS_PATH="$RUNNER_TEMP/scoped-evidence.json" node scripts/oasis-scoped-evidence-check.mjs | tee "$RUNNER_TEMP/scoped-evidence.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scoped-evidence-results
+          path: |
+            ${{ runner.temp }}/scoped-evidence.json
+            ${{ runner.temp }}/scoped-evidence.txt
+          retention-days: 30
