@@ -1,0 +1,33 @@
+name: OASIS PyBullet actuator evidence
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/actuator_evidence.py
+      - experiments/external-pybullet/requirements.txt
+      - .github/workflows/oasis-pybullet-actuator.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actuator:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Test task-scoped actuator knowledge
+        run: |
+          set -o pipefail
+          python experiments/external-pybullet/actuator_evidence.py --output "$RUNNER_TEMP/actuator-evidence.json" | tee "$RUNNER_TEMP/actuator-evidence.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actuator-evidence
+          path: |
+            ${{ runner.temp }}/actuator-evidence.json
+            ${{ runner.temp }}/actuator-evidence.txt
+          retention-days: 30
