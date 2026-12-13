@@ -1,0 +1,32 @@
+name: OASIS uncertain dependency gate
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/uncertain-dependency-gate.mjs
+      - scripts/oasis-uncertain-dependency-check.mjs
+      - .github/workflows/oasis-uncertain-dependency.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uncertain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify uncertain dependency screening
+        run: |
+          set -o pipefail
+          OASIS_UNCERTAIN_RESULTS_PATH="$RUNNER_TEMP/uncertain.json" node scripts/oasis-uncertain-dependency-check.mjs | tee "$RUNNER_TEMP/uncertain.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uncertain-dependency-evidence
+          path: |
+            ${{ runner.temp }}/uncertain.json
+            ${{ runner.temp }}/uncertain.txt
+          retention-days: 30
