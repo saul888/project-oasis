@@ -200,5 +200,6 @@ export function createJointTracker(initial,E,B,prune=true){
    }
    return lo===Infinity?null:[lo,hi]
   }
-  return {update,endpoint,range,margins,noisyRange,stats:()=>({...stats,branches:branches.length,rows:s.length,t})}
+  function snapshot(){return {n,t,r:r.slice(),s:s.slice(),branches:branches.map(b=>({...b,last:b.last.slice(),q:b.q.slice()}))}}
+  return {update,endpoint,range,margins,noisyRange,snapshot,stats:()=>({...stats,branches:branches.length,rows:s.length,t})}
  }
