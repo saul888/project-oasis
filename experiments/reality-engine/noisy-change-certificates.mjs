@@ -1,12 +1,20 @@
 // Exact bounded observation-error streaming support: union of compressed branches.
-export function experiment042(){
+export function experiment042(auditSignatures=false){
  const assert=(x,m)=>{if(!x)throw Error(m)},sum=a=>a.reduce((s,x)=>s+x,0),rng=seed=>()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
  const pc=x=>{let c=0;while(x){x&=x-1;c++}return c};
+ const audit={branchChecks:0,epochs:0,maxTotalVariation:0,maxOffset:0,maxLastDifferences:0,byError:{}};
  function tracker(initial,E,prune=true){
   const n=initial.length;let t=0,r=Array(n).fill(1),s=[1],branches=[{last:initial.slice(),q:[0],e:0}];
   const stats={peak:1,generated:0,rejected:0,dominated:0,comparisons:0,peakFields:2*n+4};
+  // Raw uncorrected quotas are retained ONLY for the optional test oracle.
+  const nominal=auditSignatures?{last:initial.slice(),raw:[0]}:null;
   function update(k,obs){
-   t++;const nr=r.slice();for(const [i] of obs)nr[i]=t+1;
+   t++;
+   if(nominal){
+    nominal.raw=nominal.raw.map(x=>x+k);
+    for(const [i,v] of obs){if(v!==nominal.last[i])for(let j=0;j<r[i];j++)nominal.raw[j]--;nominal.last[i]=v}
+    nominal.raw.push(0);
+   }const nr=r.slice();for(const [i] of obs)nr[i]=t+1;
    const ns=[...s,t+1],groups=new Map();
    for(let j=0;j<ns.length;j++){
     const count=nr.reduce((v,x)=>v+Number(x>=ns[j]),0);
@@ -45,6 +53,25 @@ export function experiment042(){
    stats.peak=Math.max(stats.peak,branches.length);
    stats.peakFields=Math.max(stats.peakFields,n+s.length+2+branches.length*(n+s.length+1));
    assert(s.length<=n+1,"too many nested sets");
+   if(nominal){
+    const mins=new Map();
+    for(let j=0;j<nominal.raw.length;j++){
+     const count=r.reduce((v,x)=>v+Number(x>=j+1),0);
+     mins.set(count,Math.min(mins.get(count)??Infinity,nominal.raw[j]));
+    }
+    const q0=s.map(v=>mins.get(r.reduce((c,x)=>c+Number(x>=v),0)));
+    audit.epochs++;
+    for(const b of branches){
+     const delta=b.q.map((v,j)=>v-q0[j]);
+     const tv=sum(delta.slice(1).map((v,j)=>Math.abs(v-delta[j])));
+     const amplitude=Math.max(...delta.map(Math.abs));
+     const hd=sum(b.last.map((v,j)=>Number(v!==nominal.last[j])));
+     assert(tv<=2*b.e&&amplitude<=2*b.e&&hd<=b.e,'signature complexity bound violated');
+     audit.branchChecks++;audit.maxTotalVariation=Math.max(audit.maxTotalVariation,tv);audit.maxOffset=Math.max(audit.maxOffset,amplitude);audit.maxLastDifferences=Math.max(audit.maxLastDifferences,hd);
+     const a=audit.byError[b.e]??={checks:0,maxVariation:0,maxOffset:0,maxLastDifferences:0};
+     a.checks++;a.maxVariation=Math.max(a.maxVariation,tv);a.maxOffset=Math.max(a.maxOffset,amplitude);a.maxLastDifferences=Math.max(a.maxLastDifferences,hd);
+    }
+   }
    return branches.length>0
   }
   function minErrors(x){
@@ -143,6 +170,21 @@ export function experiment042(){
  const ex=tracker([0,0],1);ex.update(1,[[0,1]]);
  const q=ex.query([0,1],1);
  assert(q.yes===1&&q.no===0,"counterexample did not expose one-error fragility");
- return {cases:rows.length,membership,queries,truthChecks,cert,cleanWrong,cleanInvalid,inconsistent,
+ const stress=[];
+ if(auditSignatures){
+  for(const [n,E,T] of [[8,2,64],[16,2,128],[32,2,64],[64,1,128],[16,2,256]])for(const seed of [43001,43002]){
+   const r=rng(seed+n*31+T),initial=Array.from({length:n},()=>Number(r()<.5)),truth=initial.slice(),a=tracker(initial,E);
+   let observed=0,errors=0;
+   for(let t=1;t<=T;t++){
+    const k=Math.floor(r()*3);for(let j=0;j<k;j++)truth[Math.floor(r()*n)]^=1;
+    const obs=truth.flatMap((v,i)=>r()<.08?[[i,v]]:[]);observed+=obs.length;
+    if(errors<E&&obs.length&&t>=Math.floor((errors+1)*T/(E+1))){obs[0][1]^=1;errors++}
+    assert(a.update(k,obs)&&a.minErrors(truth)<=errors,'stress truth excluded');truthChecks++;
+    if(t%8===0){const w=Array.from({length:n},()=>Math.floor(r()*7)-3),q=a.query(w,0),v=sum(w.map((x,i)=>x*truth[i]));assert(q.min<=v&&v<=q.max,'stress objective excluded')}
+   }
+   stress.push({n,E,T,seed,observed,errors,...a.stats()})
+  }
+ }
+ return {cases:rows.length,membership,queries,truthChecks,cert,cleanWrong,cleanInvalid,inconsistent,...(auditSignatures?{signatureAudit:audit,stress}:{}),
   totals:{compressedGenerated:sum(rows.map(x=>x.compressed.generated)),unprunedGenerated:sum(rows.map(x=>x.unpruned.generated)),dominated:sum(rows.map(x=>x.compressed.dominated)),compressedFinal:sum(rows.map(x=>x.compressed.branches)),unprunedFinal:sum(rows.map(x=>x.unpruned.branches)),maxCompressedPeak:Math.max(...rows.map(x=>x.compressed.peak)),maxUnprunedPeak:Math.max(...rows.map(x=>x.unpruned.peak))},large,rows,example:q}
 }
