@@ -1,0 +1,31 @@
+name: OASIS regime-aware investigations
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/regime_probes.py
+      - .github/workflows/oasis-regime-probes.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Evaluate adaptive uncertainty and probe skipping
+        run: |
+          set -o pipefail
+          OPENBLAS_NUM_THREADS=1 python experiments/external-pybullet/regime_probes.py --output "$RUNNER_TEMP/regime.json" | tee "$RUNNER_TEMP/regime.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regime-probe-evidence
+          path: |
+            ${{ runner.temp }}/regime.json
+            ${{ runner.temp }}/regime.txt
+          retention-days: 30
