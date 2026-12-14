@@ -1,0 +1,26 @@
+name: OASIS noisy pair bound
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/noisy-pair-bound.mjs
+      - scripts/oasis-noisy-pair-check.mjs
+      - .github/workflows/oasis-noisy-pair.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_PAIR_RESULTS_PATH="$RUNNER_TEMP/pair.json" node scripts/oasis-noisy-pair-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noisy-pair-evidence
+          path: ${{ runner.temp }}/pair.json
+          retention-days: 30
