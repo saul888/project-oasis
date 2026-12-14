@@ -86,7 +86,7 @@ def learn():
                 previous=w;error.append(float(np.max(np.abs(w.reshape(N,N+1)-SCALE*A))))
                 truth_edges.append(abs(A[:,:N])>.06)
         X=np.asarray(snapshots);Q=np.cov(np.asarray(diffs),rowvar=False)
-        # Subtract calibration noise conservatively only via fixed eigenvalue floor;
+        # No subtraction of calibration noise; apply a fixed eigenvalue floor;
         # keep a small full-rank process floor to permit previously unseen dependencies.
         Q=psd(Q,2e-6);P=psd(np.cov(X,rowvar=False),4e-6);mean=X.mean(axis=0)
         pred=abs(mean.reshape(N,N+1)[:,:N]/SCALE)>.06
@@ -116,9 +116,10 @@ def choose(P,u,ids,global_score=False):
         return float(np.trace(post)) if global_score else risk(post,u,ids)
     return min(PROBES,key=score)
 
-def run_one(seed,family,mode,prior):
+def run_one(seed,family,mode,prior,threshold=.006):
     mean,P,Q=[x.copy() for x in prior]
     if mode=="task-diag":Q=np.diag(np.diag(Q));P=np.diag(np.diag(P))
+    if mode=="isotropic":Q=np.eye(D)*.00005;P=np.eye(D)*.0001
     rig=Rig();rows=[]
     try:
         for t,(A,ids,target,noise) in enumerate(worlds(seed,family,EPOCHS)):
@@ -131,15 +132,18 @@ def run_one(seed,family,mode,prior):
                 mean=calibrate(pulse);P=np.eye(D)*4*SIGMA**2;cal+=len(BASIS)
             def assimilate(u,y):
                 nonlocal mean,P
-                mean,P,_=update(mean,P,u,y)
+                mean,P,innovation=update(mean,P,u,y)
+                if mode=="adaptive-inflate" and innovation>18.47:
+                    # Heuristic response to a large four-dimensional innovation, not a formal change detector.
+                    P=psd(P+np.eye(D)*.00015)
             if mode=="fresh" or t==0:refresh()
             u=command(mean,ids,target)
             # Global and task-budget purchase exactly one diagnostic each epoch after startup.
             # Task-dense/diag use the same threshold with optional acquisition, no hidden state.
             want=(mode in ("global","task-budget") or (mode=="periodic" and t%3==0) or
-                  (mode in ("task-dense","task-diag","task-no-feedback") and math.sqrt(risk(P,u,ids)/len(ids))>.006))
+                  (mode in ("task-dense","task-diag","task-no-feedback","adaptive-global","adaptive-inflate","isotropic") and math.sqrt(risk(P,u,ids)/len(ids))>threshold))
             if want and t:
-                v=PROBES[1+(t%N)*2] if mode=="periodic" else choose(P,u,ids,mode=="global")
+                v=PROBES[1+(t%N)*2] if mode=="periodic" else choose(P,u,ids,mode in ("global","adaptive-global","isotropic"))
                 y=pulse(v);diagnostics+=1;assimilate(v,y);u=command(mean,ids,target)
             predicted_std=math.sqrt(risk(P,u,ids)/len(ids))
             y=pulse(u);attempts+=1;true_error=float(max(abs(rig.last_true[ids]-target)))
@@ -153,7 +157,7 @@ def run_one(seed,family,mode,prior):
             rows.append({"seed":seed,"family":family,"mode":mode,"epoch":t,"task_outputs":len(ids),
                          "success":true_error<=TOL,"first_success":first,"first_error":first_error,"error":true_error,
                          "calibration_pulses":cal,"diagnostic_pulses":diagnostics,"attempts":attempts,
-                         "predicted_std":predicted_std,"overconfident_failure":not first and predicted_std<.006})
+                         "predicted_std":predicted_std,"overconfident_failure":not first and predicted_std<threshold})
         assert rig.pulses==sum(r["calibration_pulses"]+r["diagnostic_pulses"]+r["attempts"] for r in rows)
         return rows
     finally:rig.close()
