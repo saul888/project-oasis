@@ -3,6 +3,7 @@ import argparse
 import base64
 import collections
 import gzip
+import hashlib
 import itertools
 import json
 import math
@@ -19,7 +20,10 @@ def load_results(path):
     if 'rows' in data:return data
     rows=[]
     for name in data['evidence_files']:
-        raw=gzip.decompress(base64.b64decode((Path(path).parent/name).read_text()))
+        encoded=(Path(path).parent/name).read_text()
+        raw=gzip.decompress(base64.b64decode(encoded))
+        if 'evidence_sha256' in data:
+            assert hashlib.sha256(raw).hexdigest()==data['evidence_sha256'][name]
         rows.extend(json.loads(raw))
     return {**data,'rows':rows}
 
