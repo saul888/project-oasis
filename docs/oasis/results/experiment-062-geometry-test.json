@@ -1,0 +1,351 @@
+{
+  "rows": [
+    {
+      "epsilon": 0.0,
+      "fault": "none",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.0,
+      "fault": "none",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 400,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.0,
+      "fault": "missing",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.0,
+      "fault": "missing",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 537,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.0,
+      "fault": "arbitrary",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.0,
+      "fault": "arbitrary",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 547,
+      "bound_checks": 200,
+      "max_error": 0.0
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "none",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.002853056617196672
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "none",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 400,
+      "bound_checks": 200,
+      "max_error": 0.002747550123219145
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "missing",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.00280311104542455
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "missing",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 538,
+      "bound_checks": 200,
+      "max_error": 0.00280311104542455
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "arbitrary",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.0035923535426050928
+    },
+    {
+      "epsilon": 0.003,
+      "fault": "arbitrary",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 530,
+      "bound_checks": 200,
+      "max_error": 0.0035923535426050928
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "none",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.005725822910176352
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "none",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 400,
+      "bound_checks": 200,
+      "max_error": 0.005788697000926034
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "missing",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.0058299631779449475
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "missing",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 539,
+      "bound_checks": 200,
+      "max_error": 0.0058299631779449475
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "arbitrary",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 600,
+      "bound_checks": 200,
+      "max_error": 0.008025900968864621
+    },
+    {
+      "epsilon": 0.006,
+      "fault": "arbitrary",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 200,
+      "rejected": 0,
+      "reads": 539,
+      "bound_checks": 200,
+      "max_error": 0.01084869634875579
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "none",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 184,
+      "rejected": 16,
+      "reads": 600,
+      "bound_checks": 184,
+      "max_error": 0.011785379411643941
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "none",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 184,
+      "rejected": 16,
+      "reads": 500,
+      "bound_checks": 184,
+      "max_error": 0.011785379411643941
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "missing",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 113,
+      "rejected": 87,
+      "reads": 600,
+      "bound_checks": 113,
+      "max_error": 0.011195834799700882
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "missing",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 113,
+      "rejected": 87,
+      "reads": 565,
+      "bound_checks": 113,
+      "max_error": 0.011195834799700882
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "arbitrary",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 122,
+      "rejected": 78,
+      "reads": 600,
+      "bound_checks": 122,
+      "max_error": 0.012939870440231694
+    },
+    {
+      "epsilon": 0.012,
+      "fault": "arbitrary",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 122,
+      "rejected": 78,
+      "reads": 567,
+      "bound_checks": 122,
+      "max_error": 0.012939870440231694
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "none",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 133,
+      "rejected": 67,
+      "reads": 600,
+      "bound_checks": 133,
+      "max_error": 0.01895948069936761
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "none",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 133,
+      "rejected": 67,
+      "reads": 535,
+      "bound_checks": 133,
+      "max_error": 0.01895948069936761
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "missing",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 51,
+      "rejected": 149,
+      "reads": 600,
+      "bound_checks": 51,
+      "max_error": 0.019403393657784984
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "missing",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 51,
+      "rejected": 149,
+      "reads": 584,
+      "bound_checks": 51,
+      "max_error": 0.019403393657784984
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "arbitrary",
+      "mode": "full-three",
+      "cases": 200,
+      "accepted": 52,
+      "rejected": 148,
+      "reads": 600,
+      "bound_checks": 52,
+      "max_error": 0.019891262100835163
+    },
+    {
+      "epsilon": 0.02,
+      "fault": "arbitrary",
+      "mode": "adaptive-two-three",
+      "cases": 200,
+      "accepted": 52,
+      "rejected": 148,
+      "reads": 586,
+      "bound_checks": 52,
+      "max_error": 0.019891262100835163
+    }
+  ],
+  "summary": {
+    "full-three": {
+      "cases": 3000,
+      "accepted": 2455,
+      "rejected": 545,
+      "reads": 9000,
+      "bound_checks": 2455
+    },
+    "adaptive-two-three": {
+      "cases": 3000,
+      "accepted": 2455,
+      "rejected": 545,
+      "reads": 7767,
+      "bound_checks": 2455
+    }
+  },
+  "out_of_model_correlated_false_accept_m": 0.19999999999999996
+}
