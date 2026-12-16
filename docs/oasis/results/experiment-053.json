@@ -1,0 +1,10147 @@
+{
+  "cases": 80,
+  "nonterminal": 61,
+  "opt": 625,
+  "totals": {
+    "width": {
+      "worst": 1038,
+      "pathCalls": 2805,
+      "pathReads": 473,
+      "queries": 8147,
+      "policyMs": 245,
+      "decisions": 1338,
+      "terminals": 1053,
+      "aborts": 0,
+      "changes": 0,
+      "rolloutComplete": 0
+    },
+    "weight": {
+      "worst": 978,
+      "pathCalls": 1364,
+      "pathReads": 428,
+      "queries": 3894,
+      "policyMs": 118,
+      "decisions": 1059,
+      "terminals": 717,
+      "aborts": 0,
+      "changes": 0,
+      "rolloutComplete": 0
+    },
+    "rollout": {
+      "worst": 961,
+      "pathCalls": 19727,
+      "pathReads": 418,
+      "queries": 33072,
+      "policyMs": 1167,
+      "decisions": 1039,
+      "terminals": 831,
+      "aborts": 0,
+      "changes": 117,
+      "rolloutComplete": 1039
+    },
+    "budget16": {
+      "worst": 961,
+      "pathCalls": 5810,
+      "pathReads": 418,
+      "queries": 13259,
+      "policyMs": 453,
+      "decisions": 998,
+      "terminals": 777,
+      "aborts": 518,
+      "changes": 70,
+      "rolloutComplete": 480
+    },
+    "budget64": {
+      "worst": 961,
+      "pathCalls": 14294,
+      "pathReads": 418,
+      "queries": 26805,
+      "policyMs": 843,
+      "decisions": 1039,
+      "terminals": 831,
+      "aborts": 137,
+      "changes": 117,
+      "rolloutComplete": 902
+    }
+  },
+  "comparison": {
+    "width": {
+      "wins": 11,
+      "ties": 55,
+      "losses": 14,
+      "optimal": 35
+    },
+    "weight": {
+      "wins": 0,
+      "ties": 80,
+      "losses": 0,
+      "optimal": 28
+    },
+    "rollout": {
+      "wins": 9,
+      "ties": 71,
+      "losses": 0,
+      "optimal": 37
+    },
+    "budget16": {
+      "wins": 9,
+      "ties": 71,
+      "losses": 0,
+      "optimal": 37
+    },
+    "budget64": {
+      "wins": 9,
+      "ties": 71,
+      "losses": 0,
+      "optimal": 37
+    }
+  },
+  "oracleChecks": 9682,
+  "leafChecks": 7445,
+  "splits": {
+    "development": {
+      "cases": 40,
+      "nonterminal": 34,
+      "opt": 289,
+      "totals": {
+        "width": {
+          "worst": 489,
+          "pathCalls": 1422,
+          "pathReads": 236,
+          "queries": 3760,
+          "policyMs": 115,
+          "decisions": 598,
+          "terminals": 492,
+          "aborts": 0,
+          "changes": 0,
+          "rolloutComplete": 0
+        },
+        "weight": {
+          "worst": 435,
+          "pathCalls": 652,
+          "pathReads": 204,
+          "queries": 1535,
+          "policyMs": 49,
+          "decisions": 408,
+          "terminals": 311,
+          "aborts": 0,
+          "changes": 0,
+          "rolloutComplete": 0
+        },
+        "rollout": {
+          "worst": 423,
+          "pathCalls": 8126,
+          "pathReads": 196,
+          "queries": 12321,
+          "policyMs": 420,
+          "decisions": 399,
+          "terminals": 327,
+          "aborts": 0,
+          "changes": 28,
+          "rolloutComplete": 399
+        },
+        "budget16": {
+          "worst": 423,
+          "pathCalls": 2751,
+          "pathReads": 196,
+          "queries": 5388,
+          "policyMs": 158,
+          "decisions": 390,
+          "terminals": 314,
+          "aborts": 218,
+          "changes": 17,
+          "rolloutComplete": 172
+        },
+        "budget64": {
+          "worst": 423,
+          "pathCalls": 6546,
+          "pathReads": 196,
+          "queries": 10662,
+          "policyMs": 313,
+          "decisions": 399,
+          "terminals": 327,
+          "aborts": 48,
+          "changes": 28,
+          "rolloutComplete": 351
+        }
+      },
+      "comparison": {
+        "width": {
+          "wins": 6,
+          "ties": 26,
+          "losses": 8,
+          "optimal": 17
+        },
+        "weight": {
+          "wins": 0,
+          "ties": 40,
+          "losses": 0,
+          "optimal": 12
+        },
+        "rollout": {
+          "wins": 7,
+          "ties": 33,
+          "losses": 0,
+          "optimal": 19
+        },
+        "budget16": {
+          "wins": 7,
+          "ties": 33,
+          "losses": 0,
+          "optimal": 19
+        },
+        "budget64": {
+          "wins": 7,
+          "ties": 33,
+          "losses": 0,
+          "optimal": 19
+        }
+      }
+    },
+    "second-seed-set": {
+      "cases": 40,
+      "nonterminal": 27,
+      "opt": 336,
+      "totals": {
+        "width": {
+          "worst": 549,
+          "pathCalls": 1383,
+          "pathReads": 237,
+          "queries": 4387,
+          "policyMs": 130,
+          "decisions": 740,
+          "terminals": 561,
+          "aborts": 0,
+          "changes": 0,
+          "rolloutComplete": 0
+        },
+        "weight": {
+          "worst": 543,
+          "pathCalls": 712,
+          "pathReads": 224,
+          "queries": 2359,
+          "policyMs": 69,
+          "decisions": 651,
+          "terminals": 406,
+          "aborts": 0,
+          "changes": 0,
+          "rolloutComplete": 0
+        },
+        "rollout": {
+          "worst": 538,
+          "pathCalls": 11601,
+          "pathReads": 222,
+          "queries": 20751,
+          "policyMs": 747,
+          "decisions": 640,
+          "terminals": 504,
+          "aborts": 0,
+          "changes": 89,
+          "rolloutComplete": 640
+        },
+        "budget16": {
+          "worst": 538,
+          "pathCalls": 3059,
+          "pathReads": 222,
+          "queries": 7871,
+          "policyMs": 295,
+          "decisions": 608,
+          "terminals": 463,
+          "aborts": 300,
+          "changes": 53,
+          "rolloutComplete": 308
+        },
+        "budget64": {
+          "worst": 538,
+          "pathCalls": 7748,
+          "pathReads": 222,
+          "queries": 16143,
+          "policyMs": 530,
+          "decisions": 640,
+          "terminals": 504,
+          "aborts": 89,
+          "changes": 89,
+          "rolloutComplete": 551
+        }
+      },
+      "comparison": {
+        "width": {
+          "wins": 5,
+          "ties": 29,
+          "losses": 6,
+          "optimal": 18
+        },
+        "weight": {
+          "wins": 0,
+          "ties": 40,
+          "losses": 0,
+          "optimal": 16
+        },
+        "rollout": {
+          "wins": 2,
+          "ties": 38,
+          "losses": 0,
+          "optimal": 18
+        },
+        "budget16": {
+          "wins": 2,
+          "ties": 38,
+          "losses": 0,
+          "optimal": 18
+        },
+        "budget64": {
+          "wins": 2,
+          "ties": 38,
+          "losses": 0,
+          "optimal": 18
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53001,
+      "w": [
+        -1,
+        -2,
+        -1
+      ],
+      "b": -2,
+      "cost": [
+        2,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 3,
+      "opt": 2,
+      "optimalNodes": 14,
+      "refMs": 0,
+      "width": {
+        "worst": 3,
+        "pathCalls": 13,
+        "pathReads": 2,
+        "queries": 15,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 5,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 12,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 2,
+        "pathCalls": 13,
+        "pathReads": 1,
+        "queries": 14,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 2,
+        "pathCalls": 13,
+        "pathReads": 1,
+        "queries": 14,
+        "policyMs": 1,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 2,
+        "pathCalls": 13,
+        "pathReads": 1,
+        "queries": 14,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53002,
+      "w": [
+        3,
+        -1,
+        -1
+      ],
+      "b": 2,
+      "cost": [
+        2,
+        4,
+        4
+      ],
+      "initial": [
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 2,
+      "opt": 4,
+      "optimalNodes": 12,
+      "refMs": 0,
+      "width": {
+        "worst": 4,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 6,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 8,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 1,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53003,
+      "w": [
+        -2,
+        1,
+        -1
+      ],
+      "b": -2,
+      "cost": [
+        1,
+        2,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 2,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53004,
+      "w": [
+        2,
+        2,
+        -1
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        1,
+        1
+      ],
+      "initial": [
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 4,
+      "opt": 1,
+      "optimalNodes": 18,
+      "refMs": 0,
+      "width": {
+        "worst": 1,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 2,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 8,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 1,
+        "pathCalls": 18,
+        "pathReads": 1,
+        "queries": 19,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 1,
+        "pathCalls": 17,
+        "pathReads": 1,
+        "queries": 18,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 1,
+        "changes": 1,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 1,
+        "pathCalls": 18,
+        "pathReads": 1,
+        "queries": 19,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53901,
+      "w": [
+        3,
+        -3,
+        -4
+      ],
+      "b": -5,
+      "cost": [
+        2,
+        1,
+        4
+      ],
+      "initial": [
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 1,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53902,
+      "w": [
+        -2,
+        -2,
+        -4
+      ],
+      "b": -4,
+      "cost": [
+        2,
+        4,
+        2
+      ],
+      "initial": [
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 2,
+      "opt": 2,
+      "optimalNodes": 12,
+      "refMs": 0,
+      "width": {
+        "worst": 2,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 2,
+        "pathCalls": 4,
+        "pathReads": 1,
+        "queries": 5,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53903,
+      "w": [
+        3,
+        -1,
+        -4
+      ],
+      "b": 1,
+      "cost": [
+        2,
+        2,
+        1
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 2,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 53904,
+      "w": [
+        -2,
+        1,
+        -4
+      ],
+      "b": -5,
+      "cost": [
+        1,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 2,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53001,
+      "w": [
+        3,
+        0,
+        -2
+      ],
+      "b": 2,
+      "cost": [
+        2,
+        4,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 4,
+      "optimalNodes": 24,
+      "refMs": 0,
+      "width": {
+        "worst": 4,
+        "pathCalls": 13,
+        "pathReads": 2,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 4,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 28,
+        "pathReads": 2,
+        "queries": 30,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 26,
+        "pathReads": 2,
+        "queries": 28,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 28,
+        "pathReads": 2,
+        "queries": 30,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53002,
+      "w": [
+        4,
+        0,
+        1
+      ],
+      "b": 3,
+      "cost": [
+        1,
+        2,
+        1
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 4,
+      "opt": 1,
+      "optimalNodes": 6,
+      "refMs": 0,
+      "width": {
+        "worst": 1,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 1,
+        "pathCalls": 4,
+        "pathReads": 1,
+        "queries": 5,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 1,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 1,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 1,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53003,
+      "w": [
+        -4,
+        0,
+        4
+      ],
+      "b": 0,
+      "cost": [
+        4,
+        1,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 4,
+      "opt": 7,
+      "optimalNodes": 16,
+      "refMs": 0,
+      "width": {
+        "worst": 7,
+        "pathCalls": 13,
+        "pathReads": 2,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 7,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 7,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 7,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 7,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53004,
+      "w": [
+        -2,
+        0,
+        -2
+      ],
+      "b": -2,
+      "cost": [
+        2,
+        3,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 2,
+      "opt": 2,
+      "optimalNodes": 6,
+      "refMs": 0,
+      "width": {
+        "worst": 2,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 2,
+        "pathCalls": 4,
+        "pathReads": 1,
+        "queries": 5,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 1,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 2,
+        "pathCalls": 12,
+        "pathReads": 1,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53901,
+      "w": [
+        1,
+        -3,
+        -4
+      ],
+      "b": 0,
+      "cost": [
+        2,
+        2,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 1,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53902,
+      "w": [
+        2,
+        -3,
+        -1
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        1,
+        1
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 4,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53903,
+      "w": [
+        4,
+        -3,
+        1
+      ],
+      "b": 2,
+      "cost": [
+        3,
+        3,
+        4
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 2,
+      "opt": 3,
+      "optimalNodes": 6,
+      "refMs": 0,
+      "width": {
+        "worst": 3,
+        "pathCalls": 8,
+        "pathReads": 1,
+        "queries": 9,
+        "policyMs": 1,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 6,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 8,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 3,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 3,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 3,
+        "pathCalls": 14,
+        "pathReads": 1,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "seed": 53904,
+      "w": [
+        -4,
+        -3,
+        4
+      ],
+      "b": -1,
+      "cost": [
+        2,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 4,
+      "opt": 4,
+      "optimalNodes": 16,
+      "refMs": 1,
+      "width": {
+        "worst": 4,
+        "pathCalls": 13,
+        "pathReads": 2,
+        "queries": 15,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 6,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 12,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 22,
+        "pathReads": 2,
+        "queries": 24,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53001,
+      "w": [
+        1,
+        -3,
+        3
+      ],
+      "b": 0,
+      "cost": [
+        2,
+        1,
+        4
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 7,
+      "opt": 6,
+      "optimalNodes": 114,
+      "refMs": 1,
+      "width": {
+        "worst": 6,
+        "pathCalls": 22,
+        "pathReads": 3,
+        "queries": 25,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 7,
+        "pathCalls": 13,
+        "pathReads": 4,
+        "queries": 16,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 6,
+        "pathCalls": 64,
+        "pathReads": 3,
+        "queries": 67,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 3
+      },
+      "budget16": {
+        "worst": 6,
+        "pathCalls": 44,
+        "pathReads": 3,
+        "queries": 47,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 2,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 6,
+        "pathCalls": 64,
+        "pathReads": 3,
+        "queries": 67,
+        "policyMs": 2,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 3
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53002,
+      "w": [
+        -4,
+        -2,
+        3
+      ],
+      "b": 1,
+      "cost": [
+        2,
+        4,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 5,
+      "opt": 6,
+      "optimalNodes": 112,
+      "refMs": 1,
+      "width": {
+        "worst": 12,
+        "pathCalls": 32,
+        "pathReads": 5,
+        "queries": 37,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 12,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 21,
+        "policyMs": 0,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 12,
+        "pathCalls": 91,
+        "pathReads": 5,
+        "queries": 96,
+        "policyMs": 3,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 12,
+        "pathCalls": 67,
+        "pathReads": 5,
+        "queries": 72,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 12,
+        "pathCalls": 91,
+        "pathReads": 5,
+        "queries": 96,
+        "policyMs": 3,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53003,
+      "w": [
+        0,
+        -1,
+        3
+      ],
+      "b": 3,
+      "cost": [
+        1,
+        3,
+        1
+      ],
+      "initial": [
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 10,
+      "optimalNodes": 480,
+      "refMs": 3,
+      "width": {
+        "worst": 15,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 174,
+        "policyMs": 2,
+        "terminals": 25,
+        "decisions": 31,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 12,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 38,
+        "policyMs": 1,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 12,
+        "pathCalls": 205,
+        "pathReads": 6,
+        "queries": 280,
+        "policyMs": 3,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 12,
+        "pathCalls": 89,
+        "pathReads": 6,
+        "queries": 152,
+        "policyMs": 2,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 6,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget64": {
+        "worst": 12,
+        "pathCalls": 203,
+        "pathReads": 6,
+        "queries": 278,
+        "policyMs": 3,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 9
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53004,
+      "w": [
+        4,
+        1,
+        3
+      ],
+      "b": 3,
+      "cost": [
+        1,
+        1,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 10,
+      "optimalNodes": 480,
+      "refMs": 3,
+      "width": {
+        "worst": 15,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 128,
+        "policyMs": 3,
+        "terminals": 18,
+        "decisions": 24,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 15,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 102,
+        "policyMs": 2,
+        "terminals": 18,
+        "decisions": 28,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 15,
+        "pathCalls": 319,
+        "pathReads": 9,
+        "queries": 522,
+        "policyMs": 11,
+        "terminals": 20,
+        "decisions": 24,
+        "aborts": 0,
+        "changes": 4,
+        "rolloutComplete": 24
+      },
+      "budget16": {
+        "worst": 15,
+        "pathCalls": 111,
+        "pathReads": 9,
+        "queries": 247,
+        "policyMs": 6,
+        "terminals": 18,
+        "decisions": 22,
+        "aborts": 8,
+        "changes": 2,
+        "rolloutComplete": 14
+      },
+      "budget64": {
+        "worst": 15,
+        "pathCalls": 283,
+        "pathReads": 9,
+        "queries": 486,
+        "policyMs": 9,
+        "terminals": 20,
+        "decisions": 24,
+        "aborts": 2,
+        "changes": 4,
+        "rolloutComplete": 22
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53901,
+      "w": [
+        -4,
+        4,
+        0
+      ],
+      "b": -3,
+      "cost": [
+        3,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 7,
+      "opt": 7,
+      "optimalNodes": 193,
+      "refMs": 1,
+      "width": {
+        "worst": 9,
+        "pathCalls": 32,
+        "pathReads": 5,
+        "queries": 37,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 9,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 21,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 9,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 3,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 9,
+        "pathCalls": 73,
+        "pathReads": 5,
+        "queries": 78,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 9,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 3,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53902,
+      "w": [
+        0,
+        -3,
+        0
+      ],
+      "b": -1,
+      "cost": [
+        2,
+        4,
+        1
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 12,
+      "optimalNodes": 518,
+      "refMs": 4,
+      "width": {
+        "worst": 21,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 206,
+        "policyMs": 3,
+        "terminals": 34,
+        "decisions": 40,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 12,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 16,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 12,
+        "pathCalls": 81,
+        "pathReads": 3,
+        "queries": 109,
+        "policyMs": 3,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget16": {
+        "worst": 12,
+        "pathCalls": 48,
+        "pathReads": 3,
+        "queries": 67,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 12,
+        "pathCalls": 81,
+        "pathReads": 3,
+        "queries": 109,
+        "policyMs": 2,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53903,
+      "w": [
+        -4,
+        -2,
+        0
+      ],
+      "b": -1,
+      "cost": [
+        2,
+        2,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 10,
+      "optimalNodes": 447,
+      "refMs": 4,
+      "width": {
+        "worst": 12,
+        "pathCalls": 37,
+        "pathReads": 6,
+        "queries": 68,
+        "policyMs": 2,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 12,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 38,
+        "policyMs": 1,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 12,
+        "pathCalls": 183,
+        "pathReads": 6,
+        "queries": 248,
+        "policyMs": 6,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 12,
+        "pathCalls": 85,
+        "pathReads": 6,
+        "queries": 142,
+        "policyMs": 2,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 5,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget64": {
+        "worst": 12,
+        "pathCalls": 183,
+        "pathReads": 6,
+        "queries": 248,
+        "policyMs": 5,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 53904,
+      "w": [
+        0,
+        -1,
+        1
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        1,
+        1
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 3,
+      "optimalNodes": 208,
+      "refMs": 1,
+      "width": {
+        "worst": 8,
+        "pathCalls": 43,
+        "pathReads": 8,
+        "queries": 92,
+        "policyMs": 3,
+        "terminals": 15,
+        "decisions": 15,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 5,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 21,
+        "policyMs": 0,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 5,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 4,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 5,
+        "pathCalls": 73,
+        "pathReads": 5,
+        "queries": 78,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 5,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53001,
+      "w": [
+        1,
+        4,
+        -2
+      ],
+      "b": 4,
+      "cost": [
+        2,
+        2,
+        2
+      ],
+      "initial": [
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 10,
+      "optimalNodes": 480,
+      "refMs": 4,
+      "width": {
+        "worst": 18,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 174,
+        "policyMs": 4,
+        "terminals": 25,
+        "decisions": 31,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 12,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 38,
+        "policyMs": 0,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 12,
+        "pathCalls": 205,
+        "pathReads": 6,
+        "queries": 280,
+        "policyMs": 7,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 12,
+        "pathCalls": 89,
+        "pathReads": 6,
+        "queries": 152,
+        "policyMs": 4,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 6,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget64": {
+        "worst": 12,
+        "pathCalls": 203,
+        "pathReads": 6,
+        "queries": 278,
+        "policyMs": 6,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 9
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53002,
+      "w": [
+        3,
+        4,
+        1
+      ],
+      "b": 5,
+      "cost": [
+        1,
+        1,
+        1
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 5,
+      "optimalNodes": 436,
+      "refMs": 3,
+      "width": {
+        "worst": 9,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 112,
+        "policyMs": 2,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 9,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 69,
+        "policyMs": 0,
+        "terminals": 12,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 9,
+        "pathCalls": 268,
+        "pathReads": 9,
+        "queries": 438,
+        "policyMs": 6,
+        "terminals": 17,
+        "decisions": 21,
+        "aborts": 0,
+        "changes": 5,
+        "rolloutComplete": 21
+      },
+      "budget16": {
+        "worst": 9,
+        "pathCalls": 111,
+        "pathReads": 9,
+        "queries": 202,
+        "policyMs": 3,
+        "terminals": 12,
+        "decisions": 17,
+        "aborts": 7,
+        "changes": 1,
+        "rolloutComplete": 10
+      },
+      "budget64": {
+        "worst": 9,
+        "pathCalls": 256,
+        "pathReads": 9,
+        "queries": 426,
+        "policyMs": 6,
+        "terminals": 17,
+        "decisions": 21,
+        "aborts": 1,
+        "changes": 5,
+        "rolloutComplete": 20
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53003,
+      "w": [
+        4,
+        4,
+        4
+      ],
+      "b": 6,
+      "cost": [
+        4,
+        3,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 17,
+      "optimalNodes": 421,
+      "refMs": 4,
+      "width": {
+        "worst": 30,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 123,
+        "policyMs": 2,
+        "terminals": 17,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 30,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 86,
+        "policyMs": 2,
+        "terminals": 14,
+        "decisions": 24,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 30,
+        "pathCalls": 282,
+        "pathReads": 9,
+        "queries": 485,
+        "policyMs": 13,
+        "terminals": 19,
+        "decisions": 22,
+        "aborts": 0,
+        "changes": 6,
+        "rolloutComplete": 22
+      },
+      "budget16": {
+        "worst": 30,
+        "pathCalls": 111,
+        "pathReads": 9,
+        "queries": 240,
+        "policyMs": 5,
+        "terminals": 14,
+        "decisions": 20,
+        "aborts": 8,
+        "changes": 2,
+        "rolloutComplete": 12
+      },
+      "budget64": {
+        "worst": 30,
+        "pathCalls": 256,
+        "pathReads": 9,
+        "queries": 459,
+        "policyMs": 11,
+        "terminals": 19,
+        "decisions": 22,
+        "aborts": 1,
+        "changes": 6,
+        "rolloutComplete": 21
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53004,
+      "w": [
+        -4,
+        4,
+        -3
+      ],
+      "b": -2,
+      "cost": [
+        2,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 7,
+      "opt": 8,
+      "optimalNodes": 396,
+      "refMs": 3,
+      "width": {
+        "worst": 13,
+        "pathCalls": 43,
+        "pathReads": 8,
+        "queries": 114,
+        "policyMs": 3,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 13,
+        "pathCalls": 25,
+        "pathReads": 8,
+        "queries": 72,
+        "policyMs": 2,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 13,
+        "pathCalls": 240,
+        "pathReads": 8,
+        "queries": 408,
+        "policyMs": 11,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 19
+      },
+      "budget16": {
+        "worst": 13,
+        "pathCalls": 99,
+        "pathReads": 8,
+        "queries": 232,
+        "policyMs": 7,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 8,
+        "changes": 0,
+        "rolloutComplete": 11
+      },
+      "budget64": {
+        "worst": 13,
+        "pathCalls": 220,
+        "pathReads": 8,
+        "queries": 388,
+        "policyMs": 9,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 18
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53901,
+      "w": [
+        0,
+        1,
+        -4
+      ],
+      "b": 1,
+      "cost": [
+        2,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 5,
+      "optimalNodes": 118,
+      "refMs": 1,
+      "width": {
+        "worst": 5,
+        "pathCalls": 22,
+        "pathReads": 3,
+        "queries": 25,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 11,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 21,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 11,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 11,
+        "pathCalls": 73,
+        "pathReads": 5,
+        "queries": 78,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 11,
+        "pathCalls": 121,
+        "pathReads": 5,
+        "queries": 126,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53902,
+      "w": [
+        1,
+        1,
+        -2
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        3,
+        2
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 12,
+      "optimalNodes": 567,
+      "refMs": 5,
+      "width": {
+        "worst": 18,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 134,
+        "policyMs": 3,
+        "terminals": 17,
+        "decisions": 23,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 18,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 92,
+        "policyMs": 1,
+        "terminals": 17,
+        "decisions": 25,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 18,
+        "pathCalls": 304,
+        "pathReads": 9,
+        "queries": 608,
+        "policyMs": 11,
+        "terminals": 21,
+        "decisions": 26,
+        "aborts": 0,
+        "changes": 3,
+        "rolloutComplete": 26
+      },
+      "budget16": {
+        "worst": 18,
+        "pathCalls": 111,
+        "pathReads": 9,
+        "queries": 287,
+        "policyMs": 5,
+        "terminals": 17,
+        "decisions": 23,
+        "aborts": 9,
+        "changes": 1,
+        "rolloutComplete": 14
+      },
+      "budget64": {
+        "worst": 18,
+        "pathCalls": 259,
+        "pathReads": 9,
+        "queries": 563,
+        "policyMs": 9,
+        "terminals": 21,
+        "decisions": 26,
+        "aborts": 2,
+        "changes": 3,
+        "rolloutComplete": 24
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53903,
+      "w": [
+        3,
+        1,
+        1
+      ],
+      "b": 3,
+      "cost": [
+        4,
+        1,
+        4
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 12,
+      "optimalNodes": 309,
+      "refMs": 3,
+      "width": {
+        "worst": 15,
+        "pathCalls": 37,
+        "pathReads": 6,
+        "queries": 89,
+        "policyMs": 2,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 15,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 49,
+        "policyMs": 2,
+        "terminals": 10,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 15,
+        "pathCalls": 184,
+        "pathReads": 6,
+        "queries": 304,
+        "policyMs": 10,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 13
+      },
+      "budget16": {
+        "worst": 15,
+        "pathCalls": 83,
+        "pathReads": 6,
+        "queries": 177,
+        "policyMs": 5,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 6,
+        "changes": 1,
+        "rolloutComplete": 7
+      },
+      "budget64": {
+        "worst": 15,
+        "pathCalls": 176,
+        "pathReads": 6,
+        "queries": 296,
+        "policyMs": 8,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 1,
+        "changes": 1,
+        "rolloutComplete": 12
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 53904,
+      "w": [
+        4,
+        2,
+        4
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        3,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 17,
+      "optimalNodes": 618,
+      "refMs": 5,
+      "width": {
+        "worst": 24,
+        "pathCalls": 46,
+        "pathReads": 9,
+        "queries": 176,
+        "policyMs": 2,
+        "terminals": 24,
+        "decisions": 32,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 24,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 124,
+        "policyMs": 1,
+        "terminals": 22,
+        "decisions": 34,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 24,
+        "pathCalls": 318,
+        "pathReads": 9,
+        "queries": 695,
+        "policyMs": 8,
+        "terminals": 22,
+        "decisions": 32,
+        "aborts": 0,
+        "changes": 3,
+        "rolloutComplete": 32
+      },
+      "budget16": {
+        "worst": 24,
+        "pathCalls": 111,
+        "pathReads": 9,
+        "queries": 338,
+        "policyMs": 4,
+        "terminals": 22,
+        "decisions": 30,
+        "aborts": 10,
+        "changes": 2,
+        "rolloutComplete": 20
+      },
+      "budget64": {
+        "worst": 24,
+        "pathCalls": 259,
+        "pathReads": 9,
+        "queries": 629,
+        "policyMs": 6,
+        "terminals": 22,
+        "decisions": 32,
+        "aborts": 3,
+        "changes": 3,
+        "rolloutComplete": 29
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53001,
+      "w": [
+        3,
+        4,
+        -2
+      ],
+      "b": 2,
+      "cost": [
+        2,
+        1,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 11,
+      "optimalNodes": 1179,
+      "refMs": 10,
+      "width": {
+        "worst": 21,
+        "pathCalls": 67,
+        "pathReads": 12,
+        "queries": 124,
+        "policyMs": 2,
+        "terminals": 15,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 21,
+        "pathCalls": 37,
+        "pathReads": 12,
+        "queries": 70,
+        "policyMs": 3,
+        "terminals": 13,
+        "decisions": 19,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 21,
+        "pathCalls": 474,
+        "pathReads": 12,
+        "queries": 655,
+        "policyMs": 22,
+        "terminals": 18,
+        "decisions": 22,
+        "aborts": 0,
+        "changes": 4,
+        "rolloutComplete": 22
+      },
+      "budget16": {
+        "worst": 21,
+        "pathCalls": 161,
+        "pathReads": 12,
+        "queries": 290,
+        "policyMs": 9,
+        "terminals": 17,
+        "decisions": 21,
+        "aborts": 12,
+        "changes": 3,
+        "rolloutComplete": 9
+      },
+      "budget64": {
+        "worst": 21,
+        "pathCalls": 411,
+        "pathReads": 12,
+        "queries": 592,
+        "policyMs": 20,
+        "terminals": 18,
+        "decisions": 22,
+        "aborts": 3,
+        "changes": 4,
+        "rolloutComplete": 19
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53002,
+      "w": [
+        -2,
+        -3,
+        -2
+      ],
+      "b": -2,
+      "cost": [
+        2,
+        4,
+        1
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 16,
+      "optimalNodes": 1600,
+      "refMs": 13,
+      "width": {
+        "worst": 31,
+        "pathCalls": 73,
+        "pathReads": 14,
+        "queries": 335,
+        "policyMs": 9,
+        "terminals": 45,
+        "decisions": 62,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 31,
+        "pathCalls": 43,
+        "pathReads": 14,
+        "queries": 231,
+        "policyMs": 5,
+        "terminals": 45,
+        "decisions": 62,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 31,
+        "pathCalls": 1058,
+        "pathReads": 14,
+        "queries": 2068,
+        "policyMs": 50,
+        "terminals": 45,
+        "decisions": 62,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 62
+      },
+      "budget16": {
+        "worst": 31,
+        "pathCalls": 188,
+        "pathReads": 14,
+        "queries": 763,
+        "policyMs": 19,
+        "terminals": 45,
+        "decisions": 62,
+        "aborts": 30,
+        "changes": 0,
+        "rolloutComplete": 32
+      },
+      "budget64": {
+        "worst": 31,
+        "pathCalls": 545,
+        "pathReads": 14,
+        "queries": 1504,
+        "policyMs": 34,
+        "terminals": 45,
+        "decisions": 62,
+        "aborts": 8,
+        "changes": 0,
+        "rolloutComplete": 54
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53003,
+      "w": [
+        2,
+        -2,
+        -1
+      ],
+      "b": 2,
+      "cost": [
+        1,
+        3,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 19,
+      "optimalNodes": 1989,
+      "refMs": 19,
+      "width": {
+        "worst": 32,
+        "pathCalls": 73,
+        "pathReads": 14,
+        "queries": 223,
+        "policyMs": 9,
+        "terminals": 24,
+        "decisions": 39,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 32,
+        "pathCalls": 43,
+        "pathReads": 14,
+        "queries": 141,
+        "policyMs": 10,
+        "terminals": 24,
+        "decisions": 39,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 32,
+        "pathCalls": 852,
+        "pathReads": 14,
+        "queries": 1394,
+        "policyMs": 86,
+        "terminals": 24,
+        "decisions": 39,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 39
+      },
+      "budget16": {
+        "worst": 32,
+        "pathCalls": 188,
+        "pathReads": 14,
+        "queries": 499,
+        "policyMs": 19,
+        "terminals": 24,
+        "decisions": 39,
+        "aborts": 21,
+        "changes": 0,
+        "rolloutComplete": 18
+      },
+      "budget64": {
+        "worst": 32,
+        "pathCalls": 534,
+        "pathReads": 14,
+        "queries": 1057,
+        "policyMs": 41,
+        "terminals": 24,
+        "decisions": 39,
+        "aborts": 7,
+        "changes": 0,
+        "rolloutComplete": 32
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53004,
+      "w": [
+        -3,
+        0,
+        -1
+      ],
+      "b": -3,
+      "cost": [
+        1,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 11,
+      "optimalNodes": 2102,
+      "refMs": 20,
+      "width": {
+        "worst": 20,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 307,
+        "policyMs": 13,
+        "terminals": 40,
+        "decisions": 57,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 15,
+        "pathCalls": 31,
+        "pathReads": 10,
+        "queries": 93,
+        "policyMs": 4,
+        "terminals": 15,
+        "decisions": 26,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 15,
+        "pathCalls": 589,
+        "pathReads": 10,
+        "queries": 988,
+        "policyMs": 42,
+        "terminals": 15,
+        "decisions": 26,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 26
+      },
+      "budget16": {
+        "worst": 15,
+        "pathCalls": 147,
+        "pathReads": 10,
+        "queries": 380,
+        "policyMs": 16,
+        "terminals": 15,
+        "decisions": 26,
+        "aborts": 16,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget64": {
+        "worst": 15,
+        "pathCalls": 421,
+        "pathReads": 10,
+        "queries": 814,
+        "policyMs": 32,
+        "terminals": 15,
+        "decisions": 26,
+        "aborts": 5,
+        "changes": 0,
+        "rolloutComplete": 21
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53901,
+      "w": [
+        -2,
+        3,
+        4
+      ],
+      "b": -1,
+      "cost": [
+        3,
+        1,
+        1
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 17,
+      "optimalNodes": 2372,
+      "refMs": 21,
+      "width": {
+        "worst": 25,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 297,
+        "policyMs": 6,
+        "terminals": 34,
+        "decisions": 55,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 25,
+        "pathCalls": 46,
+        "pathReads": 15,
+        "queries": 203,
+        "policyMs": 4,
+        "terminals": 29,
+        "decisions": 58,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 25,
+        "pathCalls": 1076,
+        "pathReads": 15,
+        "queries": 2054,
+        "policyMs": 36,
+        "terminals": 38,
+        "decisions": 59,
+        "aborts": 0,
+        "changes": 8,
+        "rolloutComplete": 59
+      },
+      "budget16": {
+        "worst": 25,
+        "pathCalls": 203,
+        "pathReads": 15,
+        "queries": 683,
+        "policyMs": 11,
+        "terminals": 34,
+        "decisions": 55,
+        "aborts": 26,
+        "changes": 4,
+        "rolloutComplete": 29
+      },
+      "budget64": {
+        "worst": 25,
+        "pathCalls": 591,
+        "pathReads": 15,
+        "queries": 1483,
+        "policyMs": 24,
+        "terminals": 38,
+        "decisions": 59,
+        "aborts": 10,
+        "changes": 8,
+        "rolloutComplete": 49
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53902,
+      "w": [
+        2,
+        4,
+        -4
+      ],
+      "b": 0,
+      "cost": [
+        2,
+        4,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 27,
+      "optimalNodes": 3024,
+      "refMs": 25,
+      "width": {
+        "worst": 45,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 517,
+        "policyMs": 17,
+        "terminals": 61,
+        "decisions": 100,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 45,
+        "pathCalls": 46,
+        "pathReads": 15,
+        "queries": 313,
+        "policyMs": 10,
+        "terminals": 43,
+        "decisions": 90,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 45,
+        "pathCalls": 1410,
+        "pathReads": 15,
+        "queries": 2951,
+        "policyMs": 97,
+        "terminals": 56,
+        "decisions": 83,
+        "aborts": 0,
+        "changes": 10,
+        "rolloutComplete": 83
+      },
+      "budget16": {
+        "worst": 45,
+        "pathCalls": 203,
+        "pathReads": 15,
+        "queries": 946,
+        "policyMs": 42,
+        "terminals": 55,
+        "decisions": 82,
+        "aborts": 32,
+        "changes": 8,
+        "rolloutComplete": 50
+      },
+      "budget64": {
+        "worst": 45,
+        "pathCalls": 599,
+        "pathReads": 15,
+        "queries": 1922,
+        "policyMs": 63,
+        "terminals": 56,
+        "decisions": 83,
+        "aborts": 13,
+        "changes": 10,
+        "rolloutComplete": 70
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53903,
+      "w": [
+        -3,
+        -3,
+        -4
+      ],
+      "b": -3,
+      "cost": [
+        2,
+        3,
+        1
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 13,
+      "optimalNodes": 1586,
+      "refMs": 12,
+      "width": {
+        "worst": 24,
+        "pathCalls": 70,
+        "pathReads": 13,
+        "queries": 151,
+        "policyMs": 5,
+        "terminals": 18,
+        "decisions": 25,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 24,
+        "pathCalls": 40,
+        "pathReads": 13,
+        "queries": 101,
+        "policyMs": 4,
+        "terminals": 14,
+        "decisions": 29,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 24,
+        "pathCalls": 626,
+        "pathReads": 13,
+        "queries": 1032,
+        "policyMs": 31,
+        "terminals": 29,
+        "decisions": 35,
+        "aborts": 0,
+        "changes": 13,
+        "rolloutComplete": 35
+      },
+      "budget16": {
+        "worst": 24,
+        "pathCalls": 175,
+        "pathReads": 13,
+        "queries": 346,
+        "policyMs": 11,
+        "terminals": 19,
+        "decisions": 26,
+        "aborts": 15,
+        "changes": 4,
+        "rolloutComplete": 11
+      },
+      "budget64": {
+        "worst": 24,
+        "pathCalls": 480,
+        "pathReads": 13,
+        "queries": 886,
+        "policyMs": 29,
+        "terminals": 29,
+        "decisions": 35,
+        "aborts": 5,
+        "changes": 13,
+        "rolloutComplete": 30
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 53904,
+      "w": [
+        2,
+        -2,
+        -4
+      ],
+      "b": 2,
+      "cost": [
+        1,
+        1,
+        4
+      ],
+      "initial": [
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 18,
+      "optimalNodes": 1176,
+      "refMs": 9,
+      "width": {
+        "worst": 26,
+        "pathCalls": 73,
+        "pathReads": 14,
+        "queries": 187,
+        "policyMs": 5,
+        "terminals": 24,
+        "decisions": 33,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 26,
+        "pathCalls": 43,
+        "pathReads": 14,
+        "queries": 123,
+        "policyMs": 3,
+        "terminals": 24,
+        "decisions": 33,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 26,
+        "pathCalls": 743,
+        "pathReads": 14,
+        "queries": 1116,
+        "policyMs": 30,
+        "terminals": 24,
+        "decisions": 33,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 33
+      },
+      "budget16": {
+        "worst": 26,
+        "pathCalls": 188,
+        "pathReads": 14,
+        "queries": 431,
+        "policyMs": 10,
+        "terminals": 24,
+        "decisions": 33,
+        "aborts": 19,
+        "changes": 0,
+        "rolloutComplete": 14
+      },
+      "budget64": {
+        "worst": 26,
+        "pathCalls": 523,
+        "pathReads": 14,
+        "queries": 896,
+        "policyMs": 24,
+        "terminals": 24,
+        "decisions": 33,
+        "aborts": 5,
+        "changes": 0,
+        "rolloutComplete": 28
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53001,
+      "w": [
+        0,
+        -1,
+        -2
+      ],
+      "b": 0,
+      "cost": [
+        2,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 9,
+      "optimalNodes": 2021,
+      "refMs": 16,
+      "width": {
+        "worst": 23,
+        "pathCalls": 73,
+        "pathReads": 14,
+        "queries": 233,
+        "policyMs": 12,
+        "terminals": 28,
+        "decisions": 41,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 13,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 72,
+        "policyMs": 3,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 13,
+        "pathCalls": 440,
+        "pathReads": 9,
+        "queries": 693,
+        "policyMs": 29,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 20
+      },
+      "budget16": {
+        "worst": 13,
+        "pathCalls": 131,
+        "pathReads": 9,
+        "queries": 293,
+        "policyMs": 13,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 13,
+        "changes": 0,
+        "rolloutComplete": 7
+      },
+      "budget64": {
+        "worst": 13,
+        "pathCalls": 356,
+        "pathReads": 9,
+        "queries": 609,
+        "policyMs": 28,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 17
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53002,
+      "w": [
+        1,
+        -1,
+        0
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        3,
+        1
+      ],
+      "initial": [
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 7,
+      "opt": 8,
+      "optimalNodes": 1383,
+      "refMs": 10,
+      "width": {
+        "worst": 16,
+        "pathCalls": 67,
+        "pathReads": 12,
+        "queries": 100,
+        "policyMs": 5,
+        "terminals": 13,
+        "decisions": 15,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 11,
+        "pathCalls": 22,
+        "pathReads": 7,
+        "queries": 38,
+        "policyMs": 2,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 11,
+        "pathCalls": 223,
+        "pathReads": 7,
+        "queries": 293,
+        "policyMs": 13,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 11,
+        "pathCalls": 99,
+        "pathReads": 7,
+        "queries": 151,
+        "policyMs": 7,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 7,
+        "changes": 0,
+        "rolloutComplete": 3
+      },
+      "budget64": {
+        "worst": 11,
+        "pathCalls": 219,
+        "pathReads": 7,
+        "queries": 289,
+        "policyMs": 11,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 9
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53003,
+      "w": [
+        3,
+        0,
+        3
+      ],
+      "b": 4,
+      "cost": [
+        4,
+        1,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 16,
+      "optimalNodes": 1505,
+      "refMs": 15,
+      "width": {
+        "worst": 28,
+        "pathCalls": 67,
+        "pathReads": 12,
+        "queries": 282,
+        "policyMs": 8,
+        "terminals": 37,
+        "decisions": 43,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 23,
+        "pathCalls": 22,
+        "pathReads": 7,
+        "queries": 38,
+        "policyMs": 1,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 23,
+        "pathCalls": 264,
+        "pathReads": 7,
+        "queries": 334,
+        "policyMs": 10,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 23,
+        "pathCalls": 105,
+        "pathReads": 7,
+        "queries": 157,
+        "policyMs": 3,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 7,
+        "changes": 0,
+        "rolloutComplete": 3
+      },
+      "budget64": {
+        "worst": 23,
+        "pathCalls": 253,
+        "pathReads": 7,
+        "queries": 323,
+        "policyMs": 11,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 9
+      }
+    },
+    {
+      "split": "development",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53004,
+      "w": [
+        4,
+        0,
+        -3
+      ],
+      "b": 0,
+      "cost": [
+        3,
+        4,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 16,
+      "optimalNodes": 2762,
+      "refMs": 25,
+      "width": {
+        "worst": 22,
+        "pathCalls": 56,
+        "pathReads": 9,
+        "queries": 136,
+        "policyMs": 4,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 22,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 72,
+        "policyMs": 3,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 22,
+        "pathCalls": 520,
+        "pathReads": 9,
+        "queries": 837,
+        "policyMs": 24,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 20
+      },
+      "budget16": {
+        "worst": 22,
+        "pathCalls": 137,
+        "pathReads": 9,
+        "queries": 312,
+        "policyMs": 10,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 14,
+        "changes": 0,
+        "rolloutComplete": 6
+      },
+      "budget64": {
+        "worst": 22,
+        "pathCalls": 391,
+        "pathReads": 9,
+        "queries": 705,
+        "policyMs": 22,
+        "terminals": 12,
+        "decisions": 20,
+        "aborts": 5,
+        "changes": 0,
+        "rolloutComplete": 15
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53901,
+      "w": [
+        -2,
+        -4,
+        4
+      ],
+      "b": 3,
+      "cost": [
+        2,
+        3,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 28,
+      "optimalNodes": 2372,
+      "refMs": 22,
+      "width": {
+        "worst": 40,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 305,
+        "policyMs": 17,
+        "terminals": 35,
+        "decisions": 56,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 40,
+        "pathCalls": 46,
+        "pathReads": 15,
+        "queries": 203,
+        "policyMs": 13,
+        "terminals": 29,
+        "decisions": 58,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 40,
+        "pathCalls": 1076,
+        "pathReads": 15,
+        "queries": 2054,
+        "policyMs": 158,
+        "terminals": 38,
+        "decisions": 59,
+        "aborts": 0,
+        "changes": 8,
+        "rolloutComplete": 59
+      },
+      "budget16": {
+        "worst": 40,
+        "pathCalls": 203,
+        "pathReads": 15,
+        "queries": 683,
+        "policyMs": 58,
+        "terminals": 34,
+        "decisions": 55,
+        "aborts": 26,
+        "changes": 4,
+        "rolloutComplete": 29
+      },
+      "budget64": {
+        "worst": 40,
+        "pathCalls": 591,
+        "pathReads": 15,
+        "queries": 1483,
+        "policyMs": 111,
+        "terminals": 38,
+        "decisions": 59,
+        "aborts": 10,
+        "changes": 8,
+        "rolloutComplete": 49
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53902,
+      "w": [
+        0,
+        -3,
+        -2
+      ],
+      "b": -1,
+      "cost": [
+        1,
+        1,
+        2
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 9,
+      "optimalNodes": 1715,
+      "refMs": 12,
+      "width": {
+        "worst": 18,
+        "pathCalls": 73,
+        "pathReads": 14,
+        "queries": 341,
+        "policyMs": 11,
+        "terminals": 43,
+        "decisions": 62,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 13,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 63,
+        "policyMs": 2,
+        "terminals": 12,
+        "decisions": 17,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 13,
+        "pathCalls": 487,
+        "pathReads": 9,
+        "queries": 702,
+        "policyMs": 24,
+        "terminals": 12,
+        "decisions": 17,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 17
+      },
+      "budget16": {
+        "worst": 13,
+        "pathCalls": 137,
+        "pathReads": 9,
+        "queries": 267,
+        "policyMs": 7,
+        "terminals": 12,
+        "decisions": 17,
+        "aborts": 12,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget64": {
+        "worst": 13,
+        "pathCalls": 391,
+        "pathReads": 9,
+        "queries": 606,
+        "policyMs": 19,
+        "terminals": 12,
+        "decisions": 17,
+        "aborts": 4,
+        "changes": 0,
+        "rolloutComplete": 13
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53903,
+      "w": [
+        1,
+        -3,
+        1
+      ],
+      "b": 1,
+      "cost": [
+        4,
+        4,
+        4
+      ],
+      "initial": [
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 32,
+      "optimalNodes": 3003,
+      "refMs": 25,
+      "width": {
+        "worst": 60,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 365,
+        "policyMs": 14,
+        "terminals": 41,
+        "decisions": 66,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 60,
+        "pathCalls": 46,
+        "pathReads": 15,
+        "queries": 203,
+        "policyMs": 7,
+        "terminals": 29,
+        "decisions": 58,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 60,
+        "pathCalls": 1058,
+        "pathReads": 15,
+        "queries": 2012,
+        "policyMs": 120,
+        "terminals": 40,
+        "decisions": 59,
+        "aborts": 0,
+        "changes": 11,
+        "rolloutComplete": 59
+      },
+      "budget16": {
+        "worst": 60,
+        "pathCalls": 203,
+        "pathReads": 15,
+        "queries": 684,
+        "policyMs": 43,
+        "terminals": 37,
+        "decisions": 56,
+        "aborts": 24,
+        "changes": 8,
+        "rolloutComplete": 32
+      },
+      "budget64": {
+        "worst": 60,
+        "pathCalls": 589,
+        "pathReads": 15,
+        "queries": 1465,
+        "policyMs": 59,
+        "terminals": 40,
+        "decisions": 59,
+        "aborts": 9,
+        "changes": 11,
+        "rolloutComplete": 50
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "seed": 53904,
+      "w": [
+        3,
+        -3,
+        3
+      ],
+      "b": 2,
+      "cost": [
+        3,
+        2,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 24,
+      "optimalNodes": 3139,
+      "refMs": 25,
+      "width": {
+        "worst": 40,
+        "pathCalls": 76,
+        "pathReads": 15,
+        "queries": 412,
+        "policyMs": 11,
+        "terminals": 51,
+        "decisions": 75,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 40,
+        "pathCalls": 46,
+        "pathReads": 15,
+        "queries": 280,
+        "policyMs": 7,
+        "terminals": 37,
+        "decisions": 81,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 40,
+        "pathCalls": 1168,
+        "pathReads": 15,
+        "queries": 2807,
+        "policyMs": 70,
+        "terminals": 59,
+        "decisions": 83,
+        "aborts": 0,
+        "changes": 17,
+        "rolloutComplete": 83
+      },
+      "budget16": {
+        "worst": 40,
+        "pathCalls": 203,
+        "pathReads": 15,
+        "queries": 927,
+        "policyMs": 22,
+        "terminals": 47,
+        "decisions": 75,
+        "aborts": 35,
+        "changes": 8,
+        "rolloutComplete": 40
+      },
+      "budget64": {
+        "worst": 40,
+        "pathCalls": 591,
+        "pathReads": 15,
+        "queries": 1987,
+        "policyMs": 50,
+        "terminals": 59,
+        "decisions": 83,
+        "aborts": 13,
+        "changes": 17,
+        "rolloutComplete": 70
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53001,
+      "w": [
+        3,
+        1,
+        -1,
+        0
+      ],
+      "b": 3,
+      "cost": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "initial": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 10,
+      "opt": 8,
+      "optimalNodes": 2086,
+      "refMs": 23,
+      "width": {
+        "worst": 13,
+        "pathCalls": 59,
+        "pathReads": 8,
+        "queries": 108,
+        "policyMs": 3,
+        "terminals": 11,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 13,
+        "pathCalls": 25,
+        "pathReads": 8,
+        "queries": 48,
+        "policyMs": 2,
+        "terminals": 9,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 13,
+        "pathCalls": 415,
+        "pathReads": 8,
+        "queries": 544,
+        "policyMs": 16,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 0,
+        "changes": 2,
+        "rolloutComplete": 14
+      },
+      "budget16": {
+        "worst": 13,
+        "pathCalls": 121,
+        "pathReads": 8,
+        "queries": 221,
+        "policyMs": 4,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 9,
+        "changes": 2,
+        "rolloutComplete": 5
+      },
+      "budget64": {
+        "worst": 13,
+        "pathCalls": 333,
+        "pathReads": 8,
+        "queries": 462,
+        "policyMs": 12,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 3,
+        "changes": 2,
+        "rolloutComplete": 11
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53002,
+      "w": [
+        2,
+        -2,
+        4,
+        -3
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        4,
+        4,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 4,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53003,
+      "w": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "b": 8,
+      "cost": [
+        2,
+        1,
+        3,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 5,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53004,
+      "w": [
+        0,
+        1,
+        -4,
+        0
+      ],
+      "b": 1,
+      "cost": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "initial": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 6,
+      "opt": 2,
+      "optimalNodes": 684,
+      "refMs": 5,
+      "width": {
+        "worst": 2,
+        "pathCalls": 19,
+        "pathReads": 2,
+        "queries": 21,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 2,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 9,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 2,
+        "pathCalls": 43,
+        "pathReads": 2,
+        "queries": 45,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 2,
+        "pathCalls": 32,
+        "pathReads": 2,
+        "queries": 34,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 2,
+        "pathCalls": 43,
+        "pathReads": 2,
+        "queries": 45,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53901,
+      "w": [
+        4,
+        0,
+        4,
+        2
+      ],
+      "b": 4,
+      "cost": [
+        4,
+        4,
+        4,
+        2
+      ],
+      "initial": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 12,
+      "optimalNodes": 1420,
+      "refMs": 15,
+      "width": {
+        "worst": 18,
+        "pathCalls": 49,
+        "pathReads": 6,
+        "queries": 119,
+        "policyMs": 4,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 18,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 49,
+        "policyMs": 1,
+        "terminals": 10,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 18,
+        "pathCalls": 291,
+        "pathReads": 6,
+        "queries": 446,
+        "policyMs": 14,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 13
+      },
+      "budget16": {
+        "worst": 18,
+        "pathCalls": 92,
+        "pathReads": 6,
+        "queries": 205,
+        "policyMs": 8,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 10,
+        "changes": 1,
+        "rolloutComplete": 3
+      },
+      "budget64": {
+        "worst": 18,
+        "pathCalls": 247,
+        "pathReads": 6,
+        "queries": 402,
+        "policyMs": 12,
+        "terminals": 12,
+        "decisions": 13,
+        "aborts": 2,
+        "changes": 1,
+        "rolloutComplete": 11
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53902,
+      "w": [
+        3,
+        -2,
+        0,
+        -1
+      ],
+      "b": 0,
+      "cost": [
+        4,
+        2,
+        2,
+        1
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 14,
+      "opt": 12,
+      "optimalNodes": 1980,
+      "refMs": 24,
+      "width": {
+        "worst": 27,
+        "pathCalls": 73,
+        "pathReads": 12,
+        "queries": 260,
+        "policyMs": 5,
+        "terminals": 34,
+        "decisions": 38,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 21,
+        "pathCalls": 28,
+        "pathReads": 9,
+        "queries": 103,
+        "policyMs": 2,
+        "terminals": 19,
+        "decisions": 28,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 21,
+        "pathCalls": 540,
+        "pathReads": 9,
+        "queries": 958,
+        "policyMs": 41,
+        "terminals": 22,
+        "decisions": 24,
+        "aborts": 0,
+        "changes": 5,
+        "rolloutComplete": 24
+      },
+      "budget16": {
+        "worst": 21,
+        "pathCalls": 133,
+        "pathReads": 9,
+        "queries": 360,
+        "policyMs": 18,
+        "terminals": 22,
+        "decisions": 24,
+        "aborts": 16,
+        "changes": 5,
+        "rolloutComplete": 8
+      },
+      "budget64": {
+        "worst": 21,
+        "pathCalls": 370,
+        "pathReads": 9,
+        "queries": 762,
+        "policyMs": 25,
+        "terminals": 22,
+        "decisions": 24,
+        "aborts": 4,
+        "changes": 5,
+        "rolloutComplete": 20
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53903,
+      "w": [
+        2,
+        4,
+        -4,
+        -4
+      ],
+      "b": -1,
+      "cost": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "initial": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 6,
+      "opt": 16,
+      "optimalNodes": 1460,
+      "refMs": 13,
+      "width": {
+        "worst": 39,
+        "pathCalls": 73,
+        "pathReads": 12,
+        "queries": 209,
+        "policyMs": 6,
+        "terminals": 26,
+        "decisions": 31,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 39,
+        "pathCalls": 37,
+        "pathReads": 12,
+        "queries": 142,
+        "policyMs": 4,
+        "terminals": 22,
+        "decisions": 40,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 39,
+        "pathCalls": 640,
+        "pathReads": 12,
+        "queries": 1068,
+        "policyMs": 43,
+        "terminals": 30,
+        "decisions": 32,
+        "aborts": 0,
+        "changes": 7,
+        "rolloutComplete": 32
+      },
+      "budget16": {
+        "worst": 39,
+        "pathCalls": 159,
+        "pathReads": 12,
+        "queries": 453,
+        "policyMs": 24,
+        "terminals": 27,
+        "decisions": 34,
+        "aborts": 18,
+        "changes": 5,
+        "rolloutComplete": 16
+      },
+      "budget64": {
+        "worst": 39,
+        "pathCalls": 439,
+        "pathReads": 12,
+        "queries": 856,
+        "policyMs": 37,
+        "terminals": 30,
+        "decisions": 32,
+        "aborts": 5,
+        "changes": 7,
+        "rolloutComplete": 27
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 53904,
+      "w": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "b": 3,
+      "cost": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 0,
+      "worlds": 5,
+      "opt": 7,
+      "optimalNodes": 1152,
+      "refMs": 13,
+      "width": {
+        "worst": 7,
+        "pathCalls": 37,
+        "pathReads": 4,
+        "queries": 70,
+        "policyMs": 3,
+        "terminals": 7,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 9,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 27,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 9,
+        "pathCalls": 155,
+        "pathReads": 5,
+        "queries": 198,
+        "policyMs": 5,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 7
+      },
+      "budget16": {
+        "worst": 9,
+        "pathCalls": 76,
+        "pathReads": 5,
+        "queries": 112,
+        "policyMs": 4,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 5,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 9,
+        "pathCalls": 155,
+        "pathReads": 5,
+        "queries": 198,
+        "policyMs": 7,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 7
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53001,
+      "w": [
+        3,
+        4,
+        -3,
+        -3
+      ],
+      "b": 7,
+      "cost": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "initial": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 16,
+      "opt": 17,
+      "optimalNodes": 652,
+      "refMs": 9,
+      "width": {
+        "worst": 35,
+        "pathCalls": 70,
+        "pathReads": 11,
+        "queries": 81,
+        "policyMs": 1,
+        "terminals": 12,
+        "decisions": 11,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 35,
+        "pathCalls": 34,
+        "pathReads": 11,
+        "queries": 45,
+        "policyMs": 1,
+        "terminals": 12,
+        "decisions": 11,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 35,
+        "pathCalls": 306,
+        "pathReads": 11,
+        "queries": 317,
+        "policyMs": 6,
+        "terminals": 12,
+        "decisions": 11,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 11
+      },
+      "budget16": {
+        "worst": 35,
+        "pathCalls": 145,
+        "pathReads": 11,
+        "queries": 156,
+        "policyMs": 2,
+        "terminals": 12,
+        "decisions": 11,
+        "aborts": 7,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget64": {
+        "worst": 35,
+        "pathCalls": 306,
+        "pathReads": 11,
+        "queries": 317,
+        "policyMs": 5,
+        "terminals": 12,
+        "decisions": 11,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 11
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53002,
+      "w": [
+        0,
+        0,
+        3,
+        -2
+      ],
+      "b": -1,
+      "cost": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 16,
+      "opt": 12,
+      "optimalNodes": 2937,
+      "refMs": 39,
+      "width": {
+        "worst": 30,
+        "pathCalls": 70,
+        "pathReads": 11,
+        "queries": 327,
+        "policyMs": 12,
+        "terminals": 41,
+        "decisions": 50,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 15,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 27,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 15,
+        "pathCalls": 217,
+        "pathReads": 5,
+        "queries": 272,
+        "policyMs": 16,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 7
+      },
+      "budget16": {
+        "worst": 15,
+        "pathCalls": 80,
+        "pathReads": 5,
+        "queries": 117,
+        "policyMs": 9,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 6,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 15,
+        "pathCalls": 202,
+        "pathReads": 5,
+        "queries": 257,
+        "policyMs": 16,
+        "terminals": 6,
+        "decisions": 7,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 6
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53003,
+      "w": [
+        -2,
+        -4,
+        0,
+        -1
+      ],
+      "b": -5,
+      "cost": [
+        4,
+        4,
+        2,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 12,
+      "opt": 20,
+      "optimalNodes": 2319,
+      "refMs": 28,
+      "width": {
+        "worst": 39,
+        "pathCalls": 73,
+        "pathReads": 12,
+        "queries": 262,
+        "policyMs": 9,
+        "terminals": 35,
+        "decisions": 39,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 24,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 38,
+        "policyMs": 1,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 24,
+        "pathCalls": 292,
+        "pathReads": 6,
+        "queries": 391,
+        "policyMs": 23,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 24,
+        "pathCalls": 94,
+        "pathReads": 6,
+        "queries": 162,
+        "policyMs": 6,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 8,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 24,
+        "pathCalls": 253,
+        "pathReads": 6,
+        "queries": 352,
+        "policyMs": 11,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 2,
+        "changes": 0,
+        "rolloutComplete": 8
+      }
+    },
+    {
+      "split": "development",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53004,
+      "w": [
+        4,
+        1,
+        -3,
+        -1
+      ],
+      "b": -1,
+      "cost": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 15,
+      "opt": 7,
+      "optimalNodes": 3128,
+      "refMs": 41,
+      "width": {
+        "worst": 9,
+        "pathCalls": 49,
+        "pathReads": 6,
+        "queries": 88,
+        "policyMs": 5,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 9,
+        "pathCalls": 19,
+        "pathReads": 6,
+        "queries": 38,
+        "policyMs": 3,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 9,
+        "pathCalls": 327,
+        "pathReads": 6,
+        "queries": 442,
+        "policyMs": 21,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 10
+      },
+      "budget16": {
+        "worst": 9,
+        "pathCalls": 96,
+        "pathReads": 6,
+        "queries": 166,
+        "policyMs": 6,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 8,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 9,
+        "pathCalls": 271,
+        "pathReads": 6,
+        "queries": 386,
+        "policyMs": 15,
+        "terminals": 8,
+        "decisions": 10,
+        "aborts": 2,
+        "changes": 0,
+        "rolloutComplete": 8
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53901,
+      "w": [
+        3,
+        0,
+        -1,
+        2
+      ],
+      "b": 3,
+      "cost": [
+        3,
+        1,
+        1,
+        4
+      ],
+      "initial": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 5,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53902,
+      "w": [
+        0,
+        -4,
+        -4,
+        3
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        4,
+        4,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 11,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53903,
+      "w": [
+        -3,
+        1,
+        2,
+        3
+      ],
+      "b": 5,
+      "cost": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "initial": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 10,
+      "opt": 11,
+      "optimalNodes": 762,
+      "refMs": 7,
+      "width": {
+        "worst": 27,
+        "pathCalls": 76,
+        "pathReads": 11,
+        "queries": 97,
+        "policyMs": 3,
+        "terminals": 13,
+        "decisions": 12,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 21,
+        "pathCalls": 25,
+        "pathReads": 8,
+        "queries": 33,
+        "policyMs": 1,
+        "terminals": 9,
+        "decisions": 8,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 21,
+        "pathCalls": 288,
+        "pathReads": 8,
+        "queries": 296,
+        "policyMs": 11,
+        "terminals": 9,
+        "decisions": 8,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 8
+      },
+      "budget16": {
+        "worst": 21,
+        "pathCalls": 117,
+        "pathReads": 8,
+        "queries": 125,
+        "policyMs": 4,
+        "terminals": 9,
+        "decisions": 8,
+        "aborts": 6,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 21,
+        "pathCalls": 283,
+        "pathReads": 8,
+        "queries": 291,
+        "policyMs": 11,
+        "terminals": 9,
+        "decisions": 8,
+        "aborts": 1,
+        "changes": 0,
+        "rolloutComplete": 7
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 53904,
+      "w": [
+        4,
+        -3,
+        -1,
+        4
+      ],
+      "b": 8,
+      "cost": [
+        1,
+        4,
+        2,
+        1
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 1,
+      "actualExcess": 1,
+      "worlds": 9,
+      "opt": 6,
+      "optimalNodes": 1365,
+      "refMs": 12,
+      "width": {
+        "worst": 10,
+        "pathCalls": 59,
+        "pathReads": 8,
+        "queries": 92,
+        "policyMs": 4,
+        "terminals": 9,
+        "decisions": 11,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 22,
+        "pathCalls": 34,
+        "pathReads": 11,
+        "queries": 54,
+        "policyMs": 2,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 22,
+        "pathCalls": 365,
+        "pathReads": 11,
+        "queries": 425,
+        "policyMs": 17,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 14
+      },
+      "budget16": {
+        "worst": 22,
+        "pathCalls": 145,
+        "pathReads": 11,
+        "queries": 198,
+        "policyMs": 9,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 8,
+        "changes": 0,
+        "rolloutComplete": 6
+      },
+      "budget64": {
+        "worst": 22,
+        "pathCalls": 333,
+        "pathReads": 11,
+        "queries": 393,
+        "policyMs": 17,
+        "terminals": 12,
+        "decisions": 14,
+        "aborts": 2,
+        "changes": 0,
+        "rolloutComplete": 12
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53001,
+      "w": [
+        -4,
+        -1,
+        -3,
+        3,
+        -2
+      ],
+      "b": -9,
+      "cost": [
+        4,
+        1,
+        3,
+        1,
+        4
+      ],
+      "initial": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 4,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53002,
+      "w": [
+        -4,
+        0,
+        1,
+        -1,
+        -4
+      ],
+      "b": 0,
+      "cost": [
+        3,
+        3,
+        4,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 7,
+      "optimalNodes": 104,
+      "refMs": 1,
+      "width": {
+        "worst": 7,
+        "pathCalls": 28,
+        "pathReads": 3,
+        "queries": 31,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 10,
+        "pathCalls": 13,
+        "pathReads": 4,
+        "queries": 16,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 10,
+        "pathCalls": 83,
+        "pathReads": 4,
+        "queries": 86,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget16": {
+        "worst": 10,
+        "pathCalls": 54,
+        "pathReads": 4,
+        "queries": 57,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 2,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 10,
+        "pathCalls": 83,
+        "pathReads": 4,
+        "queries": 86,
+        "policyMs": 2,
+        "terminals": 4,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53003,
+      "w": [
+        -3,
+        1,
+        -4,
+        -4,
+        3
+      ],
+      "b": -1,
+      "cost": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "initial": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 1,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53004,
+      "w": [
+        -2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "b": 1,
+      "cost": [
+        4,
+        4,
+        1,
+        1,
+        3
+      ],
+      "initial": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 4,
+      "opt": 4,
+      "optimalNodes": 72,
+      "refMs": 1,
+      "width": {
+        "worst": 5,
+        "pathCalls": 21,
+        "pathReads": 2,
+        "queries": 33,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 5,
+        "pathCalls": 7,
+        "pathReads": 2,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 34,
+        "pathReads": 1,
+        "queries": 35,
+        "policyMs": 1,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 17,
+        "pathReads": 1,
+        "queries": 18,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 1,
+        "changes": 1,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 34,
+        "pathReads": 1,
+        "queries": 35,
+        "policyMs": 0,
+        "terminals": 2,
+        "decisions": 1,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 1
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53901,
+      "w": [
+        1,
+        -4,
+        3,
+        -3,
+        1
+      ],
+      "b": 4,
+      "cost": [
+        3,
+        4,
+        2,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 26,
+      "opt": 10,
+      "optimalNodes": 164,
+      "refMs": 3,
+      "width": {
+        "worst": 13,
+        "pathCalls": 36,
+        "pathReads": 5,
+        "queries": 41,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 13,
+        "pathCalls": 16,
+        "pathReads": 5,
+        "queries": 21,
+        "policyMs": 0,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 13,
+        "pathCalls": 107,
+        "pathReads": 5,
+        "queries": 112,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 13,
+        "pathCalls": 60,
+        "pathReads": 5,
+        "queries": 65,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 13,
+        "pathCalls": 107,
+        "pathReads": 5,
+        "queries": 112,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53902,
+      "w": [
+        1,
+        -3,
+        -2,
+        3,
+        -1
+      ],
+      "b": 1,
+      "cost": [
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 1,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53903,
+      "w": [
+        2,
+        -2,
+        2,
+        -1,
+        -3
+      ],
+      "b": -1,
+      "cost": [
+        4,
+        1,
+        3,
+        1,
+        3
+      ],
+      "initial": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 1,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "seed": 53904,
+      "w": [
+        3,
+        -1,
+        -3,
+        -4,
+        4
+      ],
+      "b": -3,
+      "cost": [
+        2,
+        3,
+        4,
+        1,
+        2
+      ],
+      "initial": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 0,
+      "worlds": 8,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53001,
+      "w": [
+        -3,
+        4,
+        -2,
+        -3,
+        0
+      ],
+      "b": -4,
+      "cost": [
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      "initial": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 16,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53002,
+      "w": [
+        -1,
+        -1,
+        3,
+        4,
+        -2
+      ],
+      "b": 6,
+      "cost": [
+        4,
+        4,
+        1,
+        3,
+        4
+      ],
+      "initial": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 16,
+      "opt": 5,
+      "optimalNodes": 96,
+      "refMs": 1,
+      "width": {
+        "worst": 8,
+        "pathCalls": 28,
+        "pathReads": 3,
+        "queries": 31,
+        "policyMs": 1,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 8,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 13,
+        "policyMs": 0,
+        "terminals": 4,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 5,
+        "pathCalls": 46,
+        "pathReads": 2,
+        "queries": 48,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 5,
+        "pathCalls": 32,
+        "pathReads": 2,
+        "queries": 34,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 1,
+        "changes": 1,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 5,
+        "pathCalls": 46,
+        "pathReads": 2,
+        "queries": 48,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53003,
+      "w": [
+        0,
+        3,
+        -1,
+        2,
+        -4
+      ],
+      "b": 1,
+      "cost": [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "initial": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 15,
+      "opt": 4,
+      "optimalNodes": 152,
+      "refMs": 2,
+      "width": {
+        "worst": 4,
+        "pathCalls": 28,
+        "pathReads": 3,
+        "queries": 41,
+        "policyMs": 1,
+        "terminals": 5,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 4,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 17,
+        "policyMs": 1,
+        "terminals": 5,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 88,
+        "pathReads": 3,
+        "queries": 111,
+        "policyMs": 2,
+        "terminals": 5,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 46,
+        "pathReads": 3,
+        "queries": 66,
+        "policyMs": 1,
+        "terminals": 5,
+        "decisions": 4,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 1
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 88,
+        "pathReads": 3,
+        "queries": 111,
+        "policyMs": 1,
+        "terminals": 5,
+        "decisions": 4,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 4
+      }
+    },
+    {
+      "split": "development",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53004,
+      "w": [
+        1,
+        -2,
+        -4,
+        -1,
+        4
+      ],
+      "b": -5,
+      "cost": [
+        1,
+        1,
+        1,
+        4,
+        3
+      ],
+      "initial": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 8,
+      "opt": 4,
+      "optimalNodes": 96,
+      "refMs": 1,
+      "width": {
+        "worst": 4,
+        "pathCalls": 21,
+        "pathReads": 2,
+        "queries": 23,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 5,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 12,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 3,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 4,
+        "pathCalls": 54,
+        "pathReads": 2,
+        "queries": 56,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      },
+      "budget16": {
+        "worst": 4,
+        "pathCalls": 33,
+        "pathReads": 2,
+        "queries": 35,
+        "policyMs": 0,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 2,
+        "changes": 1,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 4,
+        "pathCalls": 54,
+        "pathReads": 2,
+        "queries": 56,
+        "policyMs": 1,
+        "terminals": 3,
+        "decisions": 2,
+        "aborts": 0,
+        "changes": 1,
+        "rolloutComplete": 2
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53901,
+      "w": [
+        3,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "b": 4,
+      "cost": [
+        1,
+        2,
+        1,
+        4,
+        1
+      ],
+      "initial": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 2,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53902,
+      "w": [
+        4,
+        4,
+        -3,
+        -2,
+        -3
+      ],
+      "b": 0,
+      "cost": [
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "initial": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": []
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              4,
+              0
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 10,
+      "opt": 7,
+      "optimalNodes": 118,
+      "refMs": 1,
+      "width": {
+        "worst": 9,
+        "pathCalls": 33,
+        "pathReads": 4,
+        "queries": 51,
+        "policyMs": 1,
+        "terminals": 7,
+        "decisions": 6,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 7,
+        "pathCalls": 10,
+        "pathReads": 3,
+        "queries": 21,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 7,
+        "pathCalls": 77,
+        "pathReads": 3,
+        "queries": 113,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      },
+      "budget16": {
+        "worst": 7,
+        "pathCalls": 44,
+        "pathReads": 3,
+        "queries": 76,
+        "policyMs": 1,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 3,
+        "changes": 0,
+        "rolloutComplete": 2
+      },
+      "budget64": {
+        "worst": 7,
+        "pathCalls": 77,
+        "pathReads": 3,
+        "queries": 113,
+        "policyMs": 2,
+        "terminals": 6,
+        "decisions": 5,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 5
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53903,
+      "w": [
+        -3,
+        -1,
+        3,
+        -4,
+        4
+      ],
+      "b": -6,
+      "cost": [
+        2,
+        3,
+        1,
+        1,
+        4
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 11,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 1,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    },
+    {
+      "split": "second-seed-set",
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "seed": 53904,
+      "w": [
+        -2,
+        3,
+        -1,
+        3,
+        2
+      ],
+      "b": 5,
+      "cost": [
+        4,
+        4,
+        1,
+        3,
+        2
+      ],
+      "initial": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "history": [
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "k": 1,
+          "obs": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "actualErrors": 0,
+      "actualExcess": 1,
+      "worlds": 2,
+      "opt": 0,
+      "optimalNodes": 1,
+      "refMs": 0,
+      "width": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "weight": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "rollout": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget16": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      },
+      "budget64": {
+        "worst": 0,
+        "pathCalls": 1,
+        "pathReads": 0,
+        "queries": 1,
+        "policyMs": 0,
+        "terminals": 1,
+        "decisions": 0,
+        "aborts": 0,
+        "changes": 0,
+        "rolloutComplete": 0
+      }
+    }
+  ],
+  "sourceCommit": "91072330df6e5a6ef1bd8d0247529e146bb23e10",
+  "trackerBlob": "bca085e763c6202df5cbb8252ab61da9be3e10b1",
+  "referenceHarnessBlob": "d75317ae5af3f2e261cde01965a5428a29b98706",
+  "environment": "Isolated JS module-body execution, Date.now, fixed policy order, one run; local per-decision oracle caches; timing descriptive; independent reference excludes policy timing"
+}
