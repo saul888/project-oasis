@@ -23,10 +23,14 @@ class TaskBridge:
         try:
             self.proc.stdin.close()
             self.proc.wait(timeout=5)
+            if self.proc.returncode:
+                raise RuntimeError("task agent nonzero exit")
         except subprocess.TimeoutExpired:
             self.proc.kill()
             self.proc.wait(timeout=5)
             raise
+        finally:
+            self.proc.stdout.close()
 
 def config(w):
     return dict(op="init",initial=w.initial_bits,history=w.history,E=E,B=B,w=w.weights,threshold=w.threshold,cost=w.cost)
@@ -34,26 +38,35 @@ def config(w):
 def task_route(w,read):
     frames=paid=0
     ms=0.
-    bridge=TaskBridge()
+    bridge=None
+    decision=None
     try:
+        bridge=TaskBridge()
         z=bridge.call(config(w))
         while True:
             ms+=z.get("ms",0)
             if z.get("status")=="fault":
-                return dict(status="fault",reason=z.get("error"),diagnostic_frames=frames,diagnostic_cost=paid,planning_ms=ms)
+                decision=dict(status="fault",reason=z.get("error"))
+                break
             if z.get("status")=="certified":
-                if z.get("answer") not in (0,1) or z.get("i") is not None:
+                if type(z.get("answer")) is not int or z["answer"] not in (0,1) or z.get("i") is not None:
                     raise RuntimeError("invalid certificate")
-                return dict(status="certified",answer=z["answer"],diagnostic_frames=frames,diagnostic_cost=paid,planning_ms=ms)
+                decision=dict(status="certified",answer=z["answer"])
+                break
             i=z.get("i")
             if z.get("status")!="observe" or type(i) is not int or not 0<=i<N or frames>=N*(2*E+1):
                 raise RuntimeError("invalid query or read cap")
             y=read(i);frames+=1;paid+=w.cost[i]
             z=bridge.call(dict(op="read",i=i,y=y))
     except (RuntimeError,ValueError,OSError,subprocess.SubprocessError) as exc:
-        return dict(status="fault",reason=str(exc),diagnostic_frames=frames,diagnostic_cost=paid,planning_ms=ms)
+        decision=dict(status="fault",reason=str(exc))
     finally:
-        bridge.close()
+        if bridge is not None:
+            try:
+                bridge.close()
+            except (RuntimeError,OSError,subprocess.SubprocessError) as exc:
+                decision=dict(status="fault",reason="bridge shutdown: "+str(exc))
+    return dict(**decision,diagnostic_frames=frames,diagnostic_cost=paid,planning_ms=ms)
 
 def protocol():
     cfg=dict(op="init",initial=[0,0],history=[dict(k=1,obs=[])],E=1,B=0,w=[1,1],threshold=1,cost=[1,1])
@@ -80,7 +93,9 @@ def run(seeds):
                 try:
                     start=time.perf_counter()
                     decision=task_route(w,w.read) if mode==NEW_MODE else dict(status="decision",**route(w.read,w.initial_bits,w.history,w.weights,w.threshold,w.cost,mode))
-                    row=dict(seed=seed,family=family,mode=mode,**decision)
+                    row=dict(seed=seed,family=family,mode=mode,**decision,
+                             decision_wall_ms=(time.perf_counter()-start)*1000)
+                    actuation_start=time.perf_counter()
                     if decision["status"] in ("certified","decision"):
                         w.select_goal(decision["answer"])
                         result=controller(IO(w),{"color":"red","task":"place"},"residual",{},0)
@@ -90,7 +105,8 @@ def run(seeds):
                         row.update(actuated=False,decision_correct=False,physical_task_success=False,success=False,
                                    actual_errors=w.report_errors,actual_excess=w.excess,
                                    assumptions_met=w.report_errors<=E and w.excess<=B)
-                    row.update(history_frames=w.history_frames,elapsed_ms=(time.perf_counter()-start)*1000)
+                    row.update(history_frames=w.history_frames,elapsed_ms=(time.perf_counter()-start)*1000,
+                               actuation_wall_ms=(time.perf_counter()-actuation_start)*1000 if row["actuated"] else 0)
                     assert w.status_frames==decision["diagnostic_frames"]
                     rows.append(row);print("TASK_ROUTING_TRIAL "+json.dumps(row),flush=True)
                 finally:w.close()
@@ -123,7 +139,7 @@ def run(seeds):
     for mode in modes:
         group=[r for r in rows if r["mode"]==mode]
         summary[mode]=dict(trials=len(group),faults=sum(r["status"]=="fault" for r in group),
-            **{k:sum(r.get(k,0) for r in group) for k in ["actuated","decision_correct","physical_task_success","success","assumptions_met","diagnostic_frames","diagnostic_cost","history_frames","planning_ms","elapsed_ms"]})
+            **{k:sum(r.get(k,0) for r in group) for k in ["actuated","decision_correct","physical_task_success","success","assumptions_met","diagnostic_frames","diagnostic_cost","history_frames","planning_ms","decision_wall_ms","actuation_wall_ms","elapsed_ms"]})
     assert len(rows)==len(seeds)*len(FAMILIES)*len(modes)
     # Conditional certificate guarantee, not an assertion of physical success.
     assert all(r["decision_correct"] for r in rows if r["mode"]==NEW_MODE and r["assumptions_met"] and r["actuated"])
