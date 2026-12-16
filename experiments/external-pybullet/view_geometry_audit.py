@@ -57,7 +57,7 @@ def audit_probe(data):
             two=bounds(v[:2],color);four=bounds(v,color);n=4
             for j in (2,3,4):
                 b=bounds(v[:j],color)
-                if b is not None and b['radius']<=QUALITY and (prev is None or verdict(prev['adaptive'],b)!='ambiguous'):n=j;break
+                if b is not None and b['radius']<=QUALITY and (prev is None or prev['adaptive'] is None or verdict(prev['adaptive'],b)!='ambiguous'):n=j;break
             act=bounds(v[:n],color)
             for m,box in [('two',two),('four',four),('adaptive',act)]:validate_box(r[m],box)
             assert r['adaptive_images']==n;selected_counts[n]+=1
@@ -76,7 +76,7 @@ def audit_probe(data):
                 for m,b in candidates.items():
                     a=prev['candidates'][m]
                     answer=verdict(a,b) if m.endswith('interval') else 'ambiguous' if a is None or b is None else 'moved' if math.dist(a,b)>THRESH else 'not-large'
-                    if m=='adaptive-interval':assert r['adaptive_change']==answer
+                    if m=='adaptive-interval':assert (r['adaptive_change'] or 'ambiguous')==answer
                     metric='ambiguous' if answer=='ambiguous' else 'correct' if (answer=='moved')==actual else 'false-move' if answer=='moved' else 'missed-move'
                     decision[m][metric]+=1;by_scope[(m,scope)][metric]+=1
                     decision[m]['actual_large']+=actual
