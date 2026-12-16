@@ -1,0 +1,967 @@
+{
+  "cases": 96,
+  "historyChecks": 238,
+  "endpointChecks": 53904,
+  "marginalChecks": 33504,
+  "rangeChecks": 1632,
+  "sideChecks": 33504,
+  "emptyTranscripts": 556,
+  "consistentTranscripts": 1076,
+  "emptyHistories": 28,
+  "trajectoryChecks": 68,
+  "actionChecks": 287,
+  "protocolChecks": 227,
+  "rows": [
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 11,
+      "infeasible": 13,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 10,
+      "infeasible": 14,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 9,
+      "infeasible": 15,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 5,
+      "branches": 3,
+      "feasible": 20,
+      "infeasible": 4,
+      "reads": 2
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 9,
+      "infeasible": 15,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 5,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 4,
+      "branches": 5,
+      "feasible": 20,
+      "infeasible": 4,
+      "reads": 1
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 6,
+      "branches": 6,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 2
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 4,
+      "branches": 4,
+      "feasible": 19,
+      "infeasible": 5,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 7,
+      "branches": 7,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 6,
+      "branches": 10,
+      "feasible": 20,
+      "infeasible": 4,
+      "reads": 2
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 10,
+      "infeasible": 14,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 11,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 10
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 7,
+      "branches": 9,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 6
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 4,
+      "infeasible": 20,
+      "reads": 0
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 4,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 11
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 8,
+      "branches": 23,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 11
+    },
+    {
+      "n": 3,
+      "E": 4,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 5,
+      "branches": 5,
+      "feasible": 19,
+      "infeasible": 5,
+      "reads": 1
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 1
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 10,
+      "infeasible": 14,
+      "reads": 1
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 5,
+      "feasible": 19,
+      "infeasible": 5,
+      "reads": 2
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 3,
+      "branches": 1,
+      "feasible": 13,
+      "infeasible": 11,
+      "reads": 1
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 6,
+      "feasible": 14,
+      "infeasible": 10,
+      "reads": 3
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 8,
+      "branches": 6,
+      "feasible": 18,
+      "infeasible": 6,
+      "reads": 2
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 14,
+      "branches": 7,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 9
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 16,
+      "branches": 18,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 5
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 16,
+      "branches": 14,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 2
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 11,
+      "branches": 11,
+      "feasible": 16,
+      "infeasible": 8,
+      "reads": 3
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 16,
+      "branches": 16,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 4
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 16,
+      "branches": 21,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 8
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 16,
+      "branches": 35,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 10
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 16,
+      "branches": 31,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 0
+    },
+    {
+      "n": 4,
+      "E": 4,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 8,
+      "branches": 9,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 5
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 6,
+      "infeasible": 18,
+      "reads": 0
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 5,
+      "branches": 1,
+      "feasible": 14,
+      "infeasible": 10,
+      "reads": 4
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 3,
+      "branches": 1,
+      "feasible": 4,
+      "infeasible": 20,
+      "reads": 0
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 5,
+      "infeasible": 19,
+      "reads": 0
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 9,
+      "branches": 5,
+      "feasible": 16,
+      "infeasible": 8,
+      "reads": 4
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 1,
+      "branches": 1,
+      "feasible": 6,
+      "infeasible": 18,
+      "reads": 0
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 31,
+      "branches": 8,
+      "feasible": 18,
+      "infeasible": 6,
+      "reads": 5
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 7,
+      "branches": 8,
+      "feasible": 14,
+      "infeasible": 10,
+      "reads": 3
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 4,
+      "branches": 4,
+      "feasible": 8,
+      "infeasible": 16,
+      "reads": 1
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 35,
+      "branches": 28,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 11
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 41,
+      "branches": 27,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 5
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 38,
+      "branches": 34,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 5
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 52,
+      "branches": 81,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 13
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 58,
+      "branches": 78,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 10
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 63,
+      "branches": 109,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 10
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 63,
+      "branches": 105,
+      "feasible": 23,
+      "infeasible": 1,
+      "reads": 12
+    },
+    {
+      "n": 6,
+      "E": 4,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 8,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 1
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 4,
+      "branches": 1,
+      "feasible": 7,
+      "infeasible": 17,
+      "reads": 2
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 8,
+      "infeasible": 16,
+      "reads": 0
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 9,
+      "infeasible": 15,
+      "reads": 1
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 72,
+      "branches": 9,
+      "feasible": 16,
+      "infeasible": 8,
+      "reads": 5
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 2,
+      "branches": 1,
+      "feasible": 6,
+      "infeasible": 18,
+      "reads": 1
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 39,
+      "branches": 9,
+      "feasible": 14,
+      "infeasible": 10,
+      "reads": 7
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 24,
+      "branches": 10,
+      "feasible": 11,
+      "infeasible": 13,
+      "reads": 6
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 76,
+      "branches": 37,
+      "feasible": 17,
+      "infeasible": 7,
+      "reads": 15
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 8,
+      "branches": 8,
+      "feasible": 6,
+      "infeasible": 18,
+      "reads": 5
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 148,
+      "branches": 36,
+      "feasible": 19,
+      "infeasible": 5,
+      "reads": 9
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 67,
+      "branches": 44,
+      "feasible": 19,
+      "infeasible": 5,
+      "reads": 4
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 0,
+      "seed": 60001,
+      "worlds": 137,
+      "branches": 106,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 21
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 0,
+      "seed": 60002,
+      "worlds": 248,
+      "branches": 294,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 5
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 0,
+      "seed": 60003,
+      "worlds": 0
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 2,
+      "seed": 60001,
+      "worlds": 196,
+      "branches": 275,
+      "feasible": 21,
+      "infeasible": 3,
+      "reads": 15
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 2,
+      "seed": 60002,
+      "worlds": 226,
+      "branches": 246,
+      "feasible": 22,
+      "infeasible": 2,
+      "reads": 5
+    },
+    {
+      "n": 8,
+      "E": 4,
+      "B": 2,
+      "seed": 60003,
+      "worlds": 0
+    }
+  ],
+  "sourceCommit": "fa33d6a440f1f341451f4c3bf166c1dc0354e641",
+  "dependencies": {
+    "experiments/reality-engine/joint-change-certificates.mjs": "bca085e763c6202df5cbb8252ab61da9be3e10b1",
+    "experiments/reality-engine/adaptive-oracle-selection.mjs": "23d6600c3cbb7174fef8fb1db4986bf9ad0ef9c7",
+    "experiments/reality-engine/extrema-regression-audit.mjs": "d728182c81c7a07dda70b383cefb3c2a89fabedf"
+  },
+  "environment": "Isolated JS module bodies; independent explicit endpoint DP, no PyBullet or Node CLI executed"
+}
