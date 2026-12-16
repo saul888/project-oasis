@@ -79,9 +79,9 @@ def run(seeds):
                 w=RoutingWorld(seed,family)
                 try:
                     start=time.perf_counter()
-                    decision=task_route(w,w.read) if mode==NEW_MODE else dict(status="certified",**route(w.read,w.initial_bits,w.history,w.weights,w.threshold,w.cost,mode))
+                    decision=task_route(w,w.read) if mode==NEW_MODE else dict(status="decision",**route(w.read,w.initial_bits,w.history,w.weights,w.threshold,w.cost,mode))
                     row=dict(seed=seed,family=family,mode=mode,**decision)
-                    if decision["status"]=="certified":
+                    if decision["status"] in ("certified","decision"):
                         w.select_goal(decision["answer"])
                         result=controller(IO(w),{"color":"red","task":"place"},"residual",{},0)
                         row.update(result);row.update(w.evaluate());row.update(w.assess(decision["answer"]))
@@ -109,6 +109,16 @@ def run(seeds):
         z=bridge.call(dict(op="init",initial=[0]*N,history=[dict(k=0,obs=[[i,1] for i in range(N)])],E=E,B=0,w=[1]*N,threshold=2,cost=[1]*N))
         assert z["status"]=="fault" and "answer" not in z
     finally:bridge.close()
+    # A false report can remain consistent with the declared model, so a
+    # certificate cannot detect every budget violation. No actuator involved.
+    bridge=TaskBridge()
+    try:
+        z=bridge.call(dict(op="init",initial=[0,0],history=[dict(k=1,obs=[])],E=0,B=0,w=[1,0],threshold=1,cost=[1,1]))
+        assert z["status"]=="observe" and z["i"]==0
+        z=bridge.call(dict(op="read",i=0,y=1))
+        assert z["status"]=="certified" and z["answer"]==1
+        undetectable=dict(true_answer=0,reported_answer=1,actual_errors=1,declared_E=0)
+    finally:bridge.close()
     summary={}
     for mode in modes:
         group=[r for r in rows if r["mode"]==mode]
@@ -117,7 +127,7 @@ def run(seeds):
     assert len(rows)==len(seeds)*len(FAMILIES)*len(modes)
     # Conditional certificate guarantee, not an assertion of physical success.
     assert all(r["decision_correct"] for r in rows if r["mode"]==NEW_MODE and r["assumptions_met"] and r["actuated"])
-    return dict(seeds=seeds,protocol_checks=checks,detectable_inconsistent_history_rejected=True,calibration=calibration,summary=summary,rows=rows)
+    return dict(seeds=seeds,protocol_checks=checks,detectable_inconsistent_history_rejected=True,calibration=calibration,undetectable_budget_violation=undetectable,summary=summary,rows=rows)
 
 if __name__=="__main__":
     a=argparse.ArgumentParser();a.add_argument("--output",default="task-routing.json");a.add_argument("--seeds",nargs="+",type=int,default=[61051,61052,61053,61054])
