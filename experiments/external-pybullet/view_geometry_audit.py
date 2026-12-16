@@ -100,6 +100,18 @@ def audit_tasks(data):
         a['false_success']+=r['observed_success'] and not r['success'];a['goal_shifts']+=sum(e['name']=='goal-shift' for e in r['perturbations']);a['source_shifts']+=sum(e['name']=='source-shift' for e in r['perturbations']);a['injected_reports']+=sum(t['injected'] for t in senses);a['off_goal_releases']+=sum(math.dist(q['xyz'][:2],q['goal'])>=.065 for q in r['releases'])
         by_family[m,r['family']]['success']+=r['success'];by_family[m,r['family']]['first_attempt']+=r['first_attempt']
         if not r['success']:reasons[m][r['reason']]+=1
+        # Post-hoc matched comparison: reconstruct 062's redundant source groups.
+        # Same apparent-shift threshold as the new mode; truth is evaluator-only.
+        if m=='adaptive-062':
+            batches=[list(g) for k,g in itertools.groupby(tr,key=lambda t:t['type']=='sense') if k];batches=[b for b in batches if len(b)>1]
+            assert len(batches)==len(r['checks_trace']);prev=None;trial_shifts=0
+            for c,b in zip(r['checks_trace'],batches):
+                if c['name']!=cfg['color'] or not c['accepted']:continue
+                actual=b[0]['truth'][c['name']][:2];a['source_estimates']+=1;errors[m].append(math.dist(c['xy'],actual))
+                if prev is not None and c['phase']=='source-commit':
+                    a['source_comparisons']+=1;shift=math.dist(c['xy'],prev[0])>.020 and math.dist(actual,prev[1])<.002;a['apparent_static_shifts']+=shift;trial_shifts+=shift
+                prev=(c['xy'],actual)
+            a['trials_with_apparent_shifts']+=trial_shifts>0
         if not m.startswith('extent'):continue
         source_senses=[t for t in senses if t['source_query']];source_checks=[c for c in r['checks_trace'] if c['name']==cfg['color']];assert len(source_senses)==len(source_checks)
         prev=None
