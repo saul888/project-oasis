@@ -1,0 +1,14 @@
+{
+  "histories": 96,
+  "checkpoints": 384,
+  "grid_cost_checks": 998784,
+  "truth_checks": 192,
+  "certificates": 176,
+  "wrong_certificates": 0,
+  "inconsistent_checkpoints": 94,
+  "peak_branches": 7,
+  "reset_counterexample": {
+    "cumulative_rejects_second": true,
+    "local_accepts_second": true
+  }
+}
