@@ -1,0 +1,38 @@
+# Proposed workflow; copy to .github/workflows/oasis-task-certificate-routing.yml
+# with an account authorized to write GitHub Actions workflow files.
+name: OASIS task-conditioned certificate routing
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/task_certificate_agent.mjs
+      - experiments/external-pybullet/task_certificate_routing.py
+      - .github/workflows/oasis-task-certificate-routing.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  routing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Run paired simulated Panda routing
+        run: |
+          set -o pipefail
+          OPENBLAS_NUM_THREADS=1 python experiments/external-pybullet/task_certificate_routing.py --output "$RUNNER_TEMP/task-routing.json" | tee "$RUNNER_TEMP/task-routing.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: task-certificate-routing-evidence
+          path: |
+            ${{ runner.temp }}/task-routing.json
+            ${{ runner.temp }}/task-routing.txt
+          retention-days: 30
