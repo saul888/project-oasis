@@ -1,0 +1,1312 @@
+{
+  "seeds": [
+    64051,
+    64052,
+    64053,
+    64054,
+    64055,
+    64056,
+    64057,
+    64058,
+    64059,
+    64060,
+    64061,
+    64062
+  ],
+  "families": [
+    "nominal",
+    "rotated",
+    "small",
+    "large",
+    "rectangular",
+    "sphere",
+    "shared-bias",
+    "single-view-fault",
+    "combined",
+    "target-only",
+    "oversize"
+  ],
+  "audit": {
+    "seeds": [
+      64051,
+      64052,
+      64053,
+      64054,
+      64055,
+      64056,
+      64057,
+      64058,
+      64059,
+      64060,
+      64061,
+      64062
+    ],
+    "families": [
+      "nominal",
+      "rotated",
+      "small",
+      "large",
+      "rectangular",
+      "sphere",
+      "shared-bias",
+      "single-view-fault",
+      "combined",
+      "target-only",
+      "oversize"
+    ],
+    "n": 528,
+    "scores": {
+      "all": {
+        "063": {
+          "n": 528,
+          "nonempty": 238,
+          "covered": 133,
+          "certified": 212,
+          "actual_violations": 96,
+          "bound_violations": 103,
+          "certified_and_covered": 107
+        },
+        "broad": {
+          "n": 528,
+          "nonempty": 456,
+          "covered": 324,
+          "certified": 133,
+          "actual_violations": 36,
+          "bound_violations": 36,
+          "certified_and_covered": 97
+        },
+        "calibrated-known": {
+          "n": 528,
+          "nonempty": 238,
+          "covered": 190,
+          "certified": 190,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 142
+        },
+        "calibrated-broad": {
+          "n": 528,
+          "nonempty": 456,
+          "covered": 408,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 528,
+          "nonempty": 480,
+          "covered": 432,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 528,
+          "nonempty": 288,
+          "covered": 236,
+          "certified": 198,
+          "actual_violations": 38,
+          "bound_violations": 38,
+          "certified_and_covered": 156
+        },
+        "cumulative-budget": {
+          "n": 528,
+          "nonempty": 480,
+          "covered": 432,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 528,
+          "nonempty": 259,
+          "covered": 209,
+          "certified": 183,
+          "actual_violations": 41,
+          "bound_violations": 41,
+          "certified_and_covered": 140
+        }
+      },
+      "nominal": {
+        "063": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 48,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 48
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 48,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 48
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 38,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 38
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 41,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 41
+        }
+      },
+      "declared-model": {
+        "063": {
+          "n": 432,
+          "nonempty": 190,
+          "covered": 133,
+          "certified": 164,
+          "actual_violations": 48,
+          "bound_violations": 55,
+          "certified_and_covered": 107
+        },
+        "broad": {
+          "n": 432,
+          "nonempty": 408,
+          "covered": 324,
+          "certified": 133,
+          "actual_violations": 36,
+          "bound_violations": 36,
+          "certified_and_covered": 97
+        },
+        "calibrated-known": {
+          "n": 432,
+          "nonempty": 190,
+          "covered": 190,
+          "certified": 142,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 142
+        },
+        "calibrated-broad": {
+          "n": 432,
+          "nonempty": 408,
+          "covered": 408,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 432,
+          "nonempty": 432,
+          "covered": 432,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 432,
+          "nonempty": 240,
+          "covered": 236,
+          "certified": 160,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 156
+        },
+        "cumulative-budget": {
+          "n": 432,
+          "nonempty": 432,
+          "covered": 432,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 432,
+          "nonempty": 211,
+          "covered": 209,
+          "certified": 142,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 140
+        }
+      },
+      "known-support-model": {
+        "063": {
+          "n": 144,
+          "nonempty": 132,
+          "covered": 84,
+          "certified": 132,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 84
+        },
+        "broad": {
+          "n": 144,
+          "nonempty": 132,
+          "covered": 84,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 144,
+          "nonempty": 132,
+          "covered": 132,
+          "certified": 132,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 132
+        },
+        "calibrated-broad": {
+          "n": 144,
+          "nonempty": 132,
+          "covered": 132,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 144,
+          "nonempty": 144,
+          "covered": 144,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 144,
+          "nonempty": 144,
+          "covered": 144,
+          "certified": 114,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 114
+        },
+        "cumulative-budget": {
+          "n": 144,
+          "nonempty": 144,
+          "covered": 144,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 144,
+          "nonempty": 144,
+          "covered": 144,
+          "certified": 123,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 123
+        }
+      },
+      "rotated": {
+        "063": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 1,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 1
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        }
+      },
+      "small": {
+        "063": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 22,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 22
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        }
+      },
+      "large": {
+        "063": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 48,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 48
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        }
+      },
+      "rectangular": {
+        "063": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 48,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 48
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        }
+      },
+      "sphere": {
+        "063": {
+          "n": 48,
+          "nonempty": 10,
+          "covered": 1,
+          "certified": 10,
+          "actual_violations": 0,
+          "bound_violations": 7,
+          "certified_and_covered": 1
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 10,
+          "covered": 10,
+          "certified": 10,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 10
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 44,
+          "certified": 46,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 42
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 19,
+          "covered": 17,
+          "certified": 19,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 17
+        }
+      },
+      "shared-bias": {
+        "063": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 48,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 48,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 48
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 38,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 38
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 41,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 41
+        }
+      },
+      "single-view-fault": {
+        "063": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 36,
+          "certified": 36,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 36
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 36,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 36,
+          "certified": 36,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 36
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 36,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 38,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 38
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 41,
+          "actual_violations": 0,
+          "bound_violations": 0,
+          "certified_and_covered": 41
+        }
+      },
+      "combined": {
+        "063": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 0,
+          "certified": 36,
+          "actual_violations": 36,
+          "bound_violations": 36,
+          "certified_and_covered": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 36,
+          "covered": 36,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 48,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        }
+      },
+      "target-only": {
+        "063": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 48,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 48,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 38,
+          "actual_violations": 38,
+          "bound_violations": 38,
+          "certified_and_covered": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 41,
+          "actual_violations": 41,
+          "bound_violations": 41,
+          "certified_and_covered": 0
+        }
+      },
+      "outside-stated-model": {
+        "063": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 48,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 0
+        },
+        "broad": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 48,
+          "actual_violations": 48,
+          "bound_violations": 48,
+          "certified_and_covered": 0
+        },
+        "calibrated-broad": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 38,
+          "actual_violations": 38,
+          "bound_violations": 38,
+          "certified_and_covered": 0
+        },
+        "cumulative-budget": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 96,
+          "nonempty": 48,
+          "covered": 0,
+          "certified": 41,
+          "actual_violations": 41,
+          "bound_violations": 41,
+          "certified_and_covered": 0
+        }
+      },
+      "oversize": {
+        "063": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "broad": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-known": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "calibrated-broad": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "local-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        },
+        "cumulative-known-budget": {
+          "n": 48,
+          "nonempty": 0,
+          "covered": 0,
+          "certified": 0
+        }
+      }
+    },
+    "temporal": {
+      "all": {
+        "checkpoints": 528,
+        "raw_target_masks": 1980,
+        "raw_reference_masks": 2101,
+        "view_pairs": 2112,
+        "cumulative_union_covered": 432,
+        "cumulative_nonempty": 480,
+        "peak_branches": 5,
+        "transitions": 396,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 134,
+        "known_stale_violations": 89,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "nominal": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 29,
+        "known_stale_violations": 18,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "declared-model": {
+        "checkpoints": 432,
+        "raw_target_masks": 1620,
+        "raw_reference_masks": 1719,
+        "view_pairs": 1728,
+        "cumulative_union_covered": 432,
+        "cumulative_nonempty": 432,
+        "peak_branches": 5,
+        "transitions": 324,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 105,
+        "known_stale_violations": 60,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "known-support-model": {
+        "checkpoints": 144,
+        "raw_target_masks": 540,
+        "raw_reference_masks": 573,
+        "view_pairs": 576,
+        "cumulative_union_covered": 144,
+        "cumulative_nonempty": 144,
+        "peak_branches": 5,
+        "transitions": 108,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 87,
+        "known_stale_violations": 54,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "rotated": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      },
+      "small": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      },
+      "large": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      },
+      "rectangular": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      },
+      "sphere": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 18,
+        "known_stale_violations": 6,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "shared-bias": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 29,
+        "known_stale_violations": 18,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "single-view-fault": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 29,
+        "known_stale_violations": 18,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "combined": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 48,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      },
+      "target-only": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 0,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 36,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 29,
+        "known_stale_violations": 29,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "outside-stated-model": {
+        "checkpoints": 96,
+        "raw_target_masks": 360,
+        "raw_reference_masks": 382,
+        "view_pairs": 384,
+        "cumulative_union_covered": 0,
+        "cumulative_nonempty": 48,
+        "peak_branches": 5,
+        "transitions": 72,
+        "declared_drift_violations": 0,
+        "known_stale_commands": 29,
+        "known_stale_violations": 29,
+        "known_prediction_retained": 0,
+        "known_prediction_violations": 0
+      },
+      "oversize": {
+        "checkpoints": 48,
+        "raw_target_masks": 180,
+        "raw_reference_masks": 191,
+        "view_pairs": 192,
+        "cumulative_union_covered": 0,
+        "cumulative_nonempty": 0,
+        "peak_branches": 0,
+        "transitions": 36,
+        "declared_drift_violations": 0
+      }
+    }
+  },
+  "post_protocol_contract_diagnostic": {
+    "nominal": {
+      "checkpoints": 48,
+      "known_union_covered": 48,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 0,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "broad-model": {
+      "checkpoints": 432,
+      "known_union_covered": 209,
+      "broad-target-visible": 1620,
+      "broad-target-violations": 0,
+      "known-target-visible": 1620,
+      "known-target-violations": 831,
+      "reference-visible": 1719,
+      "reference-violations": 0
+    },
+    "known-model": {
+      "checkpoints": 144,
+      "known_union_covered": 144,
+      "broad-target-visible": 540,
+      "broad-target-violations": 0,
+      "known-target-visible": 540,
+      "known-target-violations": 0,
+      "reference-visible": 573,
+      "reference-violations": 0
+    },
+    "rotated": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 180,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "small": {
+      "checkpoints": 48,
+      "known_union_covered": 48,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 0,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "large": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 180,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "rectangular": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 180,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "sphere": {
+      "checkpoints": 48,
+      "known_union_covered": 17,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 111,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "shared-bias": {
+      "checkpoints": 48,
+      "known_union_covered": 48,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 0,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "single-view-fault": {
+      "checkpoints": 48,
+      "known_union_covered": 48,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 0,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "combined": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 180,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "target-only": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 0,
+      "known-target-visible": 180,
+      "known-target-violations": 0,
+      "reference-visible": 191,
+      "reference-violations": 0
+    },
+    "oversize": {
+      "checkpoints": 48,
+      "known_union_covered": 0,
+      "broad-target-visible": 180,
+      "broad-target-violations": 180,
+      "known-target-visible": 180,
+      "known-target-violations": 180,
+      "reference-visible": 191,
+      "reference-violations": 0
+    }
+  },
+  "evidence_sha256": {
+    "experiment-064-seed64051.json.gz.b64": "ce81cf911538e80da4f6088da79a544e8d789887d46d87798fa8d06a3cb84446",
+    "experiment-064-seed64052.json.gz.b64": "3ec2d80bc65fdd6f3ce548f98fa1bd8921b8f6b26739fb39cc51bcafaba4c8a9",
+    "experiment-064-seed64053.json.gz.b64": "56bc29d1c749913fcd0c3046ae46387210aa1f662756b619d35530f05153bb75",
+    "experiment-064-seed64054.json.gz.b64": "f397ed5536ee5ea3f83245eafde3eedc00b35401104efec6241a20f5fd800077",
+    "experiment-064-seed64055.json.gz.b64": "0748a4d2c5ea66ac80fa6ff92e9471db1403541d07d01acf552d67f7a31f27cc",
+    "experiment-064-seed64056.json.gz.b64": "4c74ae37d687fd41889dec4138f2eb318d84aa5028f339825afb1eab2b73abf6",
+    "experiment-064-seed64057.json.gz.b64": "ed0d11b2b805622f72edd6f20b701a8f1faa6219607c6a36f565a1146497bdd5",
+    "experiment-064-seed64058.json.gz.b64": "fd83e67e828755c6851a3b92b06daa4306039043a705587a72c32af75f4d3756",
+    "experiment-064-seed64059.json.gz.b64": "2aea90e91a5cf96678e89ddf7f7a198697370f90fdc84eb06243c1fb071fdc79",
+    "experiment-064-seed64060.json.gz.b64": "42a07a17dcd6e3c1ef680aca8b065d29a8694b4fa7d4b68ea3b797489c09791d",
+    "experiment-064-seed64061.json.gz.b64": "943c590e74e77aa3812df88211e40105916c6c349594a74db937030518e89940",
+    "experiment-064-seed64062.json.gz.b64": "302ffdb84703bdcbdc2326009d535cdfb1483a4cda6f0e78cf174dd8774f6171"
+  },
+  "original_output_sha256": "ac77f8929d7419ba2e3ab7001ce72ee75a2d6615f5c4191bfcbd406ab7237b0a",
+  "console_log_sha256": "b5b52ca527e58cfccd2cf8c7c02c4d2a83d02d65ad15c65ed0f3555110d34cbc",
+  "source_blob_shas": {
+    "checkpoint_geometry.py": "0b2fdc0fa27a4475463b9e6b0cbd069c2de590ab",
+    "checkpoint_geometry_probe.py": "9d6de9f0cb8aabb23468444c9c5768b628023173",
+    "checkpoint_geometry_audit.py": "da1ce9ef562cd7a4c5fb6911cbb25bae0b74a5c9",
+    "checkpoint_geometry_oracle_test.py": "8faef1be79458d0edea9cbcdd17cc02309fec00d",
+    "checkpoint_geometry_pack.py": "6f1853104c49c27cf9eceb377de72acab3a969ef",
+    "view_geometry.py": "3ead9eb8699a0607e024a7c0b8ffd00a86957b71",
+    "late_commitment.py": "257da28e87cb18207662a9a9b18af9777a527421",
+    "revision.py": "1b02b2d15f5acd470df88d1c68592ad9af66facf",
+    "unified.py": "b0a5e21175e27d1fd31d4b2d190f94e05ca238e6",
+    "pilot.py": "d06400dfd19b05a6d4e748d50c2caeb6cfa66488",
+    "composition.py": "3cb670692f8751f8b83c3c5742f812cddc4663c3",
+    "requirements.txt": "3ce24d54625187022c520ae7959c49e3c10b9d70"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux x86_64",
+    "pybullet": "3.2.7",
+    "numpy": "1.26.4",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}
