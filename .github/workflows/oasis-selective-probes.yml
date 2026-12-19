@@ -1,0 +1,31 @@
+name: OASIS selective investigation
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/selective_probes.py
+      - .github/workflows/oasis-selective-probes.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selective:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Evaluate uncertainty-minimizing commands
+        run: |
+          set -o pipefail
+          OPENBLAS_NUM_THREADS=1 python experiments/external-pybullet/selective_probes.py --output "$RUNNER_TEMP/selective-probes.json" | tee "$RUNNER_TEMP/selective-probes.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selective-probe-evidence
+          path: |
+            ${{ runner.temp }}/selective-probes.json
+            ${{ runner.temp }}/selective-probes.txt
+          retention-days: 30

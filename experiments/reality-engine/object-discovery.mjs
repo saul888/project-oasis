@@ -56,7 +56,7 @@ export function captureDepth(scene){
  }
  return {width:N,height:N,depth,rgb}
 }
-export function detectShapes(frame){
+export function detectShapes(frame,{expectedCount=5}={}){
  if(frame.width!==N||frame.height!==N||frame.depth.length!==N*N)return {ok:false,reason:'Bad sensor'}
  const seen=new Uint8Array(N*N),objects=[]
  for(let i=0;i<seen.length;i++){
@@ -84,7 +84,7 @@ export function detectShapes(frame){
   else return {ok:false,reason:'Unknown or merged shape'}
   objects.push({shape,center:[cx,y,cz],radius:radius+U*2,uncertainty:U*2})
  }
- if(objects.length!==5)return {ok:false,reason:'Incomplete or ambiguous inventory'}
+ if(objects.length!==expectedCount)return {ok:false,reason:'Incomplete or ambiguous inventory'}
  return {ok:true,objects}
 }
 export function parseInstruction(text){

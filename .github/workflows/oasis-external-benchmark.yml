@@ -1,0 +1,36 @@
+name: OASIS external benchmark
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-minigrid/**
+      - .github/workflows/oasis-external-benchmark.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  minigrid:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      SDL_VIDEODRIVER: dummy
+      SDL_AUDIODRIVER: dummy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned CPU dependencies
+        run: python -m pip install -r experiments/external-minigrid/requirements.txt
+      - name: Run independent official benchmark tasks
+        run: |
+          set -o pipefail
+          python experiments/external-minigrid/benchmark.py --output "$RUNNER_TEMP/minigrid-results.json" | tee "$RUNNER_TEMP/minigrid-results.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: minigrid-evidence
+          path: |
+            ${{ runner.temp }}/minigrid-results.json
+            ${{ runner.temp }}/minigrid-results.txt
+          retention-days: 30

@@ -1,0 +1,3724 @@
+{
+  "execution": "connector JS runtime; CI verification separate",
+  "scenarios": 72,
+  "equivalenceChecks": 72,
+  "zeroChecks": 7994,
+  "closedChecks": 16512,
+  "summary": {
+    "8/low-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 58,
+      "excluded": 966,
+      "selected": 2,
+      "unknownTasks": 0,
+      "lossBefore": 0.6323009856840911,
+      "lossAfter": 0.49327384014695264,
+      "replayNodes": 698,
+      "forwardAvailable": 8,
+      "forwardPeak": 16,
+      "maxError": 3.4416913763379853e-15,
+      "maxExcludedGain": 0
+    },
+    "8/switching": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 1024,
+      "excluded": 0,
+      "selected": 4,
+      "unknownTasks": 0,
+      "lossBefore": 0.8723745598978397,
+      "lossAfter": 0.756179085337128,
+      "replayNodes": 19718,
+      "forwardAvailable": 8,
+      "forwardPeak": 256,
+      "maxError": 2.7755575615628914e-15,
+      "maxExcludedGain": 0
+    },
+    "8/high-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 1024,
+      "excluded": 0,
+      "selected": 7,
+      "unknownTasks": 0,
+      "lossBefore": 1.2034430551462687,
+      "lossAfter": 1.0815924403598085,
+      "replayNodes": 3515,
+      "forwardAvailable": 8,
+      "forwardPeak": 256,
+      "maxError": 1.1657341758564144e-15,
+      "maxExcludedGain": 0
+    },
+    "12/low-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 21,
+      "excluded": 1003,
+      "selected": 1,
+      "unknownTasks": 0,
+      "lossBefore": 0.5620484416838007,
+      "lossAfter": 0.5329857850167458,
+      "replayNodes": 498,
+      "forwardAvailable": 8,
+      "forwardPeak": 16,
+      "maxError": 3.47499806707674e-14,
+      "maxExcludedGain": 0
+    },
+    "12/switching": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 1024,
+      "excluded": 0,
+      "selected": 7,
+      "unknownTasks": 0,
+      "lossBefore": 1.2574940681627904,
+      "lossAfter": 0.9442189987278782,
+      "replayNodes": 308950,
+      "forwardAvailable": 8,
+      "forwardPeak": 4096,
+      "maxError": 5.551115123125783e-15,
+      "maxExcludedGain": 0
+    },
+    "12/high-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 1024,
+      "excluded": 0,
+      "selected": 8,
+      "unknownTasks": 0,
+      "lossBefore": 1.2456644523413967,
+      "lossAfter": 1.104899335702419,
+      "replayNodes": 8210,
+      "forwardAvailable": 8,
+      "forwardPeak": 4096,
+      "maxError": 2.9976021664879227e-15,
+      "maxExcludedGain": 0
+    },
+    "24/low-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 16,
+      "excluded": 1008,
+      "selected": 8,
+      "unknownTasks": 0,
+      "lossBefore": 1.613218640758781,
+      "lossAfter": 1.22955338186156,
+      "replayNodes": 408,
+      "forwardAvailable": 8,
+      "forwardPeak": 16,
+      "maxError": 0,
+      "maxExcludedGain": 5.551115123125783e-17
+    },
+    "24/switching": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 16,
+      "excluded": 1008,
+      "selected": 8,
+      "unknownTasks": 8,
+      "lossBefore": 2.4,
+      "lossAfter": 1.159394653634808,
+      "replayNodes": 98320,
+      "forwardAvailable": 8,
+      "forwardPeak": 4096,
+      "maxError": 0,
+      "maxExcludedGain": 5.551115123125783e-17
+    },
+    "24/high-rank": {
+      "trials": 8,
+      "candidates": 1024,
+      "evaluated": 1024,
+      "excluded": 0,
+      "selected": 8,
+      "unknownTasks": 0,
+      "lossBefore": 1.4788246714156397,
+      "lossAfter": 1.1628435184888684,
+      "replayNodes": 20491,
+      "forwardAvailable": 0,
+      "forwardPeak": 0,
+      "maxError": 0,
+      "maxExcludedGain": 0
+    }
+  },
+  "calibration": [
+    {
+      "n": 8,
+      "seed": 171,
+      "sensors": 12,
+      "samplesPerBit": 34,
+      "observations": 6528,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 8,
+      "seed": 271,
+      "sensors": 12,
+      "samplesPerBit": 34,
+      "observations": 6528,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 8,
+      "seed": 371,
+      "sensors": 12,
+      "samplesPerBit": 34,
+      "observations": 6528,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 8,
+      "seed": 471,
+      "sensors": 12,
+      "samplesPerBit": 34,
+      "observations": 6528,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 24,
+      "seed": 171,
+      "sensors": 12,
+      "samplesPerBit": 38,
+      "observations": 21888,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 24,
+      "seed": 271,
+      "sensors": 12,
+      "samplesPerBit": 38,
+      "observations": 21888,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 24,
+      "seed": 371,
+      "sensors": 12,
+      "samplesPerBit": 38,
+      "observations": 21888,
+      "correct": 12,
+      "delta": 0.01
+    },
+    {
+      "n": 24,
+      "seed": 471,
+      "sensors": 12,
+      "samplesPerBit": 38,
+      "observations": 21888,
+      "correct": 12,
+      "delta": 0.01
+    }
+  ],
+  "rows": [
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.031995022996942346,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.031995022996942346,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.031995022996942346,
+        "evaluated": 9,
+        "excluded": 119,
+        "before": 0.031995022996942346,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 95,
+        "zeros": 30,
+        "hits": 83,
+        "queries": 19,
+        "storedCoefficients": 95,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 95,
+        "zeros": 506,
+        "hits": 103,
+        "queries": 515,
+        "storedCoefficients": 95,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.7763568394002505e-15
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 186,
+        "loss": 0.11622549315721406,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.13556666572325016,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 186,
+        "loss": 0.11622549315721406,
+        "evaluated": 5,
+        "excluded": 123,
+        "before": 0.13556666572325016,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 30,
+        "hits": 61,
+        "queries": 11,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 522,
+        "hits": 73,
+        "queries": 515,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 5.092158790985513e-16
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 121,
+        "loss": 0.16980087708962827,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.2894868500607306,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 121,
+        "loss": 0.16980087708962827,
+        "evaluated": 8,
+        "excluded": 120,
+        "before": 0.2894868500607306,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 30,
+        "hits": 67,
+        "queries": 17,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 510,
+        "hits": 85,
+        "queries": 515,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 4.996003610813204e-16
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.04088335409415311,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.04088335409415311,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.04088335409415311,
+        "evaluated": 8,
+        "excluded": 120,
+        "before": 0.04088335409415311,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 83,
+        "zeros": 30,
+        "hits": 69,
+        "queries": 17,
+        "storedCoefficients": 83,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 83,
+        "zeros": 510,
+        "hits": 87,
+        "queries": 515,
+        "storedCoefficients": 83,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 3.4416913763379853e-15
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.04120490001971788,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.04120490001971788,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.04120490001971788,
+        "evaluated": 9,
+        "excluded": 119,
+        "before": 0.04120490001971788,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 93,
+        "zeros": 30,
+        "hits": 81,
+        "queries": 19,
+        "storedCoefficients": 93,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 93,
+        "zeros": 506,
+        "hits": 101,
+        "queries": 515,
+        "storedCoefficients": 93,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.3322676295501878e-15
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.033894038810205473,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.033894038810205473,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.033894038810205473,
+        "evaluated": 7,
+        "excluded": 121,
+        "before": 0.033894038810205473,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 93,
+        "zeros": 30,
+        "hits": 77,
+        "queries": 15,
+        "storedCoefficients": 93,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 93,
+        "zeros": 514,
+        "hits": 93,
+        "queries": 515,
+        "storedCoefficients": 93,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.5543122344752192e-15
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.02051598615741801,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.02051598615741801,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.02051598615741801,
+        "evaluated": 6,
+        "excluded": 122,
+        "before": 0.02051598615741801,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 91,
+        "zeros": 30,
+        "hits": 73,
+        "queries": 13,
+        "storedCoefficients": 91,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 91,
+        "zeros": 518,
+        "hits": 87,
+        "queries": 515,
+        "storedCoefficients": 91,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 2.4424906541753444e-15
+    },
+    {
+      "n": 8,
+      "family": "low-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.03875416782167351,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03875416782167351,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.03875416782167351,
+        "evaluated": 6,
+        "excluded": 122,
+        "before": 0.03875416782167351,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 30,
+        "hits": 63,
+        "queries": 13,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 81,
+        "zeros": 518,
+        "hits": 77,
+        "queries": 515,
+        "storedCoefficients": 81,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 2.1094237467877974e-15
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 82,
+        "loss": 0.20246833621758004,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.23331833702747895,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 82,
+        "loss": 0.20246833621758004,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.23331833702747895,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2457,
+        "zeros": 510,
+        "hits": 2203,
+        "queries": 257,
+        "storedCoefficients": 2457,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2457,
+        "zeros": 510,
+        "hits": 2461,
+        "queries": 515,
+        "storedCoefficients": 2457,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 2.7755575615628914e-15
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.03635611475582379,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03635611475582379,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.03635611475582379,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03635611475582379,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2463,
+        "zeros": 510,
+        "hits": 2209,
+        "queries": 257,
+        "storedCoefficients": 2463,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2463,
+        "zeros": 510,
+        "hits": 2467,
+        "queries": 515,
+        "storedCoefficients": 2463,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 7.771561172376096e-16
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 68,
+        "loss": 0.1649651363574008,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.23434145269261053,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 68,
+        "loss": 0.1649651363574008,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.23434145269261053,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2473,
+        "zeros": 510,
+        "hits": 2219,
+        "queries": 257,
+        "storedCoefficients": 2473,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2473,
+        "zeros": 510,
+        "hits": 2477,
+        "queries": 515,
+        "storedCoefficients": 2473,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.3322676295501878e-15
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.03284836186982276,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03284836186982276,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.03284836186982276,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03284836186982276,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2473,
+        "zeros": 510,
+        "hits": 2219,
+        "queries": 257,
+        "storedCoefficients": 2473,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2473,
+        "zeros": 510,
+        "hits": 2477,
+        "queries": 515,
+        "storedCoefficients": 2473,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 8.881784197001252e-16
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 254,
+        "loss": 0.10664888279546403,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.10700385898695275,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 254,
+        "loss": 0.10664888279546403,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.10700385898695275,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2443,
+        "zeros": 510,
+        "hits": 2189,
+        "queries": 257,
+        "storedCoefficients": 2443,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2443,
+        "zeros": 510,
+        "hits": 2447,
+        "queries": 515,
+        "storedCoefficients": 2443,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 8.881784197001252e-16
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.07215941669641546,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.07215941669641546,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.07215941669641546,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.07215941669641546,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2485,
+        "zeros": 510,
+        "hits": 2231,
+        "queries": 257,
+        "storedCoefficients": 2485,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2485,
+        "zeros": 510,
+        "hits": 2489,
+        "queries": 515,
+        "storedCoefficients": 2485,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.2212453270876722e-15
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.03571237624256529,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03571237624256529,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.03571237624256529,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03571237624256529,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2459,
+        "zeros": 510,
+        "hits": 2205,
+        "queries": 257,
+        "storedCoefficients": 2459,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2459,
+        "zeros": 510,
+        "hits": 2463,
+        "queries": 515,
+        "storedCoefficients": 2459,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.3322676295501878e-15
+    },
+    {
+      "n": 8,
+      "family": "switching",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 16,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 157,
+        "loss": 0.10502046040205583,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.12063464162617021,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 157,
+        "loss": 0.10502046040205583,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.12063464162617021,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 2465,
+        "zeros": 510,
+        "hits": 2211,
+        "queries": 257,
+        "storedCoefficients": 2465,
+        "basisSlots": 510
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 2465,
+        "zeros": 510,
+        "hits": 2469,
+        "queries": 515,
+        "storedCoefficients": 2465,
+        "basisSlots": 510
+      },
+      "forward": {
+        "updates": 2558,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 9.992007221626409e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 82,
+        "loss": 0.13626059766579202,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14953532555264015,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 82,
+        "loss": 0.13626059766579202,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14953532555264015,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 437,
+        "zeros": 436,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 437,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 437,
+        "zeros": 436,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 437,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 1.1657341758564144e-15
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.1250912768000001,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1250912768000001,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.1250912768000001,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1250912768000001,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 432,
+        "zeros": 431,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 432,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 432,
+        "zeros": 431,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 432,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 9.992007221626409e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 168,
+        "loss": 0.13626059766579204,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1495353255526401,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 168,
+        "loss": 0.13626059766579204,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1495353255526401,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 430,
+        "zeros": 429,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 430,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 430,
+        "zeros": 429,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 430,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 8.881784197001252e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 83,
+        "loss": 0.12643026874327487,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 83,
+        "loss": 0.12643026874327487,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 441,
+        "zeros": 440,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 441,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 441,
+        "zeros": 440,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 441,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 4.440892098500626e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 254,
+        "loss": 0.14282974100674806,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1714324700224933,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 254,
+        "loss": 0.14282974100674806,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1714324700224933,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 447,
+        "zeros": 446,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 447,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 447,
+        "zeros": 446,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 447,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 9.992007221626409e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 145,
+        "loss": 0.13626059766579202,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14953532555264015,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 145,
+        "loss": 0.13626059766579202,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14953532555264015,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 440,
+        "zeros": 439,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 440,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 440,
+        "zeros": 439,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 440,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 7.771561172376096e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 27,
+        "loss": 0.1388612179589203,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 27,
+        "loss": 0.1388612179589203,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 459,
+        "zeros": 458,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 459,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 459,
+        "zeros": 458,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 459,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 9.43689570931383e-16
+    },
+    {
+      "n": 8,
+      "family": "high-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 157,
+        "loss": 0.13959814285348918,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 157,
+        "loss": 0.13959814285348918,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 8,
+        "nodes": 429,
+        "zeros": 428,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 429,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 8,
+        "nodes": 429,
+        "zeros": 428,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 429,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 510,
+        "peak": 256
+      },
+      "fullStates": 256,
+      "independentReference": true,
+      "maxError": 9.992007221626409e-16
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.07044422241256432,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.07044422241256432,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.07044422241256432,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.07044422241256432,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.6867397195928788e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.049426183158888914,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.049426183158888914,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.049426183158888914,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.049426183158888914,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 3.47499806707674e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.07786045345835935,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.07786045345835935,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.07786045345835935,
+        "evaluated": 3,
+        "excluded": 125,
+        "before": 0.07786045345835935,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 30,
+        "hits": 45,
+        "queries": 7,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 530,
+        "hits": 53,
+        "queries": 515,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.9095836023552692e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.05895483462897344,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.05895483462897344,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.05895483462897344,
+        "evaluated": 3,
+        "excluded": 125,
+        "before": 0.05895483462897344,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 30,
+        "hits": 45,
+        "queries": 7,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 530,
+        "hits": 53,
+        "queries": 515,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.653433028854124e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.039232974966326495,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.039232974966326495,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.039232974966326495,
+        "evaluated": 3,
+        "excluded": 125,
+        "before": 0.039232974966326495,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 30,
+        "hits": 45,
+        "queries": 7,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 530,
+        "hits": 53,
+        "queries": 515,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.6645352591003757e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.07569502842939557,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.07569502842939557,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.07569502842939557,
+        "evaluated": 3,
+        "excluded": 125,
+        "before": 0.07569502842939557,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 30,
+        "hits": 45,
+        "queries": 7,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 530,
+        "hits": 53,
+        "queries": 515,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.3314683517128287e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.05902051365504413,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.05902051365504413,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.05902051365504413,
+        "evaluated": 3,
+        "excluded": 125,
+        "before": 0.05902051365504413,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 30,
+        "hits": 45,
+        "queries": 7,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 69,
+        "zeros": 530,
+        "hits": 53,
+        "queries": 515,
+        "storedCoefficients": 69,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.631228568361621e-14
+    },
+    {
+      "n": 12,
+      "family": "low-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3887,
+        "loss": 0.10235157430719355,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.13141423097424854,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3887,
+        "loss": 0.10235157430719355,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.13141423097424854,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.8540724511240114e-14
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 536,
+        "loss": 0.12298049638471542,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18079864314442629,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 536,
+        "loss": 0.12298049638471542,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18079864314442629,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 39089,
+        "zeros": 8190,
+        "hits": 31155,
+        "queries": 257,
+        "storedCoefficients": 39089,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 39089,
+        "zeros": 8190,
+        "hits": 31413,
+        "queries": 515,
+        "storedCoefficients": 39089,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 4.773959005888173e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 2272,
+        "loss": 0.14697473194841584,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.2708976428439749,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 2272,
+        "loss": 0.14697473194841584,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.2708976428439749,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 37895,
+        "zeros": 8190,
+        "hits": 29961,
+        "queries": 257,
+        "storedCoefficients": 37895,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 37895,
+        "zeros": 8190,
+        "hits": 30219,
+        "queries": 515,
+        "storedCoefficients": 37895,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 4.107825191113079e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": null,
+        "loss": 0.03268176702346787,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03268176702346787,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": null,
+        "loss": 0.03268176702346787,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.03268176702346787,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 38717,
+        "zeros": 8190,
+        "hits": 30783,
+        "queries": 257,
+        "storedCoefficients": 38717,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 38717,
+        "zeros": 8190,
+        "hits": 31041,
+        "queries": 515,
+        "storedCoefficients": 38717,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 5.551115123125783e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 868,
+        "loss": 0.17035664712676454,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.198798482911974,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 868,
+        "loss": 0.17035664712676454,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.198798482911974,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 38153,
+        "zeros": 8190,
+        "hits": 30219,
+        "queries": 257,
+        "storedCoefficients": 38153,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 38153,
+        "zeros": 8190,
+        "hits": 30477,
+        "queries": 515,
+        "storedCoefficients": 38153,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.4988010832439613e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3560,
+        "loss": 0.1242130481931543,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.21719090523309026,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3560,
+        "loss": 0.1242130481931543,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.21719090523309026,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 39057,
+        "zeros": 8190,
+        "hits": 31123,
+        "queries": 257,
+        "storedCoefficients": 39057,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 39057,
+        "zeros": 8190,
+        "hits": 31381,
+        "queries": 515,
+        "storedCoefficients": 39057,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 3.9968028886505635e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 1388,
+        "loss": 0.10498466139599452,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.10703421977774064,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 1388,
+        "loss": 0.10498466139599452,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.10703421977774064,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 38745,
+        "zeros": 8190,
+        "hits": 30811,
+        "queries": 257,
+        "storedCoefficients": 38745,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 38745,
+        "zeros": 8190,
+        "hits": 31069,
+        "queries": 515,
+        "storedCoefficients": 38745,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 4.218847493575595e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3947,
+        "loss": 0.09222607433766519,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.09321914436647893,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3947,
+        "loss": 0.09222607433766519,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.09321914436647893,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 38843,
+        "zeros": 8190,
+        "hits": 30909,
+        "queries": 257,
+        "storedCoefficients": 38843,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 38843,
+        "zeros": 8190,
+        "hits": 31167,
+        "queries": 515,
+        "storedCoefficients": 38843,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.1094237467877974e-15
+    },
+    {
+      "n": 12,
+      "family": "switching",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 2976,
+        "loss": 0.1498015723177007,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.15687326286163772,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 2976,
+        "loss": 0.1498015723177007,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.15687326286163772,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 38451,
+        "zeros": 8190,
+        "hits": 30517,
+        "queries": 257,
+        "storedCoefficients": 38451,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 38451,
+        "zeros": 8190,
+        "hits": 30775,
+        "queries": 515,
+        "storedCoefficients": 38451,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.6653345369377348e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 536,
+        "loss": 0.13626059766579207,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1495353255526401,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 536,
+        "loss": 0.13626059766579207,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1495353255526401,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1029,
+        "zeros": 1028,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1029,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1029,
+        "zeros": 1028,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1029,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.3037127760972e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 2272,
+        "loss": 0.13249771379277828,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 2272,
+        "loss": 0.13249771379277828,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1030,
+        "zeros": 1029,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1030,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1030,
+        "zeros": 1029,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1030,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.9976021664879227e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3390,
+        "loss": 0.13930196331646316,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.15967321105487725,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3390,
+        "loss": 0.13930196331646316,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.15967321105487725,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 996,
+        "zeros": 995,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 996,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 996,
+        "zeros": 995,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 996,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.3877787807814457e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 868,
+        "loss": 0.13959814285348918,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 868,
+        "loss": 0.13959814285348918,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.16066047617829704,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1051,
+        "zeros": 1050,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1051,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1051,
+        "zeros": 1050,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1051,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.9984014443252818e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3560,
+        "loss": 0.14282974100674806,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1714324700224933,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3560,
+        "loss": 0.14282974100674806,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1714324700224933,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1017,
+        "zeros": 1016,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1017,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1017,
+        "zeros": 1016,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1017,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.7755575615628914e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 1388,
+        "loss": 0.13595470796614037,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14851569322046776,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 1388,
+        "loss": 0.13595470796614037,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14851569322046776,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1052,
+        "zeros": 1051,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1052,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1052,
+        "zeros": 1051,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1052,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.220446049250313e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 3947,
+        "loss": 0.14595875530822974,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409933,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 3947,
+        "loss": 0.14595875530822974,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409933,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1023,
+        "zeros": 1022,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1023,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1023,
+        "zeros": 1022,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1023,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 2.886579864025407e-15
+    },
+    {
+      "n": 12,
+      "family": "high-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 12,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 226,
+        "loss": 0.13249771379277828,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 226,
+        "loss": 0.13249771379277828,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1369923793092609,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 1012,
+        "zeros": 1011,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 1012,
+        "basisSlots": 390
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 1012,
+        "zeros": 1011,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 1012,
+        "basisSlots": 390
+      },
+      "forward": {
+        "updates": 8190,
+        "peak": 4096
+      },
+      "fullStates": 4096,
+      "independentReference": true,
+      "maxError": 1.5543122344752192e-15
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 10368787,
+        "loss": 0.13436871596555952,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18638016428607185,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 10368787,
+        "loss": 0.13436871596555952,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.18638016428607185,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 5374848,
+        "loss": 0.18282514526141813,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.23753859121969007,
+        "maxExcludedGain": 2.7755575615628914e-17
+      },
+      "screened": {
+        "mask": 5374848,
+        "loss": 0.18282514526141813,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.23753859121969007,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 5280186,
+        "loss": 0.17451374928529603,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.24384150260915438,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 5280186,
+        "loss": 0.17451374928529603,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.24384150260915438,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 14654914,
+        "loss": 0.12034074854509945,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.20021452804195872,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 14654914,
+        "loss": 0.12034074854509945,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.20021452804195872,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 9803055,
+        "loss": 0.27956386690808077,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 9803055,
+        "loss": 0.27956386690808077,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 12682089,
+        "loss": 0.1209154653377332,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.19083456698612267,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 12682089,
+        "loss": 0.1209154653377332,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.19083456698612267,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 12119616,
+        "loss": 0.12017600507806572,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.14228522762984586,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 12119616,
+        "loss": 0.12017600507806572,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.14228522762984586,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "low-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 8,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 16196653,
+        "loss": 0.09684968548030717,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.11212405998593744,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 16196653,
+        "loss": 0.09684968548030717,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.11212405998593744,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 30,
+        "hits": 25,
+        "queries": 5,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "exhaustiveMetrics": {
+        "rank": 4,
+        "nodes": 51,
+        "zeros": 534,
+        "hits": 31,
+        "queries": 515,
+        "storedCoefficients": 51,
+        "basisSlots": 270
+      },
+      "forward": {
+        "updates": 94,
+        "peak": 16
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 17017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 7471706,
+        "loss": 0.16247080352569018,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 7471706,
+        "loss": 0.16247080352569018,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 27017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 1751051,
+        "loss": 0.14365946894266052,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 1751051,
+        "loss": 0.14365946894266052,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 37017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 7770336,
+        "loss": 0.15147258956035642,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 7770336,
+        "loss": 0.15147258956035642,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 47017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 8607207,
+        "loss": 0.14170360881184207,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 8607207,
+        "loss": 0.14170360881184207,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 57017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 2959725,
+        "loss": 0.1418533465518885,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 2959725,
+        "loss": 0.1418533465518885,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 67017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 10490304,
+        "loss": 0.1182433729653036,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 10490304,
+        "loss": 0.1182433729653036,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 77017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 2092463,
+        "loss": 0.14333246693136792,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 2092463,
+        "loss": 0.14333246693136792,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "switching",
+      "seed": 87017,
+      "taskInSpan": false,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 16099646,
+        "loss": 0.15665899634569885,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.3,
+        "maxExcludedGain": 5.551115123125783e-17
+      },
+      "screened": {
+        "mask": 16099646,
+        "loss": 0.15665899634569885,
+        "evaluated": 2,
+        "excluded": 126,
+        "before": 0.3,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8193,
+        "hits": 4101,
+        "queries": 5,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 12,
+        "nodes": 12290,
+        "zeros": 8701,
+        "hits": 4104,
+        "queries": 516,
+        "storedCoefficients": 12290,
+        "basisSlots": 750
+      },
+      "forward": {
+        "updates": 57342,
+        "peak": 4096
+      },
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 17017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 9848326,
+        "loss": 0.1459587553082298,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409928,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 9848326,
+        "loss": 0.1459587553082298,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409928,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2563,
+        "zeros": 2562,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2563,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2563,
+        "zeros": 2562,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2563,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 27017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 7812898,
+        "loss": 0.14780000000000013,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.20173984890390712,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 7812898,
+        "loss": 0.14780000000000013,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.20173984890390712,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2579,
+        "zeros": 2578,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2579,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2579,
+        "zeros": 2578,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2579,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 37017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 11019299,
+        "loss": 0.13930196331646316,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1596732110548773,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 11019299,
+        "loss": 0.13930196331646316,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1596732110548773,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2560,
+        "zeros": 2559,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2560,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2560,
+        "zeros": 2559,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2560,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 47017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 4876695,
+        "loss": 0.14568108116299977,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18093693720999904,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 4876695,
+        "loss": 0.14568108116299977,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18093693720999904,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2561,
+        "zeros": 2560,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2561,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2561,
+        "zeros": 2560,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2561,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 57017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 8924494,
+        "loss": 0.14254296339294545,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1704765446431512,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 8924494,
+        "loss": 0.14254296339294545,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.1704765446431512,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2553,
+        "zeros": 2552,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2553,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2553,
+        "zeros": 2552,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2553,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 67017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 9190412,
+        "loss": 0.14595875530822974,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409933,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 9190412,
+        "loss": 0.14595875530822974,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.18186251769409933,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2556,
+        "zeros": 2555,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2556,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2556,
+        "zeros": 2555,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2556,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 77017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 4926431,
+        "loss": 0.1478,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.2112078191403015,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 4926431,
+        "loss": 0.1478,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.2112078191403015,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2562,
+        "zeros": 2561,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2562,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2562,
+        "zeros": 2561,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2562,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    },
+    {
+      "n": 24,
+      "family": "high-rank",
+      "seed": 87017,
+      "taskInSpan": true,
+      "history": 24,
+      "candidates": 128,
+      "exhaustive": {
+        "mask": 6284819,
+        "loss": 0.14780000000000004,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.19106527507520482,
+        "maxExcludedGain": 0
+      },
+      "screened": {
+        "mask": 6284819,
+        "loss": 0.14780000000000004,
+        "evaluated": 128,
+        "excluded": 0,
+        "before": 0.19106527507520482,
+        "maxExcludedGain": 0
+      },
+      "screenedMetrics": {
+        "rank": 24,
+        "nodes": 2557,
+        "zeros": 2556,
+        "hits": 257,
+        "queries": 257,
+        "storedCoefficients": 2557,
+        "basisSlots": 750
+      },
+      "exhaustiveMetrics": {
+        "rank": 24,
+        "nodes": 2557,
+        "zeros": 2556,
+        "hits": 515,
+        "queries": 515,
+        "storedCoefficients": 2557,
+        "basisSlots": 750
+      },
+      "forward": null,
+      "fullStates": 16777216,
+      "independentReference": false,
+      "maxError": 0
+    }
+  ]
+}

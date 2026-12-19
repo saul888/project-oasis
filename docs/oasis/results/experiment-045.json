@@ -1,0 +1,5842 @@
+{
+  "execution": "connector runtime; CI verification separate",
+  "tasks": 144,
+  "referenceQueries": 116998,
+  "endpointTests": 25368,
+  "certifiedNoQuery": 60,
+  "optimalBetter": 13,
+  "total": {
+    "optimal": {
+      "worstCostSum": 1108,
+      "meanCostSum": 703.1205873248658,
+      "meanReadsSum": 237.14053757174688,
+      "nodes": 87785,
+      "branches": 136497,
+      "rangeCalls": 91488
+    },
+    "width": {
+      "worstCostSum": 1137,
+      "meanCostSum": 589.1056348958723,
+      "meanReadsSum": 226.40431021897427,
+      "nodes": 2228,
+      "branches": 1042,
+      "rangeCalls": 7382
+    },
+    "weight": {
+      "worstCostSum": 1138,
+      "meanCostSum": 587.5167556591671,
+      "meanReadsSum": 228.9079775661199,
+      "nodes": 2250,
+      "branches": 1053,
+      "rangeCalls": 7448
+    },
+    "cheapest": {
+      "worstCostSum": 1224,
+      "meanCostSum": 705.816478426947,
+      "meanReadsSum": 278.47340312654626,
+      "nodes": 3864,
+      "branches": 1860,
+      "rangeCalls": 10680
+    }
+  },
+  "large": [
+    {
+      "n": 24,
+      "seed": 45101,
+      "reads": 3,
+      "paid": 3,
+      "rankCalls": 1152,
+      "jobVisits": 6716,
+      "rangeCalls": 94
+    },
+    {
+      "n": 24,
+      "seed": 45102,
+      "reads": 9,
+      "paid": 20,
+      "rankCalls": 3061,
+      "jobVisits": 25124,
+      "rangeCalls": 262
+    },
+    {
+      "n": 48,
+      "seed": 45101,
+      "reads": 25,
+      "paid": 55,
+      "rankCalls": 37113,
+      "jobVisits": 374121,
+      "rangeCalls": 1376
+    },
+    {
+      "n": 48,
+      "seed": 45102,
+      "reads": 13,
+      "paid": 37,
+      "rankCalls": 22615,
+      "jobVisits": 174155,
+      "rangeCalls": 820
+    }
+  ],
+  "rows": [
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 0,
+      "support": 16,
+      "B": 0,
+      "optimal": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 72,
+        "branches": 48,
+        "rangeCalls": 72
+      },
+      "width": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 8,
+        "meanCost": 5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 1,
+      "support": 16,
+      "B": 0,
+      "optimal": {
+        "worst": 7,
+        "meanCost": 5,
+        "meanReads": 1.5,
+        "nodes": 72,
+        "branches": 54,
+        "rangeCalls": 72
+      },
+      "width": {
+        "worst": 8,
+        "meanCost": 5.5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      },
+      "weight": {
+        "worst": 8,
+        "meanCost": 5.5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      },
+      "cheapest": {
+        "worst": 11,
+        "meanCost": 9,
+        "meanReads": 3.5,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 45
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 2,
+      "support": 16,
+      "B": 0,
+      "optimal": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 60,
+        "branches": 43,
+        "rangeCalls": 60
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "weight": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 10,
+        "meanReads": 2.75,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 33
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 0,
+      "support": 5,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 1,
+      "support": 5,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 2,
+      "support": 5,
+      "B": 0,
+      "optimal": {
+        "worst": 6,
+        "meanCost": 5,
+        "meanReads": 1.8,
+        "nodes": 40,
+        "branches": 24,
+        "rangeCalls": 44
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 8,
+        "meanReads": 2.4,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 8,
+        "meanReads": 2.4,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 9.2,
+        "meanReads": 2.8,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 21
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 0,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 1,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 2,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 0,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 1,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 2,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45001,
+      "task": 0,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45001,
+      "task": 1,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 4,
+        "meanCost": 4,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "width": {
+        "worst": 4,
+        "meanCost": 4,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "weight": {
+        "worst": 4,
+        "meanCost": 4,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "cheapest": {
+        "worst": 4,
+        "meanCost": 4,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45001,
+      "task": 2,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45002,
+      "task": 0,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45002,
+      "task": 1,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45002,
+      "task": 2,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 5,
+        "meanCost": 5,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "width": {
+        "worst": 5,
+        "meanCost": 5,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "weight": {
+        "worst": 5,
+        "meanCost": 5,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "cheapest": {
+        "worst": 5,
+        "meanCost": 5,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45003,
+      "task": 0,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45003,
+      "task": 1,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45003,
+      "task": 2,
+      "support": 1,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45004,
+      "task": 0,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45004,
+      "task": 1,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 45004,
+      "task": 2,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45001,
+      "task": 0,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45001,
+      "task": 1,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45001,
+      "task": 2,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45002,
+      "task": 0,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 5,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 8,
+        "branches": 4,
+        "rangeCalls": 8
+      },
+      "width": {
+        "worst": 5,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      },
+      "weight": {
+        "worst": 5,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      },
+      "cheapest": {
+        "worst": 5,
+        "meanCost": 3.5,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45002,
+      "task": 1,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 5,
+        "meanCost": 3.5,
+        "meanReads": 1.5,
+        "nodes": 8,
+        "branches": 4,
+        "rangeCalls": 8
+      },
+      "width": {
+        "worst": 5,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      },
+      "weight": {
+        "worst": 5,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      },
+      "cheapest": {
+        "worst": 5,
+        "meanCost": 3.5,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 7
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45002,
+      "task": 2,
+      "support": 4,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45003,
+      "task": 0,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45003,
+      "task": 1,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 24,
+        "branches": 15,
+        "rangeCalls": 24
+      },
+      "width": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 11
+      },
+      "weight": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 11
+      },
+      "cheapest": {
+        "worst": 11,
+        "meanCost": 9,
+        "meanReads": 2.5,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 19
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45003,
+      "task": 2,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45004,
+      "task": 0,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 5.75,
+        "meanReads": 1.75,
+        "nodes": 20,
+        "branches": 12,
+        "rangeCalls": 20
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 6.25,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 6.25,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "cheapest": {
+        "worst": 11,
+        "meanCost": 5.75,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45004,
+      "task": 1,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "shift",
+      "seed": 45004,
+      "task": 2,
+      "support": 8,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45001,
+      "task": 0,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 72,
+        "branches": 48,
+        "rangeCalls": 72
+      },
+      "width": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 6,
+        "meanCost": 4,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 8,
+        "meanCost": 5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45001,
+      "task": 1,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 7,
+        "meanCost": 5,
+        "meanReads": 1.5,
+        "nodes": 72,
+        "branches": 54,
+        "rangeCalls": 72
+      },
+      "width": {
+        "worst": 8,
+        "meanCost": 5.5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      },
+      "weight": {
+        "worst": 8,
+        "meanCost": 5.5,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      },
+      "cheapest": {
+        "worst": 11,
+        "meanCost": 9,
+        "meanReads": 3.5,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 45
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45001,
+      "task": 2,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 60,
+        "branches": 43,
+        "rangeCalls": 60
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "weight": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 19
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 10,
+        "meanReads": 2.75,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 33
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45002,
+      "task": 0,
+      "support": 15,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45002,
+      "task": 1,
+      "support": 15,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45002,
+      "task": 2,
+      "support": 15,
+      "B": 2,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 8.333333333333334,
+        "meanReads": 2.466666666666667,
+        "nodes": 74,
+        "branches": 70,
+        "rangeCalls": 74
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 8.333333333333334,
+        "meanReads": 2.466666666666667,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 29
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 8.333333333333334,
+        "meanReads": 2.466666666666667,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 29
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 12,
+        "meanReads": 3.4,
+        "nodes": 21,
+        "branches": 10,
+        "rangeCalls": 43
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45003,
+      "task": 0,
+      "support": 7,
+      "B": 2,
+      "optimal": {
+        "worst": 12,
+        "meanCost": 7,
+        "meanReads": 1.8571428571428572,
+        "nodes": 20,
+        "branches": 12,
+        "rangeCalls": 20
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 7.142857142857143,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 12,
+        "meanCost": 7.142857142857143,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "cheapest": {
+        "worst": 12,
+        "meanCost": 6.714285714285714,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45003,
+      "task": 1,
+      "support": 7,
+      "B": 2,
+      "optimal": {
+        "worst": 10,
+        "meanCost": 6.285714285714286,
+        "meanReads": 1.8571428571428572,
+        "nodes": 20,
+        "branches": 12,
+        "rangeCalls": 20
+      },
+      "width": {
+        "worst": 10,
+        "meanCost": 6.285714285714286,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 10,
+        "meanCost": 6.285714285714286,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 5.428571428571429,
+        "meanReads": 1.8571428571428572,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45003,
+      "task": 2,
+      "support": 7,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45004,
+      "task": 0,
+      "support": 4,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45004,
+      "task": 1,
+      "support": 4,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 4,
+      "family": "slack",
+      "seed": 45004,
+      "task": 2,
+      "support": 4,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 0,
+      "support": 14,
+      "B": 0,
+      "optimal": {
+        "worst": 8,
+        "meanCost": 6.428571428571429,
+        "meanReads": 2.7142857142857144,
+        "nodes": 72,
+        "branches": 67,
+        "rangeCalls": 73
+      },
+      "width": {
+        "worst": 9,
+        "meanCost": 5.642857142857143,
+        "meanReads": 2.7857142857142856,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 33
+      },
+      "weight": {
+        "worst": 9,
+        "meanCost": 5.642857142857143,
+        "meanReads": 2.7857142857142856,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 33
+      },
+      "cheapest": {
+        "worst": 9,
+        "meanCost": 5.5,
+        "meanReads": 3.0714285714285716,
+        "nodes": 17,
+        "branches": 8,
+        "rangeCalls": 37
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 1,
+      "support": 14,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 2,
+      "support": 14,
+      "B": 0,
+      "optimal": {
+        "worst": 4,
+        "meanCost": 3.142857142857143,
+        "meanReads": 1.5714285714285714,
+        "nodes": 40,
+        "branches": 22,
+        "rangeCalls": 52
+      },
+      "width": {
+        "worst": 4,
+        "meanCost": 3.142857142857143,
+        "meanReads": 1.5714285714285714,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 4,
+        "meanCost": 3.142857142857143,
+        "meanReads": 1.5714285714285714,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 4,
+        "meanCost": 3.142857142857143,
+        "meanReads": 1.5714285714285714,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 0,
+      "support": 32,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 1,
+      "support": 32,
+      "B": 0,
+      "optimal": {
+        "worst": 16,
+        "meanCost": 7.875,
+        "meanReads": 1.875,
+        "nodes": 144,
+        "branches": 111,
+        "rangeCalls": 144
+      },
+      "width": {
+        "worst": 16,
+        "meanCost": 6.625,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "weight": {
+        "worst": 16,
+        "meanCost": 6.625,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "cheapest": {
+        "worst": 19,
+        "meanCost": 9.625,
+        "meanReads": 2.875,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 51
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 2,
+      "support": 32,
+      "B": 0,
+      "optimal": {
+        "worst": 19,
+        "meanCost": 15.625,
+        "meanReads": 3.875,
+        "nodes": 211,
+        "branches": 246,
+        "rangeCalls": 211
+      },
+      "width": {
+        "worst": 19,
+        "meanCost": 10.25,
+        "meanReads": 3.25,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 61
+      },
+      "weight": {
+        "worst": 19,
+        "meanCost": 10.25,
+        "meanReads": 3.25,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 61
+      },
+      "cheapest": {
+        "worst": 19,
+        "meanCost": 12.75,
+        "meanReads": 3.75,
+        "nodes": 35,
+        "branches": 17,
+        "rangeCalls": 77
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 0,
+      "support": 10,
+      "B": 0,
+      "optimal": {
+        "worst": 8,
+        "meanCost": 7.8,
+        "meanReads": 2,
+        "nodes": 126,
+        "branches": 94,
+        "rangeCalls": 220
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 10.2,
+        "meanReads": 2.4,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 41
+      },
+      "weight": {
+        "worst": 12,
+        "meanCost": 8.2,
+        "meanReads": 2,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 31
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 11.6,
+        "meanReads": 3.2,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 51
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 1,
+      "support": 10,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 2,
+      "support": 10,
+      "B": 0,
+      "optimal": {
+        "worst": 9,
+        "meanCost": 5.8,
+        "meanReads": 1.9,
+        "nodes": 108,
+        "branches": 76,
+        "rangeCalls": 216
+      },
+      "width": {
+        "worst": 9,
+        "meanCost": 5.8,
+        "meanReads": 1.9,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 31
+      },
+      "weight": {
+        "worst": 9,
+        "meanCost": 5.6,
+        "meanReads": 1.9,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 31
+      },
+      "cheapest": {
+        "worst": 9,
+        "meanCost": 6.6,
+        "meanReads": 2.4,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 41
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 0,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 10,
+        "meanCost": 7.717391304347826,
+        "meanReads": 4.456521739130435,
+        "nodes": 598,
+        "branches": 904,
+        "rangeCalls": 646
+      },
+      "width": {
+        "worst": 10,
+        "meanCost": 7.565217391304348,
+        "meanReads": 4.304347826086956,
+        "nodes": 45,
+        "branches": 22,
+        "rangeCalls": 131
+      },
+      "weight": {
+        "worst": 10,
+        "meanCost": 7.217391304347826,
+        "meanReads": 4.608695652173913,
+        "nodes": 51,
+        "branches": 25,
+        "rangeCalls": 145
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 7.326086956521739,
+        "meanReads": 4.782608695652174,
+        "nodes": 59,
+        "branches": 29,
+        "rangeCalls": 153
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 1,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 14,
+        "meanCost": 12.304347826086957,
+        "meanReads": 4.086956521739131,
+        "nodes": 574,
+        "branches": 827,
+        "rangeCalls": 631
+      },
+      "width": {
+        "worst": 14,
+        "meanCost": 9.934782608695652,
+        "meanReads": 4.130434782608695,
+        "nodes": 39,
+        "branches": 19,
+        "rangeCalls": 125
+      },
+      "weight": {
+        "worst": 14,
+        "meanCost": 9.58695652173913,
+        "meanReads": 4.065217391304348,
+        "nodes": 37,
+        "branches": 18,
+        "rangeCalls": 121
+      },
+      "cheapest": {
+        "worst": 16,
+        "meanCost": 9.978260869565217,
+        "meanReads": 4.6521739130434785,
+        "nodes": 53,
+        "branches": 26,
+        "rangeCalls": 143
+      }
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 2,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 9,
+        "meanCost": 5.6521739130434785,
+        "meanReads": 2.152173913043478,
+        "nodes": 404,
+        "branches": 343,
+        "rangeCalls": 426
+      },
+      "width": {
+        "worst": 9,
+        "meanCost": 3.608695652173913,
+        "meanReads": 1.9782608695652173,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 37
+      },
+      "weight": {
+        "worst": 9,
+        "meanCost": 3.608695652173913,
+        "meanReads": 1.9782608695652173,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 37
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 4.260869565217392,
+        "meanReads": 2.9130434782608696,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 69
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45001,
+      "task": 0,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "width": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "weight": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "cheapest": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45001,
+      "task": 1,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45001,
+      "task": 2,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "width": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "weight": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      },
+      "cheapest": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 5
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45002,
+      "task": 0,
+      "support": 8,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45002,
+      "task": 1,
+      "support": 8,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45002,
+      "task": 2,
+      "support": 8,
+      "B": 0,
+      "optimal": {
+        "worst": 15,
+        "meanCost": 11.25,
+        "meanReads": 2.25,
+        "nodes": 26,
+        "branches": 18,
+        "rangeCalls": 26
+      },
+      "width": {
+        "worst": 15,
+        "meanCost": 8.75,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 15,
+        "meanCost": 8.75,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 13.75,
+        "meanReads": 2.75,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 21
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45003,
+      "task": 0,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45003,
+      "task": 1,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45003,
+      "task": 2,
+      "support": 3,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45004,
+      "task": 0,
+      "support": 6,
+      "B": 0,
+      "optimal": {
+        "worst": 5,
+        "meanCost": 3.6666666666666665,
+        "meanReads": 2.3333333333333335,
+        "nodes": 23,
+        "branches": 15,
+        "rangeCalls": 24
+      },
+      "width": {
+        "worst": 5,
+        "meanCost": 2.5,
+        "meanReads": 1.8333333333333333,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 5,
+        "meanCost": 3,
+        "meanReads": 2.3333333333333335,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 17
+      },
+      "cheapest": {
+        "worst": 5,
+        "meanCost": 3,
+        "meanReads": 2.3333333333333335,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 17
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45004,
+      "task": 1,
+      "support": 6,
+      "B": 0,
+      "optimal": {
+        "worst": 12,
+        "meanCost": 9.666666666666666,
+        "meanReads": 2.3333333333333335,
+        "nodes": 23,
+        "branches": 15,
+        "rangeCalls": 24
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 7.166666666666667,
+        "meanReads": 1.8333333333333333,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 12,
+        "meanCost": 8.666666666666666,
+        "meanReads": 2.3333333333333335,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 17
+      },
+      "cheapest": {
+        "worst": 12,
+        "meanCost": 8.666666666666666,
+        "meanReads": 2.3333333333333335,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 17
+      }
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 45004,
+      "task": 2,
+      "support": 6,
+      "B": 0,
+      "optimal": {
+        "worst": 7,
+        "meanCost": 5.333333333333333,
+        "meanReads": 2,
+        "nodes": 20,
+        "branches": 12,
+        "rangeCalls": 20
+      },
+      "width": {
+        "worst": 7,
+        "meanCost": 3.5,
+        "meanReads": 1.8333333333333333,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "weight": {
+        "worst": 7,
+        "meanCost": 3.5,
+        "meanReads": 1.8333333333333333,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      },
+      "cheapest": {
+        "worst": 7,
+        "meanCost": 3.5,
+        "meanReads": 1.8333333333333333,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 13
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45001,
+      "task": 0,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 10,
+        "meanCost": 8.25,
+        "meanReads": 3,
+        "nodes": 75,
+        "branches": 76,
+        "rangeCalls": 75
+      },
+      "width": {
+        "worst": 10,
+        "meanCost": 8,
+        "meanReads": 3.5,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 45
+      },
+      "weight": {
+        "worst": 10,
+        "meanCost": 8,
+        "meanReads": 3.5,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 45
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 8,
+        "meanReads": 3.5,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 45
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45001,
+      "task": 1,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 9
+      },
+      "width": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 9
+      },
+      "weight": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 9
+      },
+      "cheapest": {
+        "worst": 1,
+        "meanCost": 1,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 9
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45001,
+      "task": 2,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 4.75,
+        "meanReads": 1.875,
+        "nodes": 48,
+        "branches": 32,
+        "rangeCalls": 48
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 4.375,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 21
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 4.375,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 21
+      },
+      "cheapest": {
+        "worst": 11,
+        "meanCost": 4.25,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 21
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45002,
+      "task": 0,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 14,
+        "meanCost": 7.3125,
+        "meanReads": 1.9375,
+        "nodes": 336,
+        "branches": 271,
+        "rangeCalls": 336
+      },
+      "width": {
+        "worst": 14,
+        "meanCost": 3.625,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 41
+      },
+      "weight": {
+        "worst": 14,
+        "meanCost": 3.625,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 41
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 4.0625,
+        "meanReads": 2.9375,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 73
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45002,
+      "task": 1,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45002,
+      "task": 2,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 19,
+        "meanCost": 13,
+        "meanReads": 3.5,
+        "nodes": 573,
+        "branches": 806,
+        "rangeCalls": 573
+      },
+      "width": {
+        "worst": 20,
+        "meanCost": 12.5,
+        "meanReads": 3.75,
+        "nodes": 45,
+        "branches": 22,
+        "rangeCalls": 113
+      },
+      "weight": {
+        "worst": 20,
+        "meanCost": 12.5,
+        "meanReads": 3.75,
+        "nodes": 45,
+        "branches": 22,
+        "rangeCalls": 113
+      },
+      "cheapest": {
+        "worst": 20,
+        "meanCost": 13.25,
+        "meanReads": 4.5,
+        "nodes": 59,
+        "branches": 29,
+        "rangeCalls": 149
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45003,
+      "task": 0,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 21,
+        "meanCost": 11.625,
+        "meanReads": 2.9375,
+        "nodes": 588,
+        "branches": 616,
+        "rangeCalls": 588
+      },
+      "width": {
+        "worst": 21,
+        "meanCost": 8.4375,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 41
+      },
+      "weight": {
+        "worst": 21,
+        "meanCost": 8.4375,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 41
+      },
+      "cheapest": {
+        "worst": 25,
+        "meanCost": 15.0625,
+        "meanReads": 3.8125,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 125
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45003,
+      "task": 1,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45003,
+      "task": 2,
+      "support": 64,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45004,
+      "task": 0,
+      "support": 32,
+      "B": 4,
+      "optimal": {
+        "worst": 4,
+        "meanCost": 2,
+        "meanReads": 1.75,
+        "nodes": 180,
+        "branches": 138,
+        "rangeCalls": 180
+      },
+      "width": {
+        "worst": 4,
+        "meanCost": 2,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 25
+      },
+      "weight": {
+        "worst": 4,
+        "meanCost": 2,
+        "meanReads": 1.75,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 25
+      },
+      "cheapest": {
+        "worst": 8,
+        "meanCost": 3,
+        "meanReads": 2.25,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 41
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45004,
+      "task": 1,
+      "support": 32,
+      "B": 4,
+      "optimal": {
+        "worst": 8,
+        "meanCost": 5,
+        "meanReads": 1.875,
+        "nodes": 144,
+        "branches": 109,
+        "rangeCalls": 144
+      },
+      "width": {
+        "worst": 8,
+        "meanCost": 2.5,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "weight": {
+        "worst": 8,
+        "meanCost": 2.5,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 3,
+        "meanReads": 2.125,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 37
+      }
+    },
+    {
+      "n": 6,
+      "family": "shift",
+      "seed": 45004,
+      "task": 2,
+      "support": 32,
+      "B": 4,
+      "optimal": {
+        "worst": 10,
+        "meanCost": 5.3125,
+        "meanReads": 2.6875,
+        "nodes": 212,
+        "branches": 177,
+        "rangeCalls": 212
+      },
+      "width": {
+        "worst": 10,
+        "meanCost": 2.8125,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 31
+      },
+      "weight": {
+        "worst": 10,
+        "meanCost": 2.8125,
+        "meanReads": 1.9375,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 31
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 3.0625,
+        "meanReads": 2.1875,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 37
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45001,
+      "task": 0,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 9,
+        "meanCost": 6.125,
+        "meanReads": 2.625,
+        "nodes": 77,
+        "branches": 75,
+        "rangeCalls": 77
+      },
+      "width": {
+        "worst": 9,
+        "meanCost": 6,
+        "meanReads": 2.875,
+        "nodes": 17,
+        "branches": 8,
+        "rangeCalls": 35
+      },
+      "weight": {
+        "worst": 9,
+        "meanCost": 6,
+        "meanReads": 2.875,
+        "nodes": 17,
+        "branches": 8,
+        "rangeCalls": 35
+      },
+      "cheapest": {
+        "worst": 9,
+        "meanCost": 6.5,
+        "meanReads": 3.375,
+        "nodes": 21,
+        "branches": 10,
+        "rangeCalls": 43
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45001,
+      "task": 1,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45001,
+      "task": 2,
+      "support": 16,
+      "B": 2,
+      "optimal": {
+        "worst": 4,
+        "meanCost": 3,
+        "meanReads": 1.5,
+        "nodes": 24,
+        "branches": 13,
+        "rangeCalls": 42
+      },
+      "width": {
+        "worst": 4,
+        "meanCost": 3,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 4,
+        "meanCost": 3,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 4,
+        "meanCost": 3,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45002,
+      "task": 0,
+      "support": 32,
+      "B": 2,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45002,
+      "task": 1,
+      "support": 32,
+      "B": 2,
+      "optimal": {
+        "worst": 16,
+        "meanCost": 7.875,
+        "meanReads": 1.875,
+        "nodes": 144,
+        "branches": 111,
+        "rangeCalls": 144
+      },
+      "width": {
+        "worst": 16,
+        "meanCost": 6.625,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "weight": {
+        "worst": 16,
+        "meanCost": 6.625,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 29
+      },
+      "cheapest": {
+        "worst": 19,
+        "meanCost": 9.625,
+        "meanReads": 2.875,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 51
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45002,
+      "task": 2,
+      "support": 32,
+      "B": 2,
+      "optimal": {
+        "worst": 19,
+        "meanCost": 15.625,
+        "meanReads": 3.875,
+        "nodes": 211,
+        "branches": 246,
+        "rangeCalls": 211
+      },
+      "width": {
+        "worst": 19,
+        "meanCost": 10.25,
+        "meanReads": 3.25,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 61
+      },
+      "weight": {
+        "worst": 19,
+        "meanCost": 10.25,
+        "meanReads": 3.25,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 61
+      },
+      "cheapest": {
+        "worst": 19,
+        "meanCost": 12.75,
+        "meanReads": 3.75,
+        "nodes": 35,
+        "branches": 17,
+        "rangeCalls": 77
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45003,
+      "task": 0,
+      "support": 52,
+      "B": 2,
+      "optimal": {
+        "worst": 19,
+        "meanCost": 13.192307692307692,
+        "meanReads": 3.230769230769231,
+        "nodes": 622,
+        "branches": 764,
+        "rangeCalls": 631
+      },
+      "width": {
+        "worst": 19,
+        "meanCost": 11.346153846153847,
+        "meanReads": 3.230769230769231,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 83
+      },
+      "weight": {
+        "worst": 19,
+        "meanCost": 11.346153846153847,
+        "meanReads": 3.230769230769231,
+        "nodes": 23,
+        "branches": 11,
+        "rangeCalls": 83
+      },
+      "cheapest": {
+        "worst": 22,
+        "meanCost": 14.25,
+        "meanReads": 4.326923076923077,
+        "nodes": 49,
+        "branches": 24,
+        "rangeCalls": 131
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45003,
+      "task": 1,
+      "support": 52,
+      "B": 2,
+      "optimal": {
+        "worst": 12,
+        "meanCost": 5.173076923076923,
+        "meanReads": 1.8461538461538463,
+        "nodes": 384,
+        "branches": 328,
+        "rangeCalls": 394
+      },
+      "width": {
+        "worst": 12,
+        "meanCost": 4.384615384615385,
+        "meanReads": 1.6538461538461537,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 37
+      },
+      "weight": {
+        "worst": 13,
+        "meanCost": 4.538461538461538,
+        "meanReads": 1.8076923076923077,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 47
+      },
+      "cheapest": {
+        "worst": 14,
+        "meanCost": 5.884615384615385,
+        "meanReads": 3.5384615384615383,
+        "nodes": 31,
+        "branches": 15,
+        "rangeCalls": 93
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45003,
+      "task": 2,
+      "support": 52,
+      "B": 2,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 11.134615384615385,
+        "meanReads": 2.923076923076923,
+        "nodes": 668,
+        "branches": 678,
+        "rangeCalls": 678
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 7.634615384615385,
+        "meanReads": 2.4423076923076925,
+        "nodes": 17,
+        "branches": 8,
+        "rangeCalls": 59
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 7.634615384615385,
+        "meanReads": 2.4423076923076925,
+        "nodes": 17,
+        "branches": 8,
+        "rangeCalls": 59
+      },
+      "cheapest": {
+        "worst": 17,
+        "meanCost": 8.961538461538462,
+        "meanReads": 3.076923076923077,
+        "nodes": 21,
+        "branches": 10,
+        "rangeCalls": 75
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45004,
+      "task": 0,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 10,
+        "meanCost": 7.6875,
+        "meanReads": 4.5,
+        "nodes": 663,
+        "branches": 1080,
+        "rangeCalls": 663
+      },
+      "width": {
+        "worst": 10,
+        "meanCost": 6.8125,
+        "meanReads": 4.625,
+        "nodes": 59,
+        "branches": 29,
+        "rangeCalls": 155
+      },
+      "weight": {
+        "worst": 10,
+        "meanCost": 6.8125,
+        "meanReads": 4.625,
+        "nodes": 59,
+        "branches": 29,
+        "rangeCalls": 155
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 7,
+        "meanReads": 4.8125,
+        "nodes": 71,
+        "branches": 35,
+        "rangeCalls": 167
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45004,
+      "task": 1,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 14,
+        "meanCost": 12.375,
+        "meanReads": 4.125,
+        "nodes": 663,
+        "branches": 1074,
+        "rangeCalls": 663
+      },
+      "width": {
+        "worst": 14,
+        "meanCost": 9.875,
+        "meanReads": 4.125,
+        "nodes": 39,
+        "branches": 19,
+        "rangeCalls": 125
+      },
+      "weight": {
+        "worst": 14,
+        "meanCost": 9.875,
+        "meanReads": 4.125,
+        "nodes": 39,
+        "branches": 19,
+        "rangeCalls": 125
+      },
+      "cheapest": {
+        "worst": 16,
+        "meanCost": 11.875,
+        "meanReads": 5.125,
+        "nodes": 79,
+        "branches": 39,
+        "rangeCalls": 185
+      }
+    },
+    {
+      "n": 6,
+      "family": "slack",
+      "seed": 45004,
+      "task": 2,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 9,
+        "meanCost": 5,
+        "meanReads": 1.875,
+        "nodes": 432,
+        "branches": 372,
+        "rangeCalls": 432
+      },
+      "width": {
+        "worst": 9,
+        "meanCost": 3.375,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 37
+      },
+      "weight": {
+        "worst": 9,
+        "meanCost": 3.375,
+        "meanReads": 1.875,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 37
+      },
+      "cheapest": {
+        "worst": 10,
+        "meanCost": 4.125,
+        "meanReads": 2.875,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 69
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 0,
+      "support": 99,
+      "B": 0,
+      "optimal": {
+        "worst": 15,
+        "meanCost": 12.252525252525253,
+        "meanReads": 5.424242424242424,
+        "nodes": 1893,
+        "branches": 3041,
+        "rangeCalls": 1893
+      },
+      "width": {
+        "worst": 15,
+        "meanCost": 6.797979797979798,
+        "meanReads": 4.373737373737374,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 183
+      },
+      "weight": {
+        "worst": 15,
+        "meanCost": 6.797979797979798,
+        "meanReads": 4.373737373737374,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 183
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 6.797979797979798,
+        "meanReads": 4.373737373737374,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 183
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 1,
+      "support": 99,
+      "B": 0,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 7.707070707070707,
+        "meanReads": 3.757575757575758,
+        "nodes": 1925,
+        "branches": 2878,
+        "rangeCalls": 1932
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 7.757575757575758,
+        "meanReads": 3.8686868686868685,
+        "nodes": 37,
+        "branches": 18,
+        "rangeCalls": 145
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 7.757575757575758,
+        "meanReads": 3.8686868686868685,
+        "nodes": 37,
+        "branches": 18,
+        "rangeCalls": 145
+      },
+      "cheapest": {
+        "worst": 18,
+        "meanCost": 9.555555555555555,
+        "meanReads": 4.898989898989899,
+        "nodes": 91,
+        "branches": 45,
+        "rangeCalls": 237
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45001,
+      "task": 2,
+      "support": 99,
+      "B": 0,
+      "optimal": {
+        "worst": 24,
+        "meanCost": 8.777777777777779,
+        "meanReads": 2.5757575757575757,
+        "nodes": 1124,
+        "branches": 1085,
+        "rangeCalls": 1124
+      },
+      "width": {
+        "worst": 24,
+        "meanCost": 7.515151515151516,
+        "meanReads": 1.8181818181818181,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 57
+      },
+      "weight": {
+        "worst": 24,
+        "meanCost": 8.484848484848484,
+        "meanReads": 2.787878787878788,
+        "nodes": 25,
+        "branches": 12,
+        "rangeCalls": 97
+      },
+      "cheapest": {
+        "worst": 24,
+        "meanCost": 12.515151515151516,
+        "meanReads": 4.353535353535354,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 179
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 0,
+      "support": 177,
+      "B": 0,
+      "optimal": {
+        "worst": 22,
+        "meanCost": 12,
+        "meanReads": 4.824858757062147,
+        "nodes": 4769,
+        "branches": 7054,
+        "rangeCalls": 5152
+      },
+      "width": {
+        "worst": 23,
+        "meanCost": 10,
+        "meanReads": 4.124293785310734,
+        "nodes": 75,
+        "branches": 37,
+        "rangeCalls": 269
+      },
+      "weight": {
+        "worst": 23,
+        "meanCost": 10,
+        "meanReads": 4.124293785310734,
+        "nodes": 75,
+        "branches": 37,
+        "rangeCalls": 269
+      },
+      "cheapest": {
+        "worst": 23,
+        "meanCost": 13.084745762711865,
+        "meanReads": 5.728813559322034,
+        "nodes": 149,
+        "branches": 74,
+        "rangeCalls": 477
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 1,
+      "support": 177,
+      "B": 0,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 9.649717514124294,
+        "meanReads": 3.84180790960452,
+        "nodes": 5112,
+        "branches": 8024,
+        "rangeCalls": 5560
+      },
+      "width": {
+        "worst": 18,
+        "meanCost": 8.242937853107344,
+        "meanReads": 4.135593220338983,
+        "nodes": 57,
+        "branches": 28,
+        "rangeCalls": 233
+      },
+      "weight": {
+        "worst": 18,
+        "meanCost": 8.242937853107344,
+        "meanReads": 4.135593220338983,
+        "nodes": 57,
+        "branches": 28,
+        "rangeCalls": 233
+      },
+      "cheapest": {
+        "worst": 21,
+        "meanCost": 10.570621468926554,
+        "meanReads": 5.333333333333333,
+        "nodes": 125,
+        "branches": 62,
+        "rangeCalls": 385
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45002,
+      "task": 2,
+      "support": 177,
+      "B": 0,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 8.401129943502825,
+        "meanReads": 4.570621468926554,
+        "nodes": 5492,
+        "branches": 9282,
+        "rangeCalls": 5951
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 9.361581920903955,
+        "meanReads": 5.570621468926554,
+        "nodes": 97,
+        "branches": 48,
+        "rangeCalls": 401
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 9.361581920903955,
+        "meanReads": 5.570621468926554,
+        "nodes": 97,
+        "branches": 48,
+        "rangeCalls": 401
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 11.3954802259887,
+        "meanReads": 6.8192090395480225,
+        "nodes": 251,
+        "branches": 125,
+        "rangeCalls": 661
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 0,
+      "support": 35,
+      "B": 0,
+      "optimal": {
+        "worst": 20,
+        "meanCost": 11.771428571428572,
+        "meanReads": 3.5714285714285716,
+        "nodes": 511,
+        "branches": 644,
+        "rangeCalls": 1577
+      },
+      "width": {
+        "worst": 20,
+        "meanCost": 12.17142857142857,
+        "meanReads": 3.6857142857142855,
+        "nodes": 35,
+        "branches": 17,
+        "rangeCalls": 167
+      },
+      "weight": {
+        "worst": 20,
+        "meanCost": 10.542857142857143,
+        "meanReads": 3.857142857142857,
+        "nodes": 31,
+        "branches": 15,
+        "rangeCalls": 157
+      },
+      "cheapest": {
+        "worst": 20,
+        "meanCost": 10.542857142857143,
+        "meanReads": 3.857142857142857,
+        "nodes": 31,
+        "branches": 15,
+        "rangeCalls": 157
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 1,
+      "support": 35,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45003,
+      "task": 2,
+      "support": 35,
+      "B": 0,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 7.742857142857143,
+        "meanReads": 2.8,
+        "nodes": 476,
+        "branches": 411,
+        "rangeCalls": 1140
+      },
+      "width": {
+        "worst": 15,
+        "meanCost": 5.114285714285714,
+        "meanReads": 2.3142857142857145,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 61
+      },
+      "weight": {
+        "worst": 15,
+        "meanCost": 5.114285714285714,
+        "meanReads": 2.3142857142857145,
+        "nodes": 11,
+        "branches": 5,
+        "rangeCalls": 61
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 5.8,
+        "meanReads": 2.4857142857142858,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 71
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 0,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 16,
+        "meanCost": 11,
+        "meanReads": 3.9347826086956523,
+        "nodes": 598,
+        "branches": 736,
+        "rangeCalls": 636
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 8.652173913043478,
+        "meanReads": 3.847826086956522,
+        "nodes": 33,
+        "branches": 16,
+        "rangeCalls": 109
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 8.826086956521738,
+        "meanReads": 4.304347826086956,
+        "nodes": 41,
+        "branches": 20,
+        "rangeCalls": 127
+      },
+      "cheapest": {
+        "worst": 17,
+        "meanCost": 9.91304347826087,
+        "meanReads": 4.521739130434782,
+        "nodes": 51,
+        "branches": 25,
+        "rangeCalls": 137
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 1,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 20,
+        "meanCost": 13.456521739130435,
+        "meanReads": 3.5217391304347827,
+        "nodes": 554,
+        "branches": 617,
+        "rangeCalls": 587
+      },
+      "width": {
+        "worst": 24,
+        "meanCost": 11.826086956521738,
+        "meanReads": 3.5217391304347827,
+        "nodes": 25,
+        "branches": 12,
+        "rangeCalls": 85
+      },
+      "weight": {
+        "worst": 24,
+        "meanCost": 11.826086956521738,
+        "meanReads": 3.5217391304347827,
+        "nodes": 25,
+        "branches": 12,
+        "rangeCalls": 85
+      },
+      "cheapest": {
+        "worst": 24,
+        "meanCost": 14,
+        "meanReads": 3.9565217391304346,
+        "nodes": 41,
+        "branches": 20,
+        "rangeCalls": 105
+      }
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 45004,
+      "task": 2,
+      "support": 46,
+      "B": 0,
+      "optimal": {
+        "worst": 19,
+        "meanCost": 12.673913043478262,
+        "meanReads": 3.5434782608695654,
+        "nodes": 598,
+        "branches": 760,
+        "rangeCalls": 645
+      },
+      "width": {
+        "worst": 23,
+        "meanCost": 12.478260869565217,
+        "meanReads": 3.4347826086956523,
+        "nodes": 29,
+        "branches": 14,
+        "rangeCalls": 93
+      },
+      "weight": {
+        "worst": 23,
+        "meanCost": 12.130434782608695,
+        "meanReads": 3.347826086956522,
+        "nodes": 27,
+        "branches": 13,
+        "rangeCalls": 89
+      },
+      "cheapest": {
+        "worst": 23,
+        "meanCost": 14.73913043478261,
+        "meanReads": 4.108695652173913,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 125
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45001,
+      "task": 0,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45001,
+      "task": 1,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 7,
+        "meanCost": 4.5,
+        "meanReads": 1.5,
+        "nodes": 8,
+        "branches": 4,
+        "rangeCalls": 20
+      },
+      "width": {
+        "worst": 7,
+        "meanCost": 4.5,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 7,
+        "meanCost": 4.5,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 7,
+        "meanCost": 4.5,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45001,
+      "task": 2,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45002,
+      "task": 0,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45002,
+      "task": 1,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45002,
+      "task": 2,
+      "support": 4,
+      "B": 0,
+      "optimal": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 7,
+        "branches": 3,
+        "rangeCalls": 11
+      },
+      "width": {
+        "worst": 3,
+        "meanCost": 2.5,
+        "meanReads": 1.75,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 11
+      },
+      "weight": {
+        "worst": 3,
+        "meanCost": 2.5,
+        "meanReads": 1.75,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 11
+      },
+      "cheapest": {
+        "worst": 3,
+        "meanCost": 2.5,
+        "meanReads": 1.75,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 11
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45003,
+      "task": 0,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45003,
+      "task": 1,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45003,
+      "task": 2,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45004,
+      "task": 0,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "width": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "weight": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      },
+      "cheapest": {
+        "worst": 2,
+        "meanCost": 2,
+        "meanReads": 1,
+        "nodes": 3,
+        "branches": 1,
+        "rangeCalls": 3
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45004,
+      "task": 1,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 45004,
+      "task": 2,
+      "support": 2,
+      "B": 0,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45001,
+      "task": 0,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 20,
+        "meanCost": 5.140625,
+        "meanReads": 1.984375,
+        "nodes": 576,
+        "branches": 448,
+        "rangeCalls": 576
+      },
+      "width": {
+        "worst": 20,
+        "meanCost": 2.859375,
+        "meanReads": 1.984375,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 57
+      },
+      "weight": {
+        "worst": 20,
+        "meanCost": 2.859375,
+        "meanReads": 1.984375,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 57
+      },
+      "cheapest": {
+        "worst": 20,
+        "meanCost": 2.796875,
+        "meanReads": 1.984375,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 57
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45001,
+      "task": 1,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 16,
+        "meanCost": 6.25,
+        "meanReads": 1.96875,
+        "nodes": 768,
+        "branches": 639,
+        "rangeCalls": 768
+      },
+      "width": {
+        "worst": 16,
+        "meanCost": 3.21875,
+        "meanReads": 1.96875,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 55
+      },
+      "weight": {
+        "worst": 16,
+        "meanCost": 3.21875,
+        "meanReads": 1.96875,
+        "nodes": 13,
+        "branches": 6,
+        "rangeCalls": 55
+      },
+      "cheapest": {
+        "worst": 17,
+        "meanCost": 4.21875,
+        "meanReads": 2.96875,
+        "nodes": 27,
+        "branches": 13,
+        "rangeCalls": 99
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45001,
+      "task": 2,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 27,
+        "meanCost": 18.765625,
+        "meanReads": 5.265625,
+        "nodes": 2033,
+        "branches": 3693,
+        "rangeCalls": 2033
+      },
+      "width": {
+        "worst": 27,
+        "meanCost": 16.953125,
+        "meanReads": 4.546875,
+        "nodes": 75,
+        "branches": 37,
+        "rangeCalls": 217
+      },
+      "weight": {
+        "worst": 27,
+        "meanCost": 16.953125,
+        "meanReads": 4.546875,
+        "nodes": 75,
+        "branches": 37,
+        "rangeCalls": 217
+      },
+      "cheapest": {
+        "worst": 27,
+        "meanCost": 20.203125,
+        "meanReads": 5.640625,
+        "nodes": 115,
+        "branches": 57,
+        "rangeCalls": 323
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45002,
+      "task": 0,
+      "support": 256,
+      "B": 4,
+      "optimal": {
+        "worst": 30,
+        "meanCost": 12.765625,
+        "meanReads": 3.09375,
+        "nodes": 2432,
+        "branches": 2359,
+        "rangeCalls": 2432
+      },
+      "width": {
+        "worst": 30,
+        "meanCost": 4.75,
+        "meanReads": 2.015625,
+        "nodes": 21,
+        "branches": 10,
+        "rangeCalls": 79
+      },
+      "weight": {
+        "worst": 30,
+        "meanCost": 4.75,
+        "meanReads": 2.015625,
+        "nodes": 21,
+        "branches": 10,
+        "rangeCalls": 79
+      },
+      "cheapest": {
+        "worst": 30,
+        "meanCost": 5.84375,
+        "meanReads": 2.3125,
+        "nodes": 37,
+        "branches": 18,
+        "rangeCalls": 121
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45002,
+      "task": 1,
+      "support": 256,
+      "B": 4,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 12.5,
+        "meanReads": 4.625,
+        "nodes": 5967,
+        "branches": 11619,
+        "rangeCalls": 5967
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 10.9375,
+        "meanReads": 4.3125,
+        "nodes": 51,
+        "branches": 25,
+        "rangeCalls": 237
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 10.9375,
+        "meanReads": 4.3125,
+        "nodes": 51,
+        "branches": 25,
+        "rangeCalls": 237
+      },
+      "cheapest": {
+        "worst": 21,
+        "meanCost": 12,
+        "meanReads": 4.8125,
+        "nodes": 83,
+        "branches": 41,
+        "rangeCalls": 319
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45002,
+      "task": 2,
+      "support": 256,
+      "B": 4,
+      "optimal": {
+        "worst": 16,
+        "meanCost": 3.359375,
+        "meanReads": 1.984375,
+        "nodes": 1728,
+        "branches": 1456,
+        "rangeCalls": 1728
+      },
+      "width": {
+        "worst": 16,
+        "meanCost": 2.328125,
+        "meanReads": 1.984375,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 71
+      },
+      "weight": {
+        "worst": 16,
+        "meanCost": 2.328125,
+        "meanReads": 1.984375,
+        "nodes": 15,
+        "branches": 7,
+        "rangeCalls": 71
+      },
+      "cheapest": {
+        "worst": 20,
+        "meanCost": 2.328125,
+        "meanReads": 2,
+        "nodes": 19,
+        "branches": 9,
+        "rangeCalls": 75
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45003,
+      "task": 0,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45003,
+      "task": 1,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 72,
+        "branches": 48,
+        "rangeCalls": 72
+      },
+      "width": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "weight": {
+        "worst": 8,
+        "meanCost": 6,
+        "meanReads": 1.5,
+        "nodes": 5,
+        "branches": 2,
+        "rangeCalls": 15
+      },
+      "cheapest": {
+        "worst": 12,
+        "meanCost": 8,
+        "meanReads": 2,
+        "nodes": 9,
+        "branches": 4,
+        "rangeCalls": 23
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45003,
+      "task": 2,
+      "support": 16,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45004,
+      "task": 0,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 25,
+        "meanCost": 16.265625,
+        "meanReads": 4.859375,
+        "nodes": 2025,
+        "branches": 3284,
+        "rangeCalls": 2025
+      },
+      "width": {
+        "worst": 25,
+        "meanCost": 12.734375,
+        "meanReads": 4.546875,
+        "nodes": 63,
+        "branches": 31,
+        "rangeCalls": 207
+      },
+      "weight": {
+        "worst": 25,
+        "meanCost": 12.734375,
+        "meanReads": 4.546875,
+        "nodes": 63,
+        "branches": 31,
+        "rangeCalls": 207
+      },
+      "cheapest": {
+        "worst": 25,
+        "meanCost": 15.703125,
+        "meanReads": 5.140625,
+        "nodes": 95,
+        "branches": 47,
+        "rangeCalls": 277
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45004,
+      "task": 1,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "shift",
+      "seed": 45004,
+      "task": 2,
+      "support": 128,
+      "B": 4,
+      "optimal": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "width": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "weight": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      },
+      "cheapest": {
+        "worst": 0,
+        "meanCost": 0,
+        "meanReads": 0,
+        "nodes": 1,
+        "branches": 0,
+        "rangeCalls": 1
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45001,
+      "task": 0,
+      "support": 127,
+      "B": 2,
+      "optimal": {
+        "worst": 15,
+        "meanCost": 12.771653543307087,
+        "meanReads": 5.716535433070866,
+        "nodes": 1973,
+        "branches": 3611,
+        "rangeCalls": 1973
+      },
+      "width": {
+        "worst": 15,
+        "meanCost": 7.811023622047244,
+        "meanReads": 4.874015748031496,
+        "nodes": 77,
+        "branches": 38,
+        "rangeCalls": 243
+      },
+      "weight": {
+        "worst": 15,
+        "meanCost": 7.811023622047244,
+        "meanReads": 4.874015748031496,
+        "nodes": 77,
+        "branches": 38,
+        "rangeCalls": 243
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 7.811023622047244,
+        "meanReads": 4.874015748031496,
+        "nodes": 77,
+        "branches": 38,
+        "rangeCalls": 243
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45001,
+      "task": 1,
+      "support": 127,
+      "B": 2,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 9.125984251968504,
+        "meanReads": 4.173228346456693,
+        "nodes": 2024,
+        "branches": 3414,
+        "rangeCalls": 2024
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 8.661417322834646,
+        "meanReads": 4.181102362204724,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 177
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 8.661417322834646,
+        "meanReads": 4.181102362204724,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 177
+      },
+      "cheapest": {
+        "worst": 18,
+        "meanCost": 10.527559055118111,
+        "meanReads": 5.354330708661418,
+        "nodes": 117,
+        "branches": 58,
+        "rangeCalls": 297
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45001,
+      "task": 2,
+      "support": 127,
+      "B": 2,
+      "optimal": {
+        "worst": 24,
+        "meanCost": 8.905511811023622,
+        "meanReads": 2.6692913385826773,
+        "nodes": 1136,
+        "branches": 1097,
+        "rangeCalls": 1136
+      },
+      "width": {
+        "worst": 24,
+        "meanCost": 9.196850393700787,
+        "meanReads": 2.9448818897637796,
+        "nodes": 25,
+        "branches": 12,
+        "rangeCalls": 97
+      },
+      "weight": {
+        "worst": 24,
+        "meanCost": 9.196850393700787,
+        "meanReads": 2.9448818897637796,
+        "nodes": 25,
+        "branches": 12,
+        "rangeCalls": 97
+      },
+      "cheapest": {
+        "worst": 24,
+        "meanCost": 11.803149606299213,
+        "meanReads": 4.181102362204724,
+        "nodes": 55,
+        "branches": 27,
+        "rangeCalls": 179
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45002,
+      "task": 0,
+      "support": 255,
+      "B": 2,
+      "optimal": {
+        "worst": 23,
+        "meanCost": 13.964705882352941,
+        "meanReads": 5.76078431372549,
+        "nodes": 5589,
+        "branches": 9358,
+        "rangeCalls": 5590
+      },
+      "width": {
+        "worst": 23,
+        "meanCost": 10.925490196078432,
+        "meanReads": 4.596078431372549,
+        "nodes": 111,
+        "branches": 55,
+        "rangeCalls": 349
+      },
+      "weight": {
+        "worst": 23,
+        "meanCost": 10.925490196078432,
+        "meanReads": 4.596078431372549,
+        "nodes": 111,
+        "branches": 55,
+        "rangeCalls": 349
+      },
+      "cheapest": {
+        "worst": 23,
+        "meanCost": 13.976470588235294,
+        "meanReads": 5.956862745098039,
+        "nodes": 193,
+        "branches": 96,
+        "rangeCalls": 543
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45002,
+      "task": 1,
+      "support": 255,
+      "B": 2,
+      "optimal": {
+        "worst": 18,
+        "meanCost": 11.48235294117647,
+        "meanReads": 4.964705882352941,
+        "nodes": 6044,
+        "branches": 11096,
+        "rangeCalls": 6044
+      },
+      "width": {
+        "worst": 18,
+        "meanCost": 9.843137254901961,
+        "meanReads": 4.584313725490196,
+        "nodes": 87,
+        "branches": 43,
+        "rangeCalls": 323
+      },
+      "weight": {
+        "worst": 18,
+        "meanCost": 9.843137254901961,
+        "meanReads": 4.584313725490196,
+        "nodes": 87,
+        "branches": 43,
+        "rangeCalls": 323
+      },
+      "cheapest": {
+        "worst": 21,
+        "meanCost": 12.952941176470588,
+        "meanReads": 6.1647058823529415,
+        "nodes": 207,
+        "branches": 103,
+        "rangeCalls": 573
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45002,
+      "task": 2,
+      "support": 255,
+      "B": 2,
+      "optimal": {
+        "worst": 11,
+        "meanCost": 8.309803921568628,
+        "meanReads": 4.533333333333333,
+        "nodes": 6269,
+        "branches": 11450,
+        "rangeCalls": 6272
+      },
+      "width": {
+        "worst": 11,
+        "meanCost": 9.24313725490196,
+        "meanReads": 5.529411764705882,
+        "nodes": 99,
+        "branches": 49,
+        "rangeCalls": 407
+      },
+      "weight": {
+        "worst": 11,
+        "meanCost": 9.24313725490196,
+        "meanReads": 5.529411764705882,
+        "nodes": 99,
+        "branches": 49,
+        "rangeCalls": 407
+      },
+      "cheapest": {
+        "worst": 15,
+        "meanCost": 12.003921568627451,
+        "meanReads": 7.117647058823529,
+        "nodes": 349,
+        "branches": 174,
+        "rangeCalls": 783
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45003,
+      "task": 0,
+      "support": 210,
+      "B": 2,
+      "optimal": {
+        "worst": 26,
+        "meanCost": 18.666666666666668,
+        "meanReads": 5.704761904761905,
+        "nodes": 5819,
+        "branches": 12058,
+        "rangeCalls": 5890
+      },
+      "width": {
+        "worst": 26,
+        "meanCost": 16.257142857142856,
+        "meanReads": 5.8,
+        "nodes": 139,
+        "branches": 69,
+        "rangeCalls": 465
+      },
+      "weight": {
+        "worst": 26,
+        "meanCost": 16.257142857142856,
+        "meanReads": 5.8,
+        "nodes": 141,
+        "branches": 70,
+        "rangeCalls": 473
+      },
+      "cheapest": {
+        "worst": 26,
+        "meanCost": 16.257142857142856,
+        "meanReads": 5.8,
+        "nodes": 141,
+        "branches": 70,
+        "rangeCalls": 473
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45003,
+      "task": 1,
+      "support": 210,
+      "B": 2,
+      "optimal": {
+        "worst": 32,
+        "meanCost": 16.752380952380953,
+        "meanReads": 4.59047619047619,
+        "nodes": 3880,
+        "branches": 4823,
+        "rangeCalls": 3914
+      },
+      "width": {
+        "worst": 32,
+        "meanCost": 10.914285714285715,
+        "meanReads": 3.2857142857142856,
+        "nodes": 53,
+        "branches": 26,
+        "rangeCalls": 177
+      },
+      "weight": {
+        "worst": 32,
+        "meanCost": 10.861904761904762,
+        "meanReads": 3.276190476190476,
+        "nodes": 51,
+        "branches": 25,
+        "rangeCalls": 175
+      },
+      "cheapest": {
+        "worst": 32,
+        "meanCost": 14.876190476190477,
+        "meanReads": 4.485714285714286,
+        "nodes": 77,
+        "branches": 38,
+        "rangeCalls": 273
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45003,
+      "task": 2,
+      "support": 210,
+      "B": 2,
+      "optimal": {
+        "worst": 23,
+        "meanCost": 15.561904761904762,
+        "meanReads": 4.757142857142857,
+        "nodes": 5311,
+        "branches": 8615,
+        "rangeCalls": 5339
+      },
+      "width": {
+        "worst": 23,
+        "meanCost": 10.428571428571429,
+        "meanReads": 3.857142857142857,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 203
+      },
+      "weight": {
+        "worst": 23,
+        "meanCost": 10.466666666666667,
+        "meanReads": 3.8666666666666667,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 201
+      },
+      "cheapest": {
+        "worst": 23,
+        "meanCost": 13.304761904761905,
+        "meanReads": 4.576190476190476,
+        "nodes": 73,
+        "branches": 36,
+        "rangeCalls": 289
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45004,
+      "task": 0,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 17,
+        "meanCost": 15.3125,
+        "meanReads": 5.03125,
+        "nodes": 667,
+        "branches": 942,
+        "rangeCalls": 667
+      },
+      "width": {
+        "worst": 17,
+        "meanCost": 8.90625,
+        "meanReads": 4.28125,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 135
+      },
+      "weight": {
+        "worst": 17,
+        "meanCost": 8.90625,
+        "meanReads": 4.28125,
+        "nodes": 47,
+        "branches": 23,
+        "rangeCalls": 135
+      },
+      "cheapest": {
+        "worst": 17,
+        "meanCost": 10.15625,
+        "meanReads": 4.53125,
+        "nodes": 63,
+        "branches": 31,
+        "rangeCalls": 151
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45004,
+      "task": 1,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 24,
+        "meanCost": 13.96875,
+        "meanReads": 3.59375,
+        "nodes": 625,
+        "branches": 834,
+        "rangeCalls": 625
+      },
+      "width": {
+        "worst": 24,
+        "meanCost": 11.59375,
+        "meanReads": 3.46875,
+        "nodes": 29,
+        "branches": 14,
+        "rangeCalls": 95
+      },
+      "weight": {
+        "worst": 24,
+        "meanCost": 11.59375,
+        "meanReads": 3.46875,
+        "nodes": 29,
+        "branches": 14,
+        "rangeCalls": 95
+      },
+      "cheapest": {
+        "worst": 24,
+        "meanCost": 13.46875,
+        "meanReads": 3.84375,
+        "nodes": 49,
+        "branches": 24,
+        "rangeCalls": 119
+      }
+    },
+    {
+      "n": 8,
+      "family": "slack",
+      "seed": 45004,
+      "task": 2,
+      "support": 64,
+      "B": 2,
+      "optimal": {
+        "worst": 23,
+        "meanCost": 15.75,
+        "meanReads": 4.28125,
+        "nodes": 667,
+        "branches": 949,
+        "rangeCalls": 667
+      },
+      "width": {
+        "worst": 23,
+        "meanCost": 12.375,
+        "meanReads": 3.40625,
+        "nodes": 31,
+        "branches": 15,
+        "rangeCalls": 93
+      },
+      "weight": {
+        "worst": 23,
+        "meanCost": 12.375,
+        "meanReads": 3.40625,
+        "nodes": 31,
+        "branches": 15,
+        "rangeCalls": 93
+      },
+      "cheapest": {
+        "worst": 23,
+        "meanCost": 16.21875,
+        "meanReads": 4.46875,
+        "nodes": 67,
+        "branches": 33,
+        "rangeCalls": 155
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "sourceCommit": "4bc636dc874428e219dca60701033b7f650ede96",
+  "run": 49326432079,
+  "job": 151783434752,
+  "histories": 72,
+  "exactChecks": 360,
+  "positive": 25,
+  "zero": 335,
+  "visits": 267524,
+  "dpStates": 70013,
+  "compactMs": 180.4433920000003,
+  "explicitMs": 107.3608960000002,
+  "planCases": 8,
+  "total": {
+    "plain": {
+      "nodes": 10089,
+      "branches": 12302,
+      "pruned": 1859,
+      "rangeCalls": 13055,
+      "boundCalls": 0,
+      "visits": 0,
+      "states": 0,
+      "ms": 129.18559099999982
+    },
+    "compact": {
+      "nodes": 6025,
+      "branches": 5219,
+      "pruned": 4277,
+      "rangeCalls": 9780,
+      "boundCalls": 7856,
+      "visits": 615782,
+      "states": 164945,
+      "ms": 224.37101799999965
+    }
+  },
+  "large": [
+    {
+      "n": 32,
+      "bound": 3,
+      "visits": 372,
+      "states": 94,
+      "pairs": 1,
+      "ms": 0.34159599999998136
+    },
+    {
+      "n": 64,
+      "bound": 3,
+      "visits": 756,
+      "states": 190,
+      "pairs": 1,
+      "ms": 0.4907430000000659
+    },
+    {
+      "n": 128,
+      "bound": 3,
+      "visits": 1524,
+      "states": 382,
+      "pairs": 1,
+      "ms": 1.4892320000001291
+    }
+  ]
+}

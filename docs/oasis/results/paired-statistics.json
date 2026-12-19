@@ -1,0 +1,259 @@
+{
+  "runId": 49037287244,
+  "jobId": 150835066446,
+  "testedCommit": "2a7e84e4d5e9235ef4997996b7594de07bb33a74",
+  "analyses": [
+    {
+      "baseline": "full",
+      "method": "selective",
+      "clusters": 12,
+      "pairs": 108,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "searches": {
+          "meanDifference": -0.8611111111111112,
+          "percentile95": [
+            -0.9074074074074074,
+            -0.8148148148148148
+          ]
+        },
+        "observations": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "elapsedMs": {
+          "meanDifference": -7.652879907407558,
+          "percentile95": [
+            -9.056878027777932,
+            -6.480323972222769
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "full-astar",
+      "method": "selective-astar",
+      "clusters": 8,
+      "pairs": 48,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "searches": {
+          "meanDifference": -1.0416666666666667,
+          "percentile95": [
+            -1.2708333333333333,
+            -0.7291666666666666
+          ]
+        },
+        "observations": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "elapsedMs": {
+          "meanDifference": -3.6658923125003375,
+          "percentile95": [
+            -7.619510375000497,
+            -0.409026104167026
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "fixed3-astar",
+      "method": "risk-astar",
+      "clusters": 8,
+      "pairs": 48,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "observations": {
+          "meanDifference": 0.020833333333333332,
+          "percentile95": [
+            0,
+            0.0625
+          ]
+        },
+        "elapsedMs": {
+          "meanDifference": 0.2592257083330575,
+          "percentile95": [
+            -0.21879881250015387,
+            0.7260141249999302
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "selective-astar",
+      "method": "risk-astar",
+      "clusters": 8,
+      "pairs": 48,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "observations": {
+          "meanDifference": -3.0625,
+          "percentile95": [
+            -3.7916666666666665,
+            -2.0625
+          ]
+        },
+        "elapsedMs": {
+          "meanDifference": -31.504921062499932,
+          "percentile95": [
+            -38.95810893749973,
+            -21.489778437499847
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "full",
+      "method": "selective",
+      "clusters": 24,
+      "pairs": 168,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "probes": {
+          "meanDifference": -1.2857142857142858,
+          "percentile95": [
+            -1.2857142857142858,
+            -1.2857142857142858
+          ]
+        },
+        "steps": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "full",
+      "method": "selective",
+      "clusters": 32,
+      "pairs": 32,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "plans": {
+          "meanDifference": -11.375,
+          "percentile95": [
+            -14.34375,
+            -8.65625
+          ]
+        },
+        "expanded": {
+          "meanDifference": -352.90625,
+          "percentile95": [
+            -755.65625,
+            101.75
+          ]
+        },
+        "steps": {
+          "meanDifference": 1.34375,
+          "percentile95": [
+            -2.0625,
+            6.34375
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    },
+    {
+      "baseline": "full-astar",
+      "method": "full-incremental",
+      "clusters": 6,
+      "pairs": 30,
+      "replicates": 5000,
+      "seed": 314159,
+      "difference": "method minus baseline",
+      "metrics": {
+        "success": {
+          "meanDifference": 0,
+          "percentile95": [
+            0,
+            0
+          ]
+        },
+        "searchStats.edgeChecks": {
+          "meanDifference": 954.6666666666666,
+          "percentile95": [
+            555.2666666666667,
+            1208.3
+          ]
+        },
+        "planningMs": {
+          "meanDifference": 25.2413034999998,
+          "percentile95": [
+            14.615822266666411,
+            32.14590033333324
+          ]
+        }
+      },
+      "warning": "Exploratory scene-cluster bootstrap; small, public development samples, no multiplicity adjustment or noninferiority claim. Degenerate intervals do not imply zero uncertainty in the population."
+    }
+  ]
+}

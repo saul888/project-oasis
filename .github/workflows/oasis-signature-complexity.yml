@@ -1,0 +1,26 @@
+name: OASIS signature complexity
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/noisy-change-certificates.mjs
+      - scripts/oasis-signature-complexity-check.mjs
+      - .github/workflows/oasis-signature-complexity.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  signatures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_SIGNATURE_RESULTS_PATH="$RUNNER_TEMP/signature.json" node scripts/oasis-signature-complexity-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signature-complexity-evidence
+          path: ${{ runner.temp }}/signature.json
+          retention-days: 30

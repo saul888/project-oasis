@@ -1,0 +1,1047 @@
+{
+  "sourceCommit": "7348390e4fd5c2bf388bdc3fc1789f6ee93a2a7d",
+  "run": 49186737644,
+  "job": 151312073787,
+  "training": {
+    "training_pulses": 360,
+    "training_epochs": 72,
+    "max_calibration_error": 0.004531804479591843,
+    "edge_precision": 1,
+    "edge_recall": 1,
+    "learned_edges": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "process_eigenvalues": [
+      0.00044077439528159094,
+      0.00038184900013413464,
+      0.0002623191707047697,
+      0.000015305157931361765,
+      0.000013035517489298293,
+      0.000006382350085526211,
+      0.000005541901195288503,
+      0.0000028490219056558385,
+      0.0000026364846636486947,
+      0.000002128076217305427,
+      0.000002031617580116925,
+      0.000002000000000000018,
+      0.0000020000000000000063,
+      0.0000020000000000000054,
+      0.0000019999999999999986,
+      0.0000019999999999999953,
+      0.0000019999999999999936,
+      0.000001999999999999992,
+      0.0000019999999999999787,
+      0.0000019999999999999643
+    ]
+  },
+  "validation": {
+    "adaptive-global": [
+      {
+        "threshold": 0.006,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.0015066178658793218
+      },
+      {
+        "threshold": 0.009,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.0015066178658793218
+      },
+      {
+        "threshold": 0.012,
+        "success": 108,
+        "first_success": 80,
+        "calibration_pulses": 220,
+        "diagnostic_pulses": 12,
+        "attempts": 146,
+        "overconfident_failure": 28,
+        "tasks": 108,
+        "total_pulses": 378,
+        "mean_first_error": 0.00927568008338755
+      },
+      {
+        "threshold": 0.016,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.022,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.03,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.045,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      }
+    ],
+    "task-dense": [
+      {
+        "threshold": 0.006,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.0015056007281498505
+      },
+      {
+        "threshold": 0.009,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.0015056007281498505
+      },
+      {
+        "threshold": 0.012,
+        "success": 108,
+        "first_success": 81,
+        "calibration_pulses": 215,
+        "diagnostic_pulses": 13,
+        "attempts": 145,
+        "overconfident_failure": 27,
+        "tasks": 108,
+        "total_pulses": 373,
+        "mean_first_error": 0.009257883670364604
+      },
+      {
+        "threshold": 0.016,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.022,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.03,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.045,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      }
+    ],
+    "adaptive-inflate": [
+      {
+        "threshold": 0.006,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.001547407257217251
+      },
+      {
+        "threshold": 0.009,
+        "success": 108,
+        "first_success": 108,
+        "calibration_pulses": 30,
+        "diagnostic_pulses": 102,
+        "attempts": 108,
+        "overconfident_failure": 0,
+        "tasks": 108,
+        "total_pulses": 240,
+        "mean_first_error": 0.001547407257217251
+      },
+      {
+        "threshold": 0.012,
+        "success": 108,
+        "first_success": 81,
+        "calibration_pulses": 215,
+        "diagnostic_pulses": 13,
+        "attempts": 145,
+        "overconfident_failure": 27,
+        "tasks": 108,
+        "total_pulses": 373,
+        "mean_first_error": 0.009257883670364604
+      },
+      {
+        "threshold": 0.016,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.022,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.03,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      },
+      {
+        "threshold": 0.045,
+        "success": 108,
+        "first_success": 71,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 37,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.01072807583279858
+      }
+    ],
+    "isotropic": [
+      {
+        "threshold": 0.006,
+        "success": 108,
+        "first_success": 89,
+        "calibration_pulses": 165,
+        "diagnostic_pulses": 102,
+        "attempts": 135,
+        "overconfident_failure": 5,
+        "tasks": 108,
+        "total_pulses": 402,
+        "mean_first_error": 0.00792646893354003
+      },
+      {
+        "threshold": 0.009,
+        "success": 108,
+        "first_success": 80,
+        "calibration_pulses": 215,
+        "diagnostic_pulses": 36,
+        "attempts": 145,
+        "overconfident_failure": 23,
+        "tasks": 108,
+        "total_pulses": 396,
+        "mean_first_error": 0.010210173432833368
+      },
+      {
+        "threshold": 0.012,
+        "success": 108,
+        "first_success": 74,
+        "calibration_pulses": 250,
+        "diagnostic_pulses": 7,
+        "attempts": 152,
+        "overconfident_failure": 33,
+        "tasks": 108,
+        "total_pulses": 409,
+        "mean_first_error": 0.011086419791003702
+      },
+      {
+        "threshold": 0.016,
+        "success": 108,
+        "first_success": 68,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 40,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.011191106454834385
+      },
+      {
+        "threshold": 0.022,
+        "success": 108,
+        "first_success": 68,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 40,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.011191106454834385
+      },
+      {
+        "threshold": 0.03,
+        "success": 108,
+        "first_success": 68,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 40,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.011191106454834385
+      },
+      {
+        "threshold": 0.045,
+        "success": 108,
+        "first_success": 68,
+        "calibration_pulses": 265,
+        "diagnostic_pulses": 0,
+        "attempts": 155,
+        "overconfident_failure": 40,
+        "tasks": 108,
+        "total_pulses": 420,
+        "mean_first_error": 0.011191106454834385
+      }
+    ]
+  },
+  "chosen": {
+    "adaptive-global": {
+      "threshold": 0.006,
+      "validation_met_target": true
+    },
+    "task-dense": {
+      "threshold": 0.006,
+      "validation_met_target": true
+    },
+    "adaptive-inflate": {
+      "threshold": 0.006,
+      "validation_met_target": true
+    },
+    "isotropic": {
+      "threshold": 0.006,
+      "validation_met_target": false
+    }
+  },
+  "validation_total_pulses": 10491,
+  "validation_seeds": [
+    3601,
+    3602,
+    3603
+  ],
+  "test_seeds": [
+    36101,
+    36102,
+    36103,
+    36104,
+    36105,
+    36106
+  ],
+  "summary": {
+    "fresh/all": {
+      "success": 324,
+      "first_success": 324,
+      "calibration_pulses": 1620,
+      "diagnostic_pulses": 0,
+      "attempts": 324,
+      "overconfident_failure": 0,
+      "tasks": 324,
+      "total_pulses": 1944,
+      "mean_first_error": 0.0011039207312878918
+    },
+    "fresh/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 540,
+      "diagnostic_pulses": 0,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 648,
+      "mean_first_error": 0.0011620427929057296
+    },
+    "fresh/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 540,
+      "diagnostic_pulses": 0,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 648,
+      "mean_first_error": 0.0010046852480712655
+    },
+    "fresh/novel": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 540,
+      "diagnostic_pulses": 0,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 648,
+      "mean_first_error": 0.00114503415288668
+    },
+    "residual/all": {
+      "success": 324,
+      "first_success": 190,
+      "calibration_pulses": 880,
+      "diagnostic_pulses": 0,
+      "attempts": 482,
+      "overconfident_failure": 0,
+      "tasks": 324,
+      "total_pulses": 1362,
+      "mean_first_error": 0.011746545200545397
+    },
+    "residual/shared": {
+      "success": 108,
+      "first_success": 66,
+      "calibration_pulses": 285,
+      "diagnostic_pulses": 0,
+      "attempts": 159,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 444,
+      "mean_first_error": 0.010812681359094833
+    },
+    "residual/abrupt": {
+      "success": 108,
+      "first_success": 60,
+      "calibration_pulses": 310,
+      "diagnostic_pulses": 0,
+      "attempts": 164,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 474,
+      "mean_first_error": 0.0133999344073039
+    },
+    "residual/novel": {
+      "success": 108,
+      "first_success": 64,
+      "calibration_pulses": 285,
+      "diagnostic_pulses": 0,
+      "attempts": 159,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 444,
+      "mean_first_error": 0.01102701983523746
+    },
+    "global/all": {
+      "success": 324,
+      "first_success": 321,
+      "calibration_pulses": 120,
+      "diagnostic_pulses": 306,
+      "attempts": 330,
+      "overconfident_failure": 3,
+      "tasks": 324,
+      "total_pulses": 756,
+      "mean_first_error": 0.0018511900683854342
+    },
+    "global/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0015422217234622685
+    },
+    "global/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0017485638977018862
+    },
+    "global/novel": {
+      "success": 108,
+      "first_success": 105,
+      "calibration_pulses": 60,
+      "diagnostic_pulses": 102,
+      "attempts": 114,
+      "overconfident_failure": 3,
+      "tasks": 108,
+      "total_pulses": 276,
+      "mean_first_error": 0.0022627845839921484
+    },
+    "task-budget/all": {
+      "success": 324,
+      "first_success": 321,
+      "calibration_pulses": 115,
+      "diagnostic_pulses": 306,
+      "attempts": 329,
+      "overconfident_failure": 3,
+      "tasks": 324,
+      "total_pulses": 750,
+      "mean_first_error": 0.0017011264083008006
+    },
+    "task-budget/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0013025284091770248
+    },
+    "task-budget/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0014218506333480779
+    },
+    "task-budget/novel": {
+      "success": 108,
+      "first_success": 105,
+      "calibration_pulses": 55,
+      "diagnostic_pulses": 102,
+      "attempts": 113,
+      "overconfident_failure": 3,
+      "tasks": 108,
+      "total_pulses": 270,
+      "mean_first_error": 0.0023790001823773
+    },
+    "adaptive-global/all": {
+      "success": 324,
+      "first_success": 321,
+      "calibration_pulses": 120,
+      "diagnostic_pulses": 306,
+      "attempts": 330,
+      "overconfident_failure": 3,
+      "tasks": 324,
+      "total_pulses": 756,
+      "mean_first_error": 0.0018511900683854342
+    },
+    "adaptive-global/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0015422217234622685
+    },
+    "adaptive-global/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0017485638977018862
+    },
+    "adaptive-global/novel": {
+      "success": 108,
+      "first_success": 105,
+      "calibration_pulses": 60,
+      "diagnostic_pulses": 102,
+      "attempts": 114,
+      "overconfident_failure": 3,
+      "tasks": 108,
+      "total_pulses": 276,
+      "mean_first_error": 0.0022627845839921484
+    },
+    "task-dense/all": {
+      "success": 324,
+      "first_success": 321,
+      "calibration_pulses": 115,
+      "diagnostic_pulses": 306,
+      "attempts": 329,
+      "overconfident_failure": 3,
+      "tasks": 324,
+      "total_pulses": 750,
+      "mean_first_error": 0.0017011264083008006
+    },
+    "task-dense/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0013025284091770248
+    },
+    "task-dense/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0014218506333480779
+    },
+    "task-dense/novel": {
+      "success": 108,
+      "first_success": 105,
+      "calibration_pulses": 55,
+      "diagnostic_pulses": 102,
+      "attempts": 113,
+      "overconfident_failure": 3,
+      "tasks": 108,
+      "total_pulses": 270,
+      "mean_first_error": 0.0023790001823773
+    },
+    "adaptive-inflate/all": {
+      "success": 324,
+      "first_success": 323,
+      "calibration_pulses": 105,
+      "diagnostic_pulses": 306,
+      "attempts": 327,
+      "overconfident_failure": 0,
+      "tasks": 324,
+      "total_pulses": 738,
+      "mean_first_error": 0.0017083852432368677
+    },
+    "adaptive-inflate/shared": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.0013025284091770248
+    },
+    "adaptive-inflate/abrupt": {
+      "success": 108,
+      "first_success": 108,
+      "calibration_pulses": 30,
+      "diagnostic_pulses": 102,
+      "attempts": 108,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 240,
+      "mean_first_error": 0.001733045265794923
+    },
+    "adaptive-inflate/novel": {
+      "success": 108,
+      "first_success": 107,
+      "calibration_pulses": 45,
+      "diagnostic_pulses": 102,
+      "attempts": 111,
+      "overconfident_failure": 0,
+      "tasks": 108,
+      "total_pulses": 258,
+      "mean_first_error": 0.0020895820547386563
+    },
+    "isotropic/all": {
+      "success": 324,
+      "first_success": 243,
+      "calibration_pulses": 620,
+      "diagnostic_pulses": 306,
+      "attempts": 430,
+      "overconfident_failure": 11,
+      "tasks": 324,
+      "total_pulses": 1356,
+      "mean_first_error": 0.00895879818561101
+    },
+    "isotropic/shared": {
+      "success": 108,
+      "first_success": 84,
+      "calibration_pulses": 190,
+      "diagnostic_pulses": 102,
+      "attempts": 140,
+      "overconfident_failure": 2,
+      "tasks": 108,
+      "total_pulses": 432,
+      "mean_first_error": 0.008347430461151623
+    },
+    "isotropic/abrupt": {
+      "success": 108,
+      "first_success": 80,
+      "calibration_pulses": 205,
+      "diagnostic_pulses": 102,
+      "attempts": 143,
+      "overconfident_failure": 5,
+      "tasks": 108,
+      "total_pulses": 450,
+      "mean_first_error": 0.009602633705571462
+    },
+    "isotropic/novel": {
+      "success": 108,
+      "first_success": 79,
+      "calibration_pulses": 225,
+      "diagnostic_pulses": 102,
+      "attempts": 147,
+      "overconfident_failure": 4,
+      "tasks": 108,
+      "total_pulses": 474,
+      "mean_first_error": 0.008926330390109944
+    }
+  },
+  "contrasts": [
+    {
+      "A": "adaptive-inflate",
+      "B": "global",
+      "perSeed": {
+        "36101": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.008529159263099814,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36102": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": 0.005258340657782613,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36103": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": -6,
+          "first_error_difference": -0.005565100348766096,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36104": {
+          "n": 54,
+          "first_success_difference": 1,
+          "pulse_difference": -6,
+          "first_error_difference": -0.017512456227879107,
+          "first_only_A": 1,
+          "first_only_B": 0
+        },
+        "36105": {
+          "n": 54,
+          "first_success_difference": 1,
+          "pulse_difference": -6,
+          "first_error_difference": 0.009568225388137779,
+          "first_only_A": 1,
+          "first_only_B": 0
+        },
+        "36106": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.02948861355431083,
+          "first_only_A": 0,
+          "first_only_B": 0
+        }
+      },
+      "sums": {
+        "n": 324,
+        "first_success_difference": 2,
+        "pulse_difference": -18,
+        "first_error_difference": -0.046268763348135455,
+        "first_only_A": 2,
+        "first_only_B": 0
+      }
+    },
+    {
+      "A": "adaptive-inflate",
+      "B": "task-dense",
+      "perSeed": {
+        "36101": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": 0.006323307970843822,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36102": {
+          "n": 54,
+          "first_success_difference": 1,
+          "pulse_difference": 0,
+          "first_error_difference": -0.006229121462893283,
+          "first_only_A": 1,
+          "first_only_B": 0
+        },
+        "36103": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": -6,
+          "first_error_difference": 0.009603201088086322,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36104": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.008402466975189066,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36105": {
+          "n": 54,
+          "first_success_difference": 1,
+          "pulse_difference": -6,
+          "first_error_difference": -0.0029037677799323286,
+          "first_only_A": 1,
+          "first_only_B": 0
+        },
+        "36106": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": 0.0039607096783703805,
+          "first_only_A": 0,
+          "first_only_B": 0
+        }
+      },
+      "sums": {
+        "n": 324,
+        "first_success_difference": 2,
+        "pulse_difference": -12,
+        "first_error_difference": 0.0023518625192858467,
+        "first_only_A": 2,
+        "first_only_B": 0
+      }
+    },
+    {
+      "A": "task-dense",
+      "B": "global",
+      "perSeed": {
+        "36101": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.014852467233943636,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36102": {
+          "n": 54,
+          "first_success_difference": -1,
+          "pulse_difference": 0,
+          "first_error_difference": 0.011487462120675897,
+          "first_only_A": 0,
+          "first_only_B": 1
+        },
+        "36103": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.015168301436852417,
+          "first_only_A": 0,
+          "first_only_B": 0
+        },
+        "36104": {
+          "n": 54,
+          "first_success_difference": 1,
+          "pulse_difference": -6,
+          "first_error_difference": -0.009109989252690041,
+          "first_only_A": 1,
+          "first_only_B": 0
+        },
+        "36105": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": 0.012471993168070107,
+          "first_only_A": 1,
+          "first_only_B": 1
+        },
+        "36106": {
+          "n": 54,
+          "first_success_difference": 0,
+          "pulse_difference": 0,
+          "first_error_difference": -0.03344932323268121,
+          "first_only_A": 0,
+          "first_only_B": 0
+        }
+      },
+      "sums": {
+        "n": 324,
+        "first_success_difference": 0,
+        "pulse_difference": -6,
+        "first_error_difference": -0.0486206258674213,
+        "first_only_A": 2,
+        "first_only_B": 2
+      }
+    },
+    {
+      "A": "adaptive-inflate",
+      "B": "isotropic",
+      "perSeed": {
+        "36101": {
+          "n": 54,
+          "first_success_difference": 17,
+          "pulse_difference": -126,
+          "first_error_difference": -0.42610140318864353,
+          "first_only_A": 18,
+          "first_only_B": 1
+        },
+        "36102": {
+          "n": 54,
+          "first_success_difference": 11,
+          "pulse_difference": -84,
+          "first_error_difference": -0.34458781738307637,
+          "first_only_A": 11,
+          "first_only_B": 0
+        },
+        "36103": {
+          "n": 54,
+          "first_success_difference": 10,
+          "pulse_difference": -96,
+          "first_error_difference": -0.3490689591604373,
+          "first_only_A": 10,
+          "first_only_B": 0
+        },
+        "36104": {
+          "n": 54,
+          "first_success_difference": 12,
+          "pulse_difference": -90,
+          "first_error_difference": -0.37787226866694723,
+          "first_only_A": 12,
+          "first_only_B": 0
+        },
+        "36105": {
+          "n": 54,
+          "first_success_difference": 13,
+          "pulse_difference": -114,
+          "first_error_difference": -0.36608524881339527,
+          "first_only_A": 13,
+          "first_only_B": 0
+        },
+        "36106": {
+          "n": 54,
+          "first_success_difference": 17,
+          "pulse_difference": -108,
+          "first_error_difference": -0.485418096116722,
+          "first_only_A": 17,
+          "first_only_B": 0
+        }
+      },
+      "sums": {
+        "n": 324,
+        "first_success_difference": 80,
+        "pulse_difference": -618,
+        "first_error_difference": -2.3491337933292216,
+        "first_only_A": 81,
+        "first_only_B": 1
+      }
+    }
+  ],
+  "rowsFiles": [
+    "experiment-036-shared.json",
+    "experiment-036-abrupt.json",
+    "experiment-036-novel.json"
+  ]
+}

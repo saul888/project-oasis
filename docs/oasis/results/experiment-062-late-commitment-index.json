@@ -1,0 +1,1333 @@
+{
+  "seeds": [
+    62051,
+    62052,
+    62053,
+    62054,
+    62055,
+    62056,
+    62057,
+    62058
+  ],
+  "families": [
+    "static",
+    "source-twice",
+    "goal-late",
+    "goal-late-noisy",
+    "combined-late"
+  ],
+  "modes": [
+    "legacy",
+    "single-refresh",
+    "full-three",
+    "adaptive-two-three"
+  ],
+  "summary": {
+    "legacy": {
+      "trials": 40,
+      "success": 28,
+      "observed_success": 28,
+      "first_attempt": 7,
+      "frames": 288,
+      "rendered_images": 576,
+      "moves": 603,
+      "retries": 51,
+      "replans": 85,
+      "source_replans": 0,
+      "goal_replans": 0,
+      "checks": 0,
+      "failed_checks": 0,
+      "drops": 0,
+      "elapsed_ms": 61919.94788599925,
+      "false_success": 0,
+      "source_events": 32,
+      "goal_events": 24,
+      "injected_reports": 16
+    },
+    "single-refresh": {
+      "trials": 40,
+      "success": 24,
+      "observed_success": 24,
+      "first_attempt": 23,
+      "frames": 411,
+      "rendered_images": 822,
+      "moves": 501,
+      "retries": 34,
+      "replans": 231,
+      "source_replans": 206,
+      "goal_replans": 25,
+      "checks": 387,
+      "failed_checks": 0,
+      "drops": 2,
+      "elapsed_ms": 68673.28141799987,
+      "false_success": 0,
+      "source_events": 32,
+      "goal_events": 16,
+      "injected_reports": 10
+    },
+    "full-three": {
+      "trials": 40,
+      "success": 24,
+      "observed_success": 24,
+      "first_attempt": 23,
+      "frames": 1158,
+      "rendered_images": 2316,
+      "moves": 492,
+      "retries": 34,
+      "replans": 222,
+      "source_replans": 206,
+      "goal_replans": 16,
+      "checks": 378,
+      "failed_checks": 0,
+      "drops": 2,
+      "elapsed_ms": 155248.36269199988,
+      "false_success": 0,
+      "source_events": 32,
+      "goal_events": 16,
+      "injected_reports": 10
+    },
+    "adaptive-two-three": {
+      "trials": 40,
+      "success": 24,
+      "observed_success": 24,
+      "first_attempt": 23,
+      "frames": 790,
+      "rendered_images": 1580,
+      "moves": 492,
+      "retries": 34,
+      "replans": 222,
+      "source_replans": 206,
+      "goal_replans": 16,
+      "checks": 378,
+      "failed_checks": 0,
+      "drops": 2,
+      "elapsed_ms": 111808.94599000101,
+      "false_success": 0,
+      "source_events": 32,
+      "goal_events": 16,
+      "injected_reports": 10
+    }
+  },
+  "evidence_files": [
+    "experiment-062-late-commitment-seed62051.json.gz.b64",
+    "experiment-062-late-commitment-seed62052.json.gz.b64",
+    "experiment-062-late-commitment-seed62053.json.gz.b64",
+    "experiment-062-late-commitment-seed62054.json.gz.b64",
+    "experiment-062-late-commitment-seed62055.json.gz.b64",
+    "experiment-062-late-commitment-seed62056.json.gz.b64",
+    "experiment-062-late-commitment-seed62057.json.gz.b64",
+    "experiment-062-late-commitment-seed62058.json.gz.b64"
+  ],
+  "evidence_sha256": {
+    "experiment-062-late-commitment-seed62051.json.gz.b64": "c36150ae9d016fb65e54adad8d5a5afbf69b3fe85734f75df3ee04434dffb5b4",
+    "experiment-062-late-commitment-seed62052.json.gz.b64": "af578f5a08b6f8229d0d62f4045f75f034e8c6eed11a69805939ba5b8ae33ff4",
+    "experiment-062-late-commitment-seed62053.json.gz.b64": "524c72e87ad8e06d28c55bb47f63c49706808ce71808f7846f414f56f88feb85",
+    "experiment-062-late-commitment-seed62054.json.gz.b64": "093b483f1ea502ad4bfd3d9149f01142c4ecadbc9e0595a6f678aad0ddcb4ff5",
+    "experiment-062-late-commitment-seed62055.json.gz.b64": "291ef78d2193d56123fe69b5b9a593f879b8546bc94ff4042b59023663bb214d",
+    "experiment-062-late-commitment-seed62056.json.gz.b64": "7f98e16db293184246a642db3194409f07d658cb2d83cdfde78600bd408b5ed8",
+    "experiment-062-late-commitment-seed62057.json.gz.b64": "b4693e4ca096aac575adbd5f1cdba2a7db59d6aeca4c87731811a59266a0d85f",
+    "experiment-062-late-commitment-seed62058.json.gz.b64": "b00dfe6eb2ec079efd585331211339d48e4534550459083860cbc40966594ca4"
+  },
+  "original_output_sha256": "c6e8c63f3e378e445b46445297271151f3bc12599a33cebae2722b9503bf21e3",
+  "audit": {
+    "rows": 160,
+    "summary": {
+      "legacy": {
+        "trials": 40,
+        "success": 28,
+        "first_attempt": 7,
+        "frames": 288,
+        "images": 576,
+        "moves": 603,
+        "retries": 51,
+        "drops": 0,
+        "releases": 79,
+        "off_goal_releases": 51,
+        "faults": 16,
+        "sources": 32,
+        "goals": 24,
+        "checks": 0,
+        "three_checks": 0,
+        "rejected_checks": 0,
+        "accepted_geometry_checks": 0,
+        "accepted_error_above_20mm": 0,
+        "bound_checks": 0,
+        "elapsed_ms": 61919.94788599925,
+        "source_complete": 40,
+        "goal_complete": 40,
+        "raw_errors": {
+          "n": 576,
+          "median_mm": 6.313585033689869,
+          "p95_mm": 23.947188713958184,
+          "max_mm": 34.0504856385058
+        },
+        "accepted_errors": {
+          "n": 0,
+          "median_mm": null,
+          "p95_mm": null,
+          "max_mm": null
+        },
+        "families": {
+          "static": {
+            "success": 8,
+            "first_attempt": 7,
+            "frames": 34,
+            "moves": 69,
+            "off_goal_releases": 1,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "source-twice": {
+            "success": 8,
+            "first_attempt": 0,
+            "frames": 48,
+            "moves": 95,
+            "off_goal_releases": 8,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "goal-late": {
+            "success": 4,
+            "first_attempt": 0,
+            "frames": 66,
+            "moves": 143,
+            "off_goal_releases": 13,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "goal-late-noisy": {
+            "success": 4,
+            "first_attempt": 0,
+            "frames": 66,
+            "moves": 143,
+            "off_goal_releases": 13,
+            "faults": 8,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "combined-late": {
+            "success": 4,
+            "first_attempt": 0,
+            "frames": 74,
+            "moves": 153,
+            "off_goal_releases": 16,
+            "faults": 8,
+            "source_complete": 8,
+            "goal_complete": 8
+          }
+        }
+      },
+      "single-refresh": {
+        "trials": 40,
+        "success": 24,
+        "first_attempt": 23,
+        "frames": 411,
+        "images": 822,
+        "moves": 501,
+        "retries": 34,
+        "drops": 2,
+        "releases": 32,
+        "off_goal_releases": 8,
+        "faults": 10,
+        "sources": 32,
+        "goals": 16,
+        "checks": 387,
+        "three_checks": 0,
+        "rejected_checks": 0,
+        "accepted_geometry_checks": 0,
+        "accepted_error_above_20mm": 0,
+        "bound_checks": 0,
+        "elapsed_ms": 68673.28141799987,
+        "source_complete": 40,
+        "goal_complete": 32,
+        "raw_errors": {
+          "n": 822,
+          "median_mm": 8.240185185239817,
+          "p95_mm": 20.206723390660073,
+          "max_mm": 32.42603621985143
+        },
+        "accepted_errors": {
+          "n": 0,
+          "median_mm": null,
+          "p95_mm": null,
+          "max_mm": null
+        },
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 5,
+            "frames": 70,
+            "moves": 92,
+            "off_goal_releases": 2,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "source-twice": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 90,
+            "moves": 102,
+            "off_goal_releases": 0,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "goal-late": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 74,
+            "moves": 96,
+            "off_goal_releases": 3,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "goal-late-noisy": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 79,
+            "moves": 101,
+            "off_goal_releases": 3,
+            "faults": 6,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "combined-late": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 98,
+            "moves": 110,
+            "off_goal_releases": 0,
+            "faults": 4,
+            "source_complete": 8,
+            "goal_complete": 4
+          }
+        }
+      },
+      "full-three": {
+        "trials": 40,
+        "success": 24,
+        "first_attempt": 23,
+        "frames": 1158,
+        "images": 2316,
+        "moves": 492,
+        "retries": 34,
+        "drops": 2,
+        "releases": 32,
+        "off_goal_releases": 8,
+        "faults": 10,
+        "sources": 32,
+        "goals": 16,
+        "checks": 378,
+        "three_checks": 378,
+        "rejected_checks": 0,
+        "accepted_geometry_checks": 378,
+        "accepted_error_above_20mm": 40,
+        "bound_checks": 378,
+        "elapsed_ms": 155248.36269199988,
+        "source_complete": 40,
+        "goal_complete": 32,
+        "raw_errors": {
+          "n": 2316,
+          "median_mm": 8.449053725983868,
+          "p95_mm": 20.206723390693195,
+          "max_mm": 32.42603621985143
+        },
+        "accepted_errors": {
+          "n": 378,
+          "median_mm": 12.730949699275751,
+          "p95_mm": 20.206723390568587,
+          "max_mm": 21.12349511873067
+        },
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 5,
+            "frames": 198,
+            "moves": 92,
+            "off_goal_releases": 2,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "source-twice": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 262,
+            "moves": 102,
+            "off_goal_releases": 0,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "goal-late": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 212,
+            "moves": 96,
+            "off_goal_releases": 3,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "goal-late-noisy": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 212,
+            "moves": 96,
+            "off_goal_releases": 3,
+            "faults": 6,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "combined-late": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 274,
+            "moves": 106,
+            "off_goal_releases": 0,
+            "faults": 4,
+            "source_complete": 8,
+            "goal_complete": 4
+          }
+        }
+      },
+      "adaptive-two-three": {
+        "trials": 40,
+        "success": 24,
+        "first_attempt": 23,
+        "frames": 790,
+        "images": 1580,
+        "moves": 492,
+        "retries": 34,
+        "drops": 2,
+        "releases": 32,
+        "off_goal_releases": 8,
+        "faults": 10,
+        "sources": 32,
+        "goals": 16,
+        "checks": 378,
+        "three_checks": 10,
+        "rejected_checks": 0,
+        "accepted_geometry_checks": 378,
+        "accepted_error_above_20mm": 40,
+        "bound_checks": 378,
+        "elapsed_ms": 111808.94599000101,
+        "source_complete": 40,
+        "goal_complete": 32,
+        "raw_errors": {
+          "n": 1580,
+          "median_mm": 8.291437390895911,
+          "p95_mm": 20.206723390693195,
+          "max_mm": 32.42603621985143
+        },
+        "accepted_errors": {
+          "n": 378,
+          "median_mm": 12.730949699275751,
+          "p95_mm": 20.206723390568587,
+          "max_mm": 21.12349511873067
+        },
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 5,
+            "frames": 134,
+            "moves": 92,
+            "off_goal_releases": 2,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "source-twice": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 176,
+            "moves": 102,
+            "off_goal_releases": 0,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 8
+          },
+          "goal-late": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 143,
+            "moves": 96,
+            "off_goal_releases": 3,
+            "faults": 0,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "goal-late-noisy": {
+            "success": 5,
+            "first_attempt": 5,
+            "frames": 149,
+            "moves": 96,
+            "off_goal_releases": 3,
+            "faults": 6,
+            "source_complete": 8,
+            "goal_complete": 6
+          },
+          "combined-late": {
+            "success": 4,
+            "first_attempt": 4,
+            "frames": 188,
+            "moves": 106,
+            "off_goal_releases": 0,
+            "faults": 4,
+            "source_complete": 8,
+            "goal_complete": 4
+          }
+        }
+      }
+    },
+    "paired": {
+      "legacy": {
+        "success": {
+          "better": 4,
+          "equal": 28,
+          "worse": 8,
+          "aggregate_delta": -4
+        },
+        "first_attempt": {
+          "better": 18,
+          "equal": 20,
+          "worse": 2,
+          "aggregate_delta": 16
+        },
+        "frames": {
+          "better": 0,
+          "equal": 0,
+          "worse": 40,
+          "aggregate_delta": -502
+        },
+        "moves": {
+          "better": 28,
+          "equal": 1,
+          "worse": 11,
+          "aggregate_delta": 111
+        },
+        "off_goal_releases": {
+          "better": 30,
+          "equal": 7,
+          "worse": 3,
+          "aggregate_delta": 43
+        }
+      },
+      "single-refresh": {
+        "success": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        },
+        "first_attempt": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        },
+        "frames": {
+          "better": 0,
+          "equal": 0,
+          "worse": 40,
+          "aggregate_delta": -379
+        },
+        "moves": {
+          "better": 9,
+          "equal": 31,
+          "worse": 0,
+          "aggregate_delta": 9
+        },
+        "off_goal_releases": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        }
+      },
+      "full-three": {
+        "success": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        },
+        "first_attempt": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        },
+        "frames": {
+          "better": 40,
+          "equal": 0,
+          "worse": 0,
+          "aggregate_delta": 368
+        },
+        "moves": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        },
+        "off_goal_releases": {
+          "better": 0,
+          "equal": 40,
+          "worse": 0,
+          "aggregate_delta": 0
+        }
+      }
+    }
+  },
+  "failure_analysis": {
+    "legacy": {
+      "failed": 12,
+      "terminal_reasons": {
+        "lost contact on lift": 10,
+        "no bilateral contact": 2
+      },
+      "rejected_check_causes": {},
+      "accepted_bias_counts": {},
+      "example_rejected_checks": [],
+      "source_comparisons": 0,
+      "apparent_static_shifts": 0,
+      "affected_trials": 0,
+      "shift_examples": [],
+      "failed_shift_counts": []
+    },
+    "single-refresh": {
+      "failed": 16,
+      "terminal_reasons": {
+        "source commitment unresolved": 14,
+        "lost contact on transport": 2
+      },
+      "rejected_check_causes": {},
+      "accepted_bias_counts": {},
+      "example_rejected_checks": [],
+      "source_comparisons": 0,
+      "apparent_static_shifts": 0,
+      "affected_trials": 0,
+      "shift_examples": [],
+      "failed_shift_counts": []
+    },
+    "full-three": {
+      "failed": 16,
+      "terminal_reasons": {
+        "source commitment unresolved": 14,
+        "lost contact on transport": 2
+      },
+      "rejected_check_causes": {},
+      "accepted_bias_counts": {
+        "successful_trial/source-initial/accepted": 26,
+        "successful_trial/source-initial/above_20mm": 0,
+        "successful_trial/source-commit/accepted": 60,
+        "successful_trial/source-commit/above_20mm": 4,
+        "successful_trial/goal-initial/accepted": 24,
+        "successful_trial/goal-initial/above_20mm": 0,
+        "successful_trial/goal-commit/accepted": 38,
+        "successful_trial/goal-commit/above_20mm": 0,
+        "failed_trial/source-initial/accepted": 48,
+        "failed_trial/source-initial/above_20mm": 0,
+        "failed_trial/source-commit/accepted": 178,
+        "failed_trial/source-commit/above_20mm": 36,
+        "failed_trial/goal-initial/accepted": 2,
+        "failed_trial/goal-initial/above_20mm": 0,
+        "failed_trial/goal-commit/accepted": 2,
+        "failed_trial/goal-commit/above_20mm": 0
+      },
+      "example_rejected_checks": [],
+      "source_comparisons": 238,
+      "apparent_static_shifts": 174,
+      "affected_trials": 33,
+      "shift_examples": [
+        {
+          "seed": 62051,
+          "family": "static",
+          "estimated_shift_mm": 29.027860583086248,
+          "actual_shift_mm": 3.0672955351794013e-08,
+          "previous": [
+            0.4505807524955978,
+            -0.18242190284750542
+          ],
+          "current": [
+            0.45128459293187073,
+            -0.15340257655154604
+          ],
+          "truth": [
+            0.44712275788159167,
+            -0.1698730851015272
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "static",
+          "estimated_shift_mm": 31.24411647310262,
+          "actual_shift_mm": 0.0,
+          "previous": [
+            0.4967424228701346,
+            -0.19288824120338458
+          ],
+          "current": [
+            0.5037534176192233,
+            -0.16244089703656023
+          ],
+          "truth": [
+            0.49677308439681445,
+            -0.17980227191593506
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 0.00014502994659919055,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.38212275874778895,
+            -0.11187308446009762
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 1.070057110072252e-06,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578878579,
+            -0.11187308509691846
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 6.856360357008524e-11,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.3821227578812879,
+            -0.11187308510167317
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.46462809318212e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578812235,
+            -0.11187308510167888
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.474836390859254e-11,
+          "previous": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.382122757881159,
+            -0.1118730851016845
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.476676591544237e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578810945,
+            -0.11187308510169033
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 6.470034982689819e-11,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.38212275788093014,
+            -0.11187308510170495
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.47139861029364e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578808657,
+            -0.1118730851017108
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.474957005075802e-11,
+          "previous": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.3821227578808012,
+            -0.11187308510171644
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.464750983244723e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578807368,
+            -0.11187308510172217
+          ]
+        }
+      ],
+      "failed_shift_counts": [
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62051,
+          "family": "goal-late",
+          "reason": "lost contact on transport",
+          "apparent_static_shifts": 2
+        },
+        {
+          "seed": 62051,
+          "family": "goal-late-noisy",
+          "reason": "lost contact on transport",
+          "apparent_static_shifts": 2
+        },
+        {
+          "seed": 62051,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62052,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62052,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62053,
+          "family": "static",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62053,
+          "family": "goal-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62053,
+          "family": "goal-late-noisy",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62054,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62054,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62056,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62056,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62057,
+          "family": "static",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62057,
+          "family": "goal-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62057,
+          "family": "goal-late-noisy",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        }
+      ]
+    },
+    "adaptive-two-three": {
+      "failed": 16,
+      "terminal_reasons": {
+        "source commitment unresolved": 14,
+        "lost contact on transport": 2
+      },
+      "rejected_check_causes": {},
+      "accepted_bias_counts": {
+        "successful_trial/source-initial/accepted": 26,
+        "successful_trial/source-initial/above_20mm": 0,
+        "successful_trial/source-commit/accepted": 60,
+        "successful_trial/source-commit/above_20mm": 4,
+        "successful_trial/goal-initial/accepted": 24,
+        "successful_trial/goal-initial/above_20mm": 0,
+        "successful_trial/goal-commit/accepted": 38,
+        "successful_trial/goal-commit/above_20mm": 0,
+        "failed_trial/source-initial/accepted": 48,
+        "failed_trial/source-initial/above_20mm": 0,
+        "failed_trial/source-commit/accepted": 178,
+        "failed_trial/source-commit/above_20mm": 36,
+        "failed_trial/goal-initial/accepted": 2,
+        "failed_trial/goal-initial/above_20mm": 0,
+        "failed_trial/goal-commit/accepted": 2,
+        "failed_trial/goal-commit/above_20mm": 0
+      },
+      "example_rejected_checks": [],
+      "source_comparisons": 238,
+      "apparent_static_shifts": 174,
+      "affected_trials": 33,
+      "shift_examples": [
+        {
+          "seed": 62051,
+          "family": "static",
+          "estimated_shift_mm": 29.027860583086248,
+          "actual_shift_mm": 3.0672955351794013e-08,
+          "previous": [
+            0.4505807524955978,
+            -0.18242190284750542
+          ],
+          "current": [
+            0.45128459293187073,
+            -0.15340257655154604
+          ],
+          "truth": [
+            0.44712275788159167,
+            -0.1698730851015272
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "static",
+          "estimated_shift_mm": 31.24411647310262,
+          "actual_shift_mm": 0.0,
+          "previous": [
+            0.4967424228701346,
+            -0.19288824120338458
+          ],
+          "current": [
+            0.5037534176192233,
+            -0.16244089703656023
+          ],
+          "truth": [
+            0.49677308439681445,
+            -0.17980227191593506
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 0.00014502994659919055,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.38212275874778895,
+            -0.11187308446009762
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 1.070057110072252e-06,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578878579,
+            -0.11187308509691846
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 6.856360357008524e-11,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.3821227578812879,
+            -0.11187308510167317
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.46462809318212e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578812235,
+            -0.11187308510167888
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.474836390859254e-11,
+          "previous": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.382122757881159,
+            -0.1118730851016845
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.476676591544237e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578810945,
+            -0.11187308510169033
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 21.067703088356634,
+          "actual_shift_mm": 6.470034982689819e-11,
+          "previous": [
+            0.38661553140604776,
+            -0.12142718442876006
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.38212275788093014,
+            -0.11187308510170495
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.47139861029364e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578808657,
+            -0.1118730851017108
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.474957005075802e-11,
+          "previous": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "current": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "truth": [
+            0.3821227578808012,
+            -0.11187308510171644
+          ]
+        },
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "estimated_shift_mm": 28.46976802130158,
+          "actual_shift_mm": 6.464750983244723e-11,
+          "previous": [
+            0.3864035243624825,
+            -0.10036054809467411
+          ],
+          "current": [
+            0.3884230489126296,
+            -0.12875859753082516
+          ],
+          "truth": [
+            0.3821227578807368,
+            -0.11187308510172217
+          ]
+        }
+      ],
+      "failed_shift_counts": [
+        {
+          "seed": 62051,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62051,
+          "family": "goal-late",
+          "reason": "lost contact on transport",
+          "apparent_static_shifts": 2
+        },
+        {
+          "seed": 62051,
+          "family": "goal-late-noisy",
+          "reason": "lost contact on transport",
+          "apparent_static_shifts": 2
+        },
+        {
+          "seed": 62051,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62052,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62052,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62053,
+          "family": "static",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62053,
+          "family": "goal-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62053,
+          "family": "goal-late-noisy",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62054,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62054,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62056,
+          "family": "source-twice",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62056,
+          "family": "combined-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 10
+        },
+        {
+          "seed": 62057,
+          "family": "static",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62057,
+          "family": "goal-late",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        },
+        {
+          "seed": 62057,
+          "family": "goal-late-noisy",
+          "reason": "source commitment unresolved",
+          "apparent_static_shifts": 12
+        }
+      ]
+    }
+  },
+  "source_blob_shas": {
+    "late_commitment.py": "257da28e87cb18207662a9a9b18af9777a527421",
+    "late_commitment_audit.py": "a7cc73db8aa3e27fba841a5795ea61acaa758f17",
+    "late_commitment_failure_analysis.py": "f3647c0bf6b8f5527f0caf30e4fd39018a066b53",
+    "late_commitment_geometry_test.py": "272f004c3c5bb33f3e9d4725aa34f3fc610a658a",
+    "late_commitment_pack.py": "c6b29e15cfd4d3a760022da53bc636fc2769d4ce",
+    "pilot.py": "d06400dfd19b05a6d4e748d50c2caeb6cfa66488",
+    "unified.py": "b0a5e21175e27d1fd31d4b2d190f94e05ca238e6",
+    "revision.py": "1b02b2d15f5acd470df88d1c68592ad9af66facf",
+    "composition.py": "3cb670692f8751f8b83c3c5742f812cddc4663c3",
+    "requirements.txt": "3ce24d54625187022c520ae7959c49e3c10b9d70"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "platform": "Linux x86_64",
+    "pybullet": "3.2.7",
+    "numpy": "1.26.4",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "console_log_sha256": "7509d2d5b8f8ade82a0973d3cfb2eec6f8bd8947013c3fc05dd04417745bd2e0",
+  "console_rows_match": true
+}

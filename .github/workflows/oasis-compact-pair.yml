@@ -1,0 +1,27 @@
+name: OASIS compact pair bound
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/compact-pair-bound.mjs
+      - experiments/reality-engine/joint-change-certificates.mjs
+      - scripts/oasis-compact-pair-check.mjs
+      - .github/workflows/oasis-compact-pair.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_COMPACT_PAIR_PATH="$RUNNER_TEMP/compact.json" node scripts/oasis-compact-pair-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compact-pair-evidence
+          path: ${{ runner.temp }}/compact.json
+          retention-days: 30

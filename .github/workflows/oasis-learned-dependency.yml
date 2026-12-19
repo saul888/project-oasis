@@ -1,0 +1,32 @@
+name: OASIS learned dependency adaptation
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/learned_dependency.py
+      - .github/workflows/oasis-learned-dependency.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dependency:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Compare learned dependencies and acquisition policies
+        run: |
+          set -o pipefail
+          OPENBLAS_NUM_THREADS=1 python experiments/external-pybullet/learned_dependency.py --output "$RUNNER_TEMP/dependency.json" | tee "$RUNNER_TEMP/dependency.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learned-dependency-evidence
+          path: |
+            ${{ runner.temp }}/dependency.json
+            ${{ runner.temp }}/dependency.txt
+          retention-days: 30

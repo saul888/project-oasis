@@ -1,0 +1,21 @@
+# Experiment 056 — task-conditioned error marginals
+
+## Model and exact oracle
+Retain the static diagnosis phase, binary endpoint state x, integer linear task answer s=1[w*x>=b], known global error cap E and historical excess cap B. Define M_i(s,v) as the minimum total historical and diagnostic discrepancies among reachable endpoints with answer s and x_i=v, truncated to infinity above E.
+
+For each compressed historical branch, use the descending release-time coordinate order and its nested prefix flip capacities. Forward DP state (prefix length, flip count, integer partial task score) stores minimum cumulative errors including historical errors. Backward DP over the reachable prefix states stores the minimum additional discrepancy to each task answer. Each feasible edge assigning bit v at coordinate i contributes forward cost + edge mismatch + backward cost for each answer. Taking the minimum over such edges and historical branches yields M_i(s,v). Pruning prefixes above E is valid because all further discrepancy costs are nonnegative. This is exact under the tracker model: any full feasible path contributes a candidate; conversely concatenated prefix, edge and suffix obey identical prefix state and quota constraints. Complexity is pseudopolynomial in the integer score span, with historical branch count as a multiplier; no general speed or scalability claim.
+
+After hypothetical new observation y at coordinate i, the minimum errors for answer s are exactly min(M_i(s,y), M_i(s,1-y)+1), truncated above E. This gives both task-side feasibility tests for every possible next report without rerunning the range oracle for each candidate. The bit marginal is min over task sides. These are elementary min-plus identities, not a proof of originality.
+
+## Policies
+Compare skipFixed, directional from 055, taskMargin (maximizes worst-case increase in the larger of the two task-side minimum discrepancies per observation cost), and taskHybrid (same task gain prioritized, then directional ranking; implemented with multiplier 1e6 sufficient for the tested small integer costs/weights, not a generic exact lexicographic comparison for arbitrary magnitudes). Only feasible reports included in worst-case gain. All use exact stopping certificates and skip fixed bits. Pure taskMargin can lose useful weight information on ties. No dominance guarantee for either new ranking.
+
+## Evidence
+160 public synthetic cases with seeds 56001–56004, same four generators and five (n,E) settings as 055; 110 nonterminal. Independent explicit historical endpoint DP/minimax reference, exhaustive selected-policy DAG audit. Passed 9436 range checks, 8559 terminal endpoint checks, 36086 bit marginal checks, 38404 task/bit marginal checks, 37340 hypothetical side-update checks. Checks repeat across policies and states; not independent physical trials.
+
+Sum of per-case worst-case costs: exact 1524, skipFixed 1776, directional 1773, taskMargin 1881, taskHybrid 1698. Hybrid vs directional 22 wins, 138 ties, zero losses; matches exact 108/160 including 50 trivial roots. Signed 593->573, quorum 565->536, dominant 218->215, skew 397->374. Sum of maximum path reads 506->484; range calls 1678->1612. Recorded marginal transitions 151612->64960, but operation costs differ (map keys, task-score tracking), and unique-state policy evaluation time 250->301 ms. Coarse Date.now, fixed mode order, isolated JS with forced-bit assertions inside timing; no deployment latency claim. No physical or independent holdout results.
+
+## Decision
+Retain hybrid as candidate; test independent counterexamples and larger score spans; compare task-conditioned DP against repeated constrained task-side queries and explicit enumeration with separately measured cost. Replace scalar tie multiplier with true lexicographic sorting before broad stress. Consider task-side certificates as a reusable oracle rather than claiming novelty from ranking. Literature priority comparison, realistic sensor budget calibration, CI/Node entrypoint verification and physical validation outstanding.
+
+Run: `node experiments/reality-engine/task-conditioned-marginals.mjs`. Evidence: [experiment-056-task-marginals.json](results/experiment-056-task-marginals.json). Executed module bodies in isolated JS, not Node CLI.

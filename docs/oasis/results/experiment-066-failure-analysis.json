@@ -1,0 +1,77 @@
+{
+  "point": {
+    "actual_release_drift_mm": {
+      "n": 28,
+      "minimum": 0.0002313944686416214,
+      "median": 0.04332883581295577,
+      "maximum": 52.37012230147009
+    },
+    "best_observed_centered_release_margin_mm": {
+      "n": 28,
+      "minimum": -4.889135214025467,
+      "median": 36.089392274169526,
+      "maximum": 50.945455761340405
+    },
+    "minimum_square_side_even_with_perfect_recentering_mm": {
+      "n": 28,
+      "minimum": 283.54978739820996,
+      "median": 288.9518984685463,
+      "maximum": 336.8675252704296
+    },
+    "terminal_reasons": {
+      "verified footprint": 28
+    }
+  },
+  "diameter-zero": {
+    "best_observed_centered_release_margin_mm": {
+      "n": 24,
+      "minimum": 30.158686152253477,
+      "median": 48.298702466086255,
+      "maximum": 54.61432375655328
+    },
+    "minimum_square_side_even_with_perfect_recentering_mm": {
+      "n": 24,
+      "minimum": 276.60590747517296,
+      "median": 280.6287996000634,
+      "maximum": 306.4462629974864
+    },
+    "terminal_reasons": {
+      "grounded footprint unresolved": 24,
+      "no certified translation": 4
+    }
+  },
+  "diameter-fixed": {
+    "best_observed_centered_release_margin_mm": {
+      "n": 28,
+      "minimum": 9.524241181736407,
+      "median": 47.28047932292782,
+      "maximum": 53.27081512587691
+    },
+    "minimum_square_side_even_with_perfect_recentering_mm": {
+      "n": 28,
+      "minimum": 280.65122465273845,
+      "median": 284.8069494756845,
+      "maximum": 336.9139614393394
+    },
+    "terminal_reasons": {
+      "grounded footprint unresolved": 28
+    }
+  },
+  "diameter-adaptive": {
+    "best_observed_centered_release_margin_mm": {
+      "n": 28,
+      "minimum": 9.524241181736407,
+      "median": 43.361108035368304,
+      "maximum": 52.455786296555246
+    },
+    "minimum_square_side_even_with_perfect_recentering_mm": {
+      "n": 28,
+      "minimum": 280.95252097936657,
+      "median": 284.66848502291396,
+      "maximum": 337.0409820955527
+    },
+    "terminal_reasons": {
+      "grounded footprint unresolved": 28
+    }
+  }
+}

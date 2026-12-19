@@ -1,0 +1,276 @@
+{
+  "seeds": [
+    63051,
+    63052,
+    63053,
+    63054,
+    63055,
+    63056
+  ],
+  "families": [
+    "static",
+    "source-twice",
+    "goal-late",
+    "goal-late-noisy",
+    "combined-late"
+  ],
+  "modes": [
+    "legacy",
+    "adaptive-062",
+    "extent-two",
+    "extent-adaptive"
+  ],
+  "kind": "task",
+  "audit": {
+    "rows": 120,
+    "summary": {
+      "legacy": {
+        "trials": 30,
+        "success": 26,
+        "first_attempt": 6,
+        "frames": 223,
+        "rendered_images": 446,
+        "moves": 450,
+        "retries": 34,
+        "replans": 48,
+        "drops": 2,
+        "elapsed_ms": 46377.195387000254,
+        "false_success": 0,
+        "goal_shifts": 18,
+        "source_shifts": 24,
+        "injected_reports": 12,
+        "off_goal_releases": 36,
+        "source_error": {
+          "n": 0
+        },
+        "failures": {
+          "lost contact on lift": 2,
+          "placement not verified": 2
+        },
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "source-twice": {
+            "success": 6,
+            "first_attempt": 0
+          },
+          "goal-late": {
+            "success": 6,
+            "first_attempt": 0
+          },
+          "goal-late-noisy": {
+            "success": 6,
+            "first_attempt": 0
+          },
+          "combined-late": {
+            "success": 2,
+            "first_attempt": 0
+          }
+        }
+      },
+      "adaptive-062": {
+        "trials": 30,
+        "success": 14,
+        "first_attempt": 14,
+        "frames": 655,
+        "rendered_images": 1310,
+        "moves": 374,
+        "retries": 32,
+        "replans": 214,
+        "drops": 0,
+        "elapsed_ms": 88642.91273799996,
+        "false_success": 0,
+        "goal_shifts": 9,
+        "source_shifts": 24,
+        "injected_reports": 5,
+        "off_goal_releases": 0,
+        "source_estimates": 281,
+        "source_comparisons": 219,
+        "apparent_static_shifts": 181,
+        "trials_with_apparent_shifts": 25,
+        "source_error": {
+          "n": 281,
+          "median_mm": 13.15867025985969,
+          "p95_mm": 19.354962104254614,
+          "max_mm": 19.354962104446187
+        },
+        "failures": {
+          "source commitment unresolved": 16
+        },
+        "families": {
+          "static": {
+            "success": 4,
+            "first_attempt": 4
+          },
+          "source-twice": {
+            "success": 1,
+            "first_attempt": 1
+          },
+          "goal-late": {
+            "success": 4,
+            "first_attempt": 4
+          },
+          "goal-late-noisy": {
+            "success": 4,
+            "first_attempt": 4
+          },
+          "combined-late": {
+            "success": 1,
+            "first_attempt": 1
+          }
+        }
+      },
+      "extent-two": {
+        "trials": 30,
+        "success": 30,
+        "first_attempt": 30,
+        "frames": 282,
+        "rendered_images": 564,
+        "moves": 282,
+        "retries": 0,
+        "replans": 42,
+        "drops": 0,
+        "elapsed_ms": 44784.77242900039,
+        "false_success": 0,
+        "goal_shifts": 18,
+        "source_shifts": 24,
+        "injected_reports": 12,
+        "off_goal_releases": 0,
+        "extra_views": 0,
+        "source_estimates": 84,
+        "source_truth_in_box": 84,
+        "source_comparisons": 54,
+        "apparent_static_shifts": 0,
+        "certified_commands": 30,
+        "certified_commands_outside_20mm": 0,
+        "source_error": {
+          "n": 84,
+          "median_mm": 4.727822098185784,
+          "p95_mm": 6.307492650524067,
+          "max_mm": 6.426995178075089
+        },
+        "failures": {},
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "source-twice": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "goal-late": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "goal-late-noisy": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "combined-late": {
+            "success": 6,
+            "first_attempt": 6
+          }
+        }
+      },
+      "extent-adaptive": {
+        "trials": 30,
+        "success": 30,
+        "first_attempt": 30,
+        "frames": 282,
+        "rendered_images": 564,
+        "moves": 282,
+        "retries": 0,
+        "replans": 42,
+        "drops": 0,
+        "elapsed_ms": 45047.90690900019,
+        "false_success": 0,
+        "goal_shifts": 18,
+        "source_shifts": 24,
+        "injected_reports": 12,
+        "off_goal_releases": 0,
+        "extra_views": 0,
+        "source_estimates": 84,
+        "source_truth_in_box": 84,
+        "source_comparisons": 54,
+        "apparent_static_shifts": 0,
+        "certified_commands": 30,
+        "certified_commands_outside_20mm": 0,
+        "source_error": {
+          "n": 84,
+          "median_mm": 4.727822098185784,
+          "p95_mm": 6.307492650524067,
+          "max_mm": 6.426995178075089
+        },
+        "failures": {},
+        "families": {
+          "static": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "source-twice": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "goal-late": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "goal-late-noisy": {
+            "success": 6,
+            "first_attempt": 6
+          },
+          "combined-late": {
+            "success": 6,
+            "first_attempt": 6
+          }
+        }
+      }
+    },
+    "paired": {
+      "legacy": {
+        "success_better": 4,
+        "success_worse": 0
+      },
+      "adaptive-062": {
+        "success_better": 16,
+        "success_worse": 0
+      },
+      "extent-two": {
+        "success_better": 0,
+        "success_worse": 0
+      }
+    }
+  },
+  "evidence_sha256": {
+    "experiment-063-task-seed63051.json.gz.b64": "8498bc2a56a09ae8aa5926fdd2af0171905eae9dec5e492f7891e9edefb0b880",
+    "experiment-063-task-seed63052.json.gz.b64": "83b80fe994bb647257fdc6403e1c3dd748d330066fb009c546b7292797ac07ac",
+    "experiment-063-task-seed63053.json.gz.b64": "750a5a2baec7044e7a8c9354a8816a7a432ad6d098dff44b96958a65f32db6b9",
+    "experiment-063-task-seed63054.json.gz.b64": "561e4c3efbadb0343fa959c8e319edc7aaea26f6d56b2f1f149bcdf4eea5459b",
+    "experiment-063-task-seed63055.json.gz.b64": "00affc0fb22bd5e370a57a970fc0e2625a58535a3b8522f71dd3e1baf8c30c5e",
+    "experiment-063-task-seed63056.json.gz.b64": "5747feda91da1fada0e8298a7126e6c2702d5db7c6f813e5ee42b7c5142bf4d6"
+  },
+  "original_output_sha256": "c591630673db1e928d4081f3e000161c7a13f124e671301ee9bed099763cbfad",
+  "source_blob_shas": {
+    "view_geometry.py": "3ead9eb8699a0607e024a7c0b8ffd00a86957b71",
+    "view_geometry_audit.py": "ab826cb6bc183902beb70da9edcbc6d079d2c007",
+    "view_geometry_pack.py": "836dd75acfc9ee7dbcdf25f1e40371feb127068a",
+    "late_commitment.py": "257da28e87cb18207662a9a9b18af9777a527421",
+    "revision.py": "1b02b2d15f5acd470df88d1c68592ad9af66facf",
+    "unified.py": "b0a5e21175e27d1fd31d4b2d190f94e05ca238e6",
+    "pilot.py": "d06400dfd19b05a6d4e748d50c2caeb6cfa66488",
+    "composition.py": "3cb670692f8751f8b83c3c5742f812cddc4663c3",
+    "requirements.txt": "3ce24d54625187022c520ae7959c49e3c10b9d70"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux x86_64",
+    "pybullet": "3.2.7",
+    "numpy": "1.26.4",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "console_log_sha256": "c2f7f475e2dec6004acd98e98b4b2d8f4745aaa2e1b325592515c9955e2b2b28",
+  "console_rows_match": true
+}

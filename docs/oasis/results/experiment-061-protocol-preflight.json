@@ -1,0 +1,13 @@
+{
+  "pathsTested": 24,
+  "decisions": 94,
+  "checks": 404,
+  "sourceCommit": "33fdd9ef87fadf6466244e1715c6f35d40cc70a7",
+  "environment": "Isolated JS handler and repository module bodies; not Node stdin/stdout or camera simulation",
+  "dependencies": {
+    "experiments/reality-engine/joint-change-certificates.mjs": "bca085e763c6202df5cbb8252ab61da9be3e10b1",
+    "experiments/reality-engine/adaptive-oracle-selection.mjs": "23d6600c3cbb7174fef8fb1db4986bf9ad0ef9c7",
+    "experiments/reality-engine/extrema-regression-audit.mjs": "d728182c81c7a07dda70b383cefb3c2a89fabedf",
+    "experiments/reality-engine/task-session-robustness.mjs": "efe3aeec332210e55a12bc9b9c8840a99a742f46"
+  }
+}

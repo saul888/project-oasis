@@ -1,0 +1,31 @@
+name: OASIS rank gated evidence
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/rank-gated-evidence.mjs
+      - scripts/oasis-rank-gated-check.mjs
+      - .github/workflows/oasis-rank-gated.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rank-gated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify rank-gated inference and probe screening
+        run: |
+          set -o pipefail
+          OASIS_RANK_RESULTS_PATH="$RUNNER_TEMP/rank-gated.json" node scripts/oasis-rank-gated-check.mjs | tee "$RUNNER_TEMP/rank-gated.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rank-gated-evidence
+          path: |
+            ${{ runner.temp }}/rank-gated.json
+            ${{ runner.temp }}/rank-gated.txt
+          retention-days: 30

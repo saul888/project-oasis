@@ -1,0 +1,1278 @@
+{
+  "sourceCommit": "b8cc5ad9b77887b343d37d69ee8390d78588bbb9",
+  "run": 49175285462,
+  "job": 151275257615,
+  "summary": {
+    "stale/all": {
+      "success": 12,
+      "frames": 18,
+      "moves": 108,
+      "steps": 35640,
+      "repairs": 0,
+      "events": 15,
+      "trials": 18
+    },
+    "stale/static": {
+      "success": 3,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 0,
+      "trials": 3
+    },
+    "stale/relocation": {
+      "success": 0,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 3,
+      "trials": 3
+    },
+    "stale/layout": {
+      "success": 3,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 3,
+      "trials": 3
+    },
+    "stale/unfamiliar-shape": {
+      "success": 3,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 0,
+      "trials": 3
+    },
+    "stale/physics": {
+      "success": 3,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 3,
+      "trials": 3
+    },
+    "stale/combined": {
+      "success": 0,
+      "frames": 3,
+      "moves": 18,
+      "steps": 5940,
+      "repairs": 0,
+      "events": 6,
+      "trials": 3
+    },
+    "full/all": {
+      "success": 18,
+      "frames": 45,
+      "moves": 135,
+      "steps": 41580,
+      "repairs": 18,
+      "events": 15,
+      "trials": 18
+    },
+    "full/static": {
+      "success": 3,
+      "frames": 8,
+      "moves": 23,
+      "steps": 7040,
+      "repairs": 3,
+      "events": 0,
+      "trials": 3
+    },
+    "full/relocation": {
+      "success": 3,
+      "frames": 6,
+      "moves": 21,
+      "steps": 6600,
+      "repairs": 3,
+      "events": 3,
+      "trials": 3
+    },
+    "full/layout": {
+      "success": 3,
+      "frames": 8,
+      "moves": 23,
+      "steps": 7040,
+      "repairs": 3,
+      "events": 3,
+      "trials": 3
+    },
+    "full/unfamiliar-shape": {
+      "success": 3,
+      "frames": 9,
+      "moves": 24,
+      "steps": 7260,
+      "repairs": 3,
+      "events": 0,
+      "trials": 3
+    },
+    "full/physics": {
+      "success": 3,
+      "frames": 8,
+      "moves": 23,
+      "steps": 7040,
+      "repairs": 3,
+      "events": 3,
+      "trials": 3
+    },
+    "full/combined": {
+      "success": 3,
+      "frames": 6,
+      "moves": 21,
+      "steps": 6600,
+      "repairs": 3,
+      "events": 6,
+      "trials": 3
+    },
+    "selective/all": {
+      "success": 17,
+      "frames": 45,
+      "moves": 123,
+      "steps": 38940,
+      "repairs": 6,
+      "events": 15,
+      "trials": 18
+    },
+    "selective/static": {
+      "success": 3,
+      "frames": 8,
+      "moves": 20,
+      "steps": 6380,
+      "repairs": 0,
+      "events": 0,
+      "trials": 3
+    },
+    "selective/relocation": {
+      "success": 3,
+      "frames": 6,
+      "moves": 21,
+      "steps": 6600,
+      "repairs": 3,
+      "events": 3,
+      "trials": 3
+    },
+    "selective/layout": {
+      "success": 3,
+      "frames": 8,
+      "moves": 20,
+      "steps": 6380,
+      "repairs": 0,
+      "events": 3,
+      "trials": 3
+    },
+    "selective/unfamiliar-shape": {
+      "success": 3,
+      "frames": 9,
+      "moves": 21,
+      "steps": 6600,
+      "repairs": 0,
+      "events": 0,
+      "trials": 3
+    },
+    "selective/physics": {
+      "success": 2,
+      "frames": 8,
+      "moves": 20,
+      "steps": 6380,
+      "repairs": 0,
+      "events": 3,
+      "trials": 3
+    },
+    "selective/combined": {
+      "success": 3,
+      "frames": 6,
+      "moves": 21,
+      "steps": 6600,
+      "repairs": 3,
+      "events": 6,
+      "trials": 3
+    }
+  },
+  "rows": [
+    {
+      "seed": 28028,
+      "scenario": "static",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0037134720194383127,
+      "final_xyz": [
+        0.4771751361612642,
+        0.21758960195574376,
+        0.024988806315483714
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "static",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.0033353205017480235,
+      "final_xyz": [
+        0.4771659901983206,
+        0.21824137801294138,
+        0.024988801058512804
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "static",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.005386652596425764,
+      "final_xyz": [
+        0.4772078093643215,
+        0.22460648430460908,
+        0.024988892378191387
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "relocation",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.4185920771940176,
+      "final_xyz": [
+        0.5220768853269909,
+        -0.19647192319624815,
+        0.024988916522194694
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "relocation",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.007527103922315598,
+      "final_xyz": [
+        0.47811333933101163,
+        0.21271317593341027,
+        0.024989439296274705
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "relocation",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.007527103922315598,
+      "final_xyz": [
+        0.47811333933101163,
+        0.21271317593341027,
+        0.024989439296274705
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "layout",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0037134720194383127,
+      "final_xyz": [
+        0.4771751361612642,
+        0.21758960195574376,
+        0.024988806315483714
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "layout",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.0033353205017480235,
+      "final_xyz": [
+        0.4771659901983206,
+        0.21824137801294138,
+        0.024988801058512804
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "layout",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.005386652596425764,
+      "final_xyz": [
+        0.4772078093643215,
+        0.22460648430460908,
+        0.024988892378191387
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "unfamiliar-shape",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0038458812392245267,
+      "final_xyz": [
+        0.47704244215791064,
+        0.21754161554737364,
+        0.024989906153600413
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 28028,
+      "scenario": "unfamiliar-shape",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.003119764044452931,
+      "final_xyz": [
+        0.4770489540849081,
+        0.21898794481371772,
+        0.024989893068617652
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 28028,
+      "scenario": "unfamiliar-shape",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0038493038830088823,
+      "final_xyz": [
+        0.4769603287410782,
+        0.22236168139710505,
+        0.02498988609989634
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 28028,
+      "scenario": "physics",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0032666446602239983,
+      "final_xyz": [
+        0.47714574267634186,
+        0.2215887675936127,
+        0.024988312592482503
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "physics",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.005317069918073322,
+      "final_xyz": [
+        0.47712442371690317,
+        0.22447239237475552,
+        0.024988521097111603
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "physics",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.009471122251312306,
+      "final_xyz": [
+        0.4771690627032367,
+        0.22903813867569522,
+        0.02498848381430078
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "combined",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.4185920814742962,
+      "final_xyz": [
+        0.5220766194618296,
+        -0.1964719543590519,
+        0.02498867533747748
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "combined",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.0031666466731581906,
+      "final_xyz": [
+        0.4782146006296242,
+        0.21738466058782316,
+        0.024988632981363352
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 28028,
+      "scenario": "combined",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.0031666466731581906,
+      "final_xyz": [
+        0.4782146006296242,
+        0.21738466058782316,
+        0.024988632981363352
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "static",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.003549559810462148,
+      "final_xyz": [
+        0.4767073349508711,
+        0.21867420524880618,
+        0.02498874348259637
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "static",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.003727291906570066,
+      "final_xyz": [
+        0.4767286088806579,
+        0.21821374551055223,
+        0.024988786042725367
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "static",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.028351708512589287,
+      "final_xyz": [
+        0.5073072797715346,
+        0.21237557562422144,
+        0.024988811688873635
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "relocation",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.4487186626680052,
+      "final_xyz": [
+        0.5349696585786704,
+        -0.22533894379708974,
+        0.024988916522194763
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "relocation",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.00988165451339572,
+      "final_xyz": [
+        0.47831901826372886,
+        0.21026237214079133,
+        0.024988866885890186
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "relocation",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.00988165451339572,
+      "final_xyz": [
+        0.47831901826372886,
+        0.21026237214079133,
+        0.024988866885890186
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "layout",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.003549559810462148,
+      "final_xyz": [
+        0.4767073349508711,
+        0.21867420524880618,
+        0.02498874348259637
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "layout",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.003727291906570066,
+      "final_xyz": [
+        0.4767286088806579,
+        0.21821374551055223,
+        0.024988786042725367
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "layout",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.028351708512589287,
+      "final_xyz": [
+        0.5073072797715346,
+        0.21237557562422144,
+        0.024988811688873635
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "unfamiliar-shape",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0041003550269164205,
+      "final_xyz": [
+        0.47667486870233533,
+        0.21760074736635557,
+        0.024989078383477283
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 38028,
+      "scenario": "unfamiliar-shape",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.003809240581930905,
+      "final_xyz": [
+        0.4766734052467417,
+        0.21814417642039347,
+        0.024989897239967987
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 38028,
+      "scenario": "unfamiliar-shape",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.01522651135215659,
+      "final_xyz": [
+        0.49521647198479385,
+        0.21944716341172374,
+        0.024989716370863727
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 38028,
+      "scenario": "physics",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.003280624472983009,
+      "final_xyz": [
+        0.4768028349293782,
+        0.22073527712050017,
+        0.024988302436536595
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "physics",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.00404681314726114,
+      "final_xyz": [
+        0.4768389682500209,
+        0.22252677164074436,
+        0.024988351846247158
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "physics",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.39474247253546224,
+      "final_xyz": [
+        0.4980558575459971,
+        -0.17432931114956296,
+        0.024988116874539675
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "combined",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.4487186610267285,
+      "final_xyz": [
+        0.5349693927135084,
+        -0.225338974959893,
+        0.024988675337477596
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "combined",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.006437446023187818,
+      "final_xyz": [
+        0.47824198378780963,
+        0.21380725502711984,
+        0.024988455988060702
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 38028,
+      "scenario": "combined",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.006437446023187818,
+      "final_xyz": [
+        0.47824198378780963,
+        0.21380725502711984,
+        0.024988455988060702
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "static",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.005097631796291114,
+      "final_xyz": [
+        0.47872934921228505,
+        0.21506327066710787,
+        0.024988734875702658
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "static",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.019004139430825254,
+      "final_xyz": [
+        0.4989689707041596,
+        0.21884437638870508,
+        0.024988808351807685
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "static",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.021838403668307627,
+      "final_xyz": [
+        0.5015284869272472,
+        0.2163339223407981,
+        0.02498888503335055
+      ],
+      "frames": 2,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "relocation",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.4683963442025637,
+      "final_xyz": [
+        0.5771479557282079,
+        -0.238211097596028,
+        0.024988916522194763
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "relocation",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.01870413228173081,
+      "final_xyz": [
+        0.4669187811391672,
+        0.20663114524248705,
+        0.02498882548892466
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "relocation",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.01870413228173081,
+      "final_xyz": [
+        0.4669187811391672,
+        0.20663114524248705,
+        0.02498882548892466
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "layout",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.005097631796291114,
+      "final_xyz": [
+        0.47872934921228505,
+        0.21506327066710787,
+        0.024988734875702658
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "layout",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.019004139430825254,
+      "final_xyz": [
+        0.4989689707041596,
+        0.21884437638870508,
+        0.024988808351807685
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "layout",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.021838403668307627,
+      "final_xyz": [
+        0.5015284869272472,
+        0.2163339223407981,
+        0.02498888503335055
+      ],
+      "frames": 2,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "unfamiliar-shape",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.005138713167001745,
+      "final_xyz": [
+        0.4788163888173169,
+        0.2149994562714696,
+        0.02498896125232694
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 48028,
+      "scenario": "unfamiliar-shape",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.005419877243802713,
+      "final_xyz": [
+        0.4788159872513867,
+        0.21471103193911972,
+        0.024989286995962253
+      ],
+      "frames": 3,
+      "moves": 8,
+      "steps": 2420,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 48028,
+      "scenario": "unfamiliar-shape",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.00315228913563559,
+      "final_xyz": [
+        0.4788181011534556,
+        0.2229223350100875,
+        0.024988978029178002
+      ],
+      "frames": 3,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 0,
+      "shape": "cylinder"
+    },
+    {
+      "seed": 48028,
+      "scenario": "physics",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.0023983369737312233,
+      "final_xyz": [
+        0.4788258356589359,
+        0.2179087424023474,
+        0.02498862665715451
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "physics",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.0203075922642128,
+      "final_xyz": [
+        0.5002732603220676,
+        0.2211803471875649,
+        0.024988696202926465
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "physics",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 0,
+      "success": true,
+      "distance": 0.02349056507399644,
+      "final_xyz": [
+        0.5033256890538366,
+        0.2172217131790635,
+        0.02498808024146215
+      ],
+      "frames": 2,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 1,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "combined",
+      "mode": "stale",
+      "reason": "executed",
+      "repairs": 0,
+      "success": false,
+      "distance": 0.46839631954592553,
+      "final_xyz": [
+        0.5771476898630459,
+        -0.23821112875883124,
+        0.024988675337477596
+      ],
+      "frames": 1,
+      "moves": 6,
+      "steps": 1980,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "combined",
+      "mode": "full",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.016227297866687033,
+      "final_xyz": [
+        0.4666567755526209,
+        0.21076509028733625,
+        0.024988114695062576
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    },
+    {
+      "seed": 48028,
+      "scenario": "combined",
+      "mode": "selective",
+      "reason": "executed",
+      "repairs": 1,
+      "success": true,
+      "distance": 0.016227297866687033,
+      "final_xyz": [
+        0.4666567755526209,
+        0.21076509028733625,
+        0.024988114695062576
+      ],
+      "frames": 2,
+      "moves": 7,
+      "steps": 2200,
+      "gripper_commands": 3,
+      "events": 2,
+      "shape": "cube"
+    }
+  ]
+}

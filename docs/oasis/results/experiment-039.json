@@ -1,0 +1,2006 @@
+{
+  "execution": "connector JS runtime; CI separately verified",
+  "cases": 60,
+  "totals": {
+    "all": {
+      "cases": 60,
+      "impossible": 12,
+      "zeroCost": 12,
+      "ref": {
+        "branches": 12955,
+        "nodes": 25970,
+        "subsetChecks": 0,
+        "pruned": 3959
+      },
+      "pair": {
+        "branches": 3760,
+        "nodes": 7580,
+        "subsetChecks": 738744,
+        "pruned": 2425
+      },
+      "cert": {
+        "branches": 2375,
+        "nodes": 4810,
+        "subsetChecks": 586916,
+        "pruned": 1943
+      }
+    },
+    "triangle": {
+      "cases": 12,
+      "impossible": 0,
+      "zeroCost": 0,
+      "ref": {
+        "branches": 2006,
+        "nodes": 4024,
+        "subsetChecks": 0,
+        "pruned": 1036
+      },
+      "pair": {
+        "branches": 2006,
+        "nodes": 4024,
+        "subsetChecks": 338976,
+        "pruned": 1036
+      },
+      "cert": {
+        "branches": 726,
+        "nodes": 1464,
+        "subsetChecks": 196452,
+        "pruned": 594
+      }
+    },
+    "unique": {
+      "cases": 12,
+      "impossible": 0,
+      "zeroCost": 0,
+      "ref": {
+        "branches": 5880,
+        "nodes": 11772,
+        "subsetChecks": 0,
+        "pruned": 1821
+      },
+      "pair": {
+        "branches": 568,
+        "nodes": 1148,
+        "subsetChecks": 167604,
+        "pruned": 567
+      },
+      "cert": {
+        "branches": 568,
+        "nodes": 1148,
+        "subsetChecks": 167604,
+        "pruned": 567
+      }
+    },
+    "shared": {
+      "cases": 12,
+      "impossible": 0,
+      "zeroCost": 12,
+      "ref": {
+        "branches": 0,
+        "nodes": 12,
+        "subsetChecks": 0,
+        "pruned": 0
+      },
+      "pair": {
+        "branches": 0,
+        "nodes": 12,
+        "subsetChecks": 0,
+        "pruned": 0
+      },
+      "cert": {
+        "branches": 0,
+        "nodes": 12,
+        "subsetChecks": 0,
+        "pruned": 0
+      }
+    },
+    "random": {
+      "cases": 12,
+      "impossible": 0,
+      "zeroCost": 0,
+      "ref": {
+        "branches": 3373,
+        "nodes": 6758,
+        "subsetChecks": 0,
+        "pruned": 1063
+      },
+      "pair": {
+        "branches": 1186,
+        "nodes": 2384,
+        "subsetChecks": 227556,
+        "pruned": 750
+      },
+      "cert": {
+        "branches": 1081,
+        "nodes": 2174,
+        "subsetChecks": 218252,
+        "pruned": 710
+      }
+    },
+    "impossible": {
+      "cases": 12,
+      "impossible": 12,
+      "zeroCost": 0,
+      "ref": {
+        "branches": 1696,
+        "nodes": 3404,
+        "subsetChecks": 0,
+        "pruned": 39
+      },
+      "pair": {
+        "branches": 0,
+        "nodes": 12,
+        "subsetChecks": 4608,
+        "pruned": 72
+      },
+      "cert": {
+        "branches": 0,
+        "nodes": 12,
+        "subsetChecks": 4608,
+        "pruned": 72
+      }
+    }
+  },
+  "rows": [
+    {
+      "family": "triangle",
+      "seed": 3901,
+      "ref": {
+        "value": 4.78436010732754,
+        "probe": 6,
+        "nodes": 293,
+        "branches": 146,
+        "pruned": 127,
+        "subsetChecks": 0,
+        "memoHits": 25
+      },
+      "pair": {
+        "value": 4.78436010732754,
+        "probe": 6,
+        "nodes": 293,
+        "branches": 146,
+        "pruned": 127,
+        "subsetChecks": 30624,
+        "memoHits": 25
+      },
+      "cert": {
+        "value": 4.78436010732754,
+        "probe": 6,
+        "nodes": 57,
+        "branches": 28,
+        "pruned": 48,
+        "subsetChecks": 13488,
+        "memoHits": 2
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3902,
+      "ref": {
+        "value": 3.670534056866186,
+        "probe": 3,
+        "nodes": 311,
+        "branches": 155,
+        "pruned": 78,
+        "subsetChecks": 0,
+        "memoHits": 29
+      },
+      "pair": {
+        "value": 3.670534056866186,
+        "probe": 3,
+        "nodes": 311,
+        "branches": 155,
+        "pruned": 78,
+        "subsetChecks": 27400,
+        "memoHits": 29
+      },
+      "cert": {
+        "value": 3.670534056866186,
+        "probe": 3,
+        "nodes": 145,
+        "branches": 72,
+        "pruned": 48,
+        "subsetChecks": 18096,
+        "memoHits": 8
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3903,
+      "ref": {
+        "value": 3.856216648096295,
+        "probe": 6,
+        "nodes": 527,
+        "branches": 263,
+        "pruned": 84,
+        "subsetChecks": 0,
+        "memoHits": 43
+      },
+      "pair": {
+        "value": 3.856216648096295,
+        "probe": 6,
+        "nodes": 527,
+        "branches": 263,
+        "pruned": 84,
+        "subsetChecks": 34668,
+        "memoHits": 43
+      },
+      "cert": {
+        "value": 3.856216648096295,
+        "probe": 6,
+        "nodes": 213,
+        "branches": 106,
+        "pruned": 80,
+        "subsetChecks": 23312,
+        "memoHits": 15
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3904,
+      "ref": {
+        "value": 7.0081703148227605,
+        "probe": 5,
+        "nodes": 335,
+        "branches": 167,
+        "pruned": 91,
+        "subsetChecks": 0,
+        "memoHits": 34
+      },
+      "pair": {
+        "value": 7.0081703148227605,
+        "probe": 5,
+        "nodes": 335,
+        "branches": 167,
+        "pruned": 91,
+        "subsetChecks": 29652,
+        "memoHits": 34
+      },
+      "cert": {
+        "value": 7.0081703148227605,
+        "probe": 5,
+        "nodes": 133,
+        "branches": 66,
+        "pruned": 23,
+        "subsetChecks": 13368,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3905,
+      "ref": {
+        "value": 4.3622455943832525,
+        "probe": 2,
+        "nodes": 143,
+        "branches": 71,
+        "pruned": 103,
+        "subsetChecks": 0,
+        "memoHits": 11
+      },
+      "pair": {
+        "value": 4.3622455943832525,
+        "probe": 2,
+        "nodes": 143,
+        "branches": 71,
+        "pruned": 103,
+        "subsetChecks": 23312,
+        "memoHits": 11
+      },
+      "cert": {
+        "value": 4.3622455943832525,
+        "probe": 2,
+        "nodes": 49,
+        "branches": 24,
+        "pruned": 56,
+        "subsetChecks": 14224,
+        "memoHits": 8
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3906,
+      "ref": {
+        "value": 6.0408288267170915,
+        "probe": 6,
+        "nodes": 527,
+        "branches": 263,
+        "pruned": 119,
+        "subsetChecks": 0,
+        "memoHits": 49
+      },
+      "pair": {
+        "value": 6.0408288267170915,
+        "probe": 6,
+        "nodes": 527,
+        "branches": 263,
+        "pruned": 119,
+        "subsetChecks": 36140,
+        "memoHits": 49
+      },
+      "cert": {
+        "value": 6.0408288267170915,
+        "probe": 6,
+        "nodes": 83,
+        "branches": 41,
+        "pruned": 56,
+        "subsetChecks": 15368,
+        "memoHits": 5
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3907,
+      "ref": {
+        "value": 4.0455449544565925,
+        "probe": 0,
+        "nodes": 229,
+        "branches": 114,
+        "pruned": 89,
+        "subsetChecks": 0,
+        "memoHits": 23
+      },
+      "pair": {
+        "value": 4.0455449544565925,
+        "probe": 0,
+        "nodes": 229,
+        "branches": 114,
+        "pruned": 89,
+        "subsetChecks": 24312,
+        "memoHits": 23
+      },
+      "cert": {
+        "value": 4.0455449544565925,
+        "probe": 0,
+        "nodes": 95,
+        "branches": 47,
+        "pruned": 32,
+        "subsetChecks": 12368,
+        "memoHits": 1
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3908,
+      "ref": {
+        "value": 2,
+        "probe": 6,
+        "nodes": 431,
+        "branches": 215,
+        "pruned": 52,
+        "subsetChecks": 0,
+        "memoHits": 55
+      },
+      "pair": {
+        "value": 2,
+        "probe": 6,
+        "nodes": 431,
+        "branches": 215,
+        "pruned": 52,
+        "subsetChecks": 28280,
+        "memoHits": 55
+      },
+      "cert": {
+        "value": 2,
+        "probe": 6,
+        "nodes": 199,
+        "branches": 99,
+        "pruned": 43,
+        "subsetChecks": 18376,
+        "memoHits": 4
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3909,
+      "ref": {
+        "value": 4.241759373223261,
+        "probe": 3,
+        "nodes": 203,
+        "branches": 101,
+        "pruned": 70,
+        "subsetChecks": 0,
+        "memoHits": 20
+      },
+      "pair": {
+        "value": 4.241759373223261,
+        "probe": 3,
+        "nodes": 203,
+        "branches": 101,
+        "pruned": 70,
+        "subsetChecks": 22528,
+        "memoHits": 20
+      },
+      "cert": {
+        "value": 4.241759373223261,
+        "probe": 3,
+        "nodes": 111,
+        "branches": 55,
+        "pruned": 54,
+        "subsetChecks": 17472,
+        "memoHits": 11
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3910,
+      "ref": {
+        "value": 2,
+        "probe": 4,
+        "nodes": 213,
+        "branches": 106,
+        "pruned": 57,
+        "subsetChecks": 0,
+        "memoHits": 21
+      },
+      "pair": {
+        "value": 2,
+        "probe": 4,
+        "nodes": 213,
+        "branches": 106,
+        "pruned": 57,
+        "subsetChecks": 22032,
+        "memoHits": 21
+      },
+      "cert": {
+        "value": 2,
+        "probe": 4,
+        "nodes": 145,
+        "branches": 72,
+        "pruned": 55,
+        "subsetChecks": 18336,
+        "memoHits": 11
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3911,
+      "ref": {
+        "value": 4.082961997780576,
+        "probe": 4,
+        "nodes": 257,
+        "branches": 128,
+        "pruned": 105,
+        "subsetChecks": 0,
+        "memoHits": 31
+      },
+      "pair": {
+        "value": 4.082961997780576,
+        "probe": 4,
+        "nodes": 257,
+        "branches": 128,
+        "pruned": 105,
+        "subsetChecks": 26952,
+        "memoHits": 31
+      },
+      "cert": {
+        "value": 4.082961997780576,
+        "probe": 4,
+        "nodes": 91,
+        "branches": 45,
+        "pruned": 72,
+        "subsetChecks": 17840,
+        "memoHits": 9
+      }
+    },
+    {
+      "family": "triangle",
+      "seed": 3912,
+      "ref": {
+        "value": 3.693484400098055,
+        "probe": 6,
+        "nodes": 555,
+        "branches": 277,
+        "pruned": 61,
+        "subsetChecks": 0,
+        "memoHits": 47
+      },
+      "pair": {
+        "value": 3.693484400098055,
+        "probe": 6,
+        "nodes": 555,
+        "branches": 277,
+        "pruned": 61,
+        "subsetChecks": 33076,
+        "memoHits": 47
+      },
+      "cert": {
+        "value": 3.693484400098055,
+        "probe": 6,
+        "nodes": 143,
+        "branches": 71,
+        "pruned": 27,
+        "subsetChecks": 14204,
+        "memoHits": 3
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3901,
+      "ref": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 1189,
+        "branches": 594,
+        "pruned": 147,
+        "subsetChecks": 0,
+        "memoHits": 197
+      },
+      "pair": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3902,
+      "ref": {
+        "value": 3.4391564462233477,
+        "probe": 1,
+        "nodes": 513,
+        "branches": 256,
+        "pruned": 172,
+        "subsetChecks": 0,
+        "memoHits": 56
+      },
+      "pair": {
+        "value": 3.4391564462233477,
+        "probe": 1,
+        "nodes": 15,
+        "branches": 7,
+        "pruned": 24,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 3.4391564462233477,
+        "probe": 1,
+        "nodes": 15,
+        "branches": 7,
+        "pruned": 24,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3903,
+      "ref": {
+        "value": 5.487702641209906,
+        "probe": 5,
+        "nodes": 1319,
+        "branches": 659,
+        "pruned": 98,
+        "subsetChecks": 0,
+        "memoHits": 181
+      },
+      "pair": {
+        "value": 5.487702641209906,
+        "probe": 5,
+        "nodes": 361,
+        "branches": 180,
+        "pruned": 95,
+        "subsetChecks": 24796,
+        "memoHits": 28
+      },
+      "cert": {
+        "value": 5.487702641209906,
+        "probe": 5,
+        "nodes": 361,
+        "branches": 180,
+        "pruned": 95,
+        "subsetChecks": 24796,
+        "memoHits": 28
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3904,
+      "ref": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 823,
+        "branches": 411,
+        "pruned": 217,
+        "subsetChecks": 0,
+        "memoHits": 112
+      },
+      "pair": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3905,
+      "ref": {
+        "value": 5,
+        "probe": 0,
+        "nodes": 753,
+        "branches": 376,
+        "pruned": 274,
+        "subsetChecks": 0,
+        "memoHits": 94
+      },
+      "pair": {
+        "value": 5,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 5,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3906,
+      "ref": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 1225,
+        "branches": 612,
+        "pruned": 109,
+        "subsetChecks": 0,
+        "memoHits": 187
+      },
+      "pair": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 47,
+        "branches": 23,
+        "pruned": 46,
+        "subsetChecks": 13312,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 7,
+        "probe": 0,
+        "nodes": 47,
+        "branches": 23,
+        "pruned": 46,
+        "subsetChecks": 13312,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3907,
+      "ref": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 865,
+        "branches": 432,
+        "pruned": 181,
+        "subsetChecks": 0,
+        "memoHits": 157
+      },
+      "pair": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 107,
+        "branches": 53,
+        "pruned": 67,
+        "subsetChecks": 15232,
+        "memoHits": 8
+      },
+      "cert": {
+        "value": 6,
+        "probe": 0,
+        "nodes": 107,
+        "branches": 53,
+        "pruned": 67,
+        "subsetChecks": 15232,
+        "memoHits": 8
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3908,
+      "ref": {
+        "value": 3.81197862014423,
+        "probe": 1,
+        "nodes": 639,
+        "branches": 319,
+        "pruned": 92,
+        "subsetChecks": 0,
+        "memoHits": 114
+      },
+      "pair": {
+        "value": 3.81197862014423,
+        "probe": 1,
+        "nodes": 35,
+        "branches": 17,
+        "pruned": 30,
+        "subsetChecks": 10864,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 3.81197862014423,
+        "probe": 1,
+        "nodes": 35,
+        "branches": 17,
+        "pruned": 30,
+        "subsetChecks": 10864,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3909,
+      "ref": {
+        "value": 7.695679075820518,
+        "probe": 0,
+        "nodes": 1085,
+        "branches": 542,
+        "pruned": 199,
+        "subsetChecks": 0,
+        "memoHits": 134
+      },
+      "pair": {
+        "value": 7.695679075820518,
+        "probe": 0,
+        "nodes": 89,
+        "branches": 44,
+        "pruned": 81,
+        "subsetChecks": 17760,
+        "memoHits": 5
+      },
+      "cert": {
+        "value": 7.695679075820518,
+        "probe": 0,
+        "nodes": 89,
+        "branches": 44,
+        "pruned": 81,
+        "subsetChecks": 17760,
+        "memoHits": 5
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3910,
+      "ref": {
+        "value": 6.850718455092081,
+        "probe": 2,
+        "nodes": 1345,
+        "branches": 672,
+        "pruned": 92,
+        "subsetChecks": 0,
+        "memoHits": 230
+      },
+      "pair": {
+        "value": 6.850718455092081,
+        "probe": 2,
+        "nodes": 355,
+        "branches": 177,
+        "pruned": 76,
+        "subsetChecks": 21344,
+        "memoHits": 45
+      },
+      "cert": {
+        "value": 6.850718455092081,
+        "probe": 2,
+        "nodes": 355,
+        "branches": 177,
+        "pruned": 76,
+        "subsetChecks": 21344,
+        "memoHits": 45
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3911,
+      "ref": {
+        "value": 4,
+        "probe": 0,
+        "nodes": 635,
+        "branches": 317,
+        "pruned": 173,
+        "subsetChecks": 0,
+        "memoHits": 88
+      },
+      "pair": {
+        "value": 4,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 4,
+        "probe": 0,
+        "nodes": 13,
+        "branches": 6,
+        "pruned": 25,
+        "subsetChecks": 9984,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "unique",
+      "seed": 3912,
+      "ref": {
+        "value": 6.519210325077648,
+        "probe": 1,
+        "nodes": 1381,
+        "branches": 690,
+        "pruned": 67,
+        "subsetChecks": 0,
+        "memoHits": 209
+      },
+      "pair": {
+        "value": 6.519210325077648,
+        "probe": 1,
+        "nodes": 87,
+        "branches": 43,
+        "pruned": 48,
+        "subsetChecks": 14376,
+        "memoHits": 3
+      },
+      "cert": {
+        "value": 6.519210325077648,
+        "probe": 1,
+        "nodes": 87,
+        "branches": 43,
+        "pruned": 48,
+        "subsetChecks": 14376,
+        "memoHits": 3
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3901,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3902,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3903,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3904,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3905,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3906,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3907,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3908,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3909,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3910,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3911,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "shared",
+      "seed": 3912,
+      "ref": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "pair": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": 0,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3901,
+      "ref": {
+        "value": 2.146637985657937,
+        "probe": 0,
+        "nodes": 123,
+        "branches": 61,
+        "pruned": 61,
+        "subsetChecks": 0,
+        "memoHits": 9
+      },
+      "pair": {
+        "value": 2.146637985657937,
+        "probe": 0,
+        "nodes": 43,
+        "branches": 21,
+        "pruned": 25,
+        "subsetChecks": 10560,
+        "memoHits": 1
+      },
+      "cert": {
+        "value": 2.146637985657937,
+        "probe": 0,
+        "nodes": 43,
+        "branches": 21,
+        "pruned": 25,
+        "subsetChecks": 10560,
+        "memoHits": 1
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3902,
+      "ref": {
+        "value": 7.182732865270512,
+        "probe": 4,
+        "nodes": 743,
+        "branches": 371,
+        "pruned": 146,
+        "subsetChecks": 0,
+        "memoHits": 103
+      },
+      "pair": {
+        "value": 7.182732865270512,
+        "probe": 4,
+        "nodes": 337,
+        "branches": 168,
+        "pruned": 129,
+        "subsetChecks": 26272,
+        "memoHits": 40
+      },
+      "cert": {
+        "value": 7.182732865270512,
+        "probe": 4,
+        "nodes": 337,
+        "branches": 168,
+        "pruned": 129,
+        "subsetChecks": 26272,
+        "memoHits": 40
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3903,
+      "ref": {
+        "value": 6,
+        "probe": 6,
+        "nodes": 659,
+        "branches": 329,
+        "pruned": 55,
+        "subsetChecks": 0,
+        "memoHits": 86
+      },
+      "pair": {
+        "value": 6,
+        "probe": 6,
+        "nodes": 403,
+        "branches": 201,
+        "pruned": 97,
+        "subsetChecks": 28896,
+        "memoHits": 25
+      },
+      "cert": {
+        "value": 6,
+        "probe": 6,
+        "nodes": 339,
+        "branches": 169,
+        "pruned": 93,
+        "subsetChecks": 25696,
+        "memoHits": 21
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3904,
+      "ref": {
+        "value": 5.564782728824203,
+        "probe": 5,
+        "nodes": 649,
+        "branches": 324,
+        "pruned": 115,
+        "subsetChecks": 0,
+        "memoHits": 119
+      },
+      "pair": {
+        "value": 5.564782728824203,
+        "probe": 5,
+        "nodes": 179,
+        "branches": 89,
+        "pruned": 66,
+        "subsetChecks": 18640,
+        "memoHits": 21
+      },
+      "cert": {
+        "value": 5.564782728824203,
+        "probe": 5,
+        "nodes": 165,
+        "branches": 82,
+        "pruned": 63,
+        "subsetChecks": 18192,
+        "memoHits": 21
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3905,
+      "ref": {
+        "value": 2.7937337719580286,
+        "probe": 6,
+        "nodes": 525,
+        "branches": 262,
+        "pruned": 53,
+        "subsetChecks": 0,
+        "memoHits": 84
+      },
+      "pair": {
+        "value": 2.7937337719580286,
+        "probe": 6,
+        "nodes": 501,
+        "branches": 250,
+        "pruned": 65,
+        "subsetChecks": 29020,
+        "memoHits": 72
+      },
+      "cert": {
+        "value": 2.7937337719580286,
+        "probe": 6,
+        "nodes": 501,
+        "branches": 250,
+        "pruned": 65,
+        "subsetChecks": 29020,
+        "memoHits": 72
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3906,
+      "ref": {
+        "value": 4.023977292654649,
+        "probe": 0,
+        "nodes": 525,
+        "branches": 262,
+        "pruned": 117,
+        "subsetChecks": 0,
+        "memoHits": 79
+      },
+      "pair": {
+        "value": 4.023977292654649,
+        "probe": 0,
+        "nodes": 157,
+        "branches": 78,
+        "pruned": 77,
+        "subsetChecks": 18088,
+        "memoHits": 11
+      },
+      "cert": {
+        "value": 4.023977292654649,
+        "probe": 0,
+        "nodes": 65,
+        "branches": 32,
+        "pruned": 44,
+        "subsetChecks": 13312,
+        "memoHits": 4
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3907,
+      "ref": {
+        "value": 4.77929380029121,
+        "probe": 5,
+        "nodes": 851,
+        "branches": 425,
+        "pruned": 67,
+        "subsetChecks": 0,
+        "memoHits": 97
+      },
+      "pair": {
+        "value": 4.77929380029121,
+        "probe": 5,
+        "nodes": 257,
+        "branches": 128,
+        "pruned": 75,
+        "subsetChecks": 23136,
+        "memoHits": 28
+      },
+      "cert": {
+        "value": 4.77929380029121,
+        "probe": 5,
+        "nodes": 257,
+        "branches": 128,
+        "pruned": 75,
+        "subsetChecks": 23136,
+        "memoHits": 28
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3908,
+      "ref": {
+        "value": 4.059114824348651,
+        "probe": 4,
+        "nodes": 533,
+        "branches": 266,
+        "pruned": 42,
+        "subsetChecks": 0,
+        "memoHits": 79
+      },
+      "pair": {
+        "value": 4.059114824348651,
+        "probe": 4,
+        "nodes": 95,
+        "branches": 47,
+        "pruned": 48,
+        "subsetChecks": 15512,
+        "memoHits": 4
+      },
+      "cert": {
+        "value": 4.059114824348651,
+        "probe": 4,
+        "nodes": 95,
+        "branches": 47,
+        "pruned": 48,
+        "subsetChecks": 15512,
+        "memoHits": 4
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3909,
+      "ref": {
+        "value": 4,
+        "probe": 4,
+        "nodes": 221,
+        "branches": 110,
+        "pruned": 68,
+        "subsetChecks": 0,
+        "memoHits": 17
+      },
+      "pair": {
+        "value": 4,
+        "probe": 4,
+        "nodes": 85,
+        "branches": 42,
+        "pruned": 31,
+        "subsetChecks": 13568,
+        "memoHits": 4
+      },
+      "cert": {
+        "value": 4,
+        "probe": 4,
+        "nodes": 75,
+        "branches": 37,
+        "pruned": 31,
+        "subsetChecks": 13248,
+        "memoHits": 4
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3910,
+      "ref": {
+        "value": 5.110162572820517,
+        "probe": 1,
+        "nodes": 467,
+        "branches": 233,
+        "pruned": 144,
+        "subsetChecks": 0,
+        "memoHits": 26
+      },
+      "pair": {
+        "value": 5.110162572820517,
+        "probe": 1,
+        "nodes": 87,
+        "branches": 43,
+        "pruned": 47,
+        "subsetChecks": 15024,
+        "memoHits": 6
+      },
+      "cert": {
+        "value": 5.110162572820517,
+        "probe": 1,
+        "nodes": 85,
+        "branches": 42,
+        "pruned": 48,
+        "subsetChecks": 15024,
+        "memoHits": 5
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3911,
+      "ref": {
+        "value": 6.79507253741441,
+        "probe": 6,
+        "nodes": 663,
+        "branches": 331,
+        "pruned": 157,
+        "subsetChecks": 0,
+        "memoHits": 72
+      },
+      "pair": {
+        "value": 6.79507253741441,
+        "probe": 6,
+        "nodes": 131,
+        "branches": 65,
+        "pruned": 53,
+        "subsetChecks": 15104,
+        "memoHits": 9
+      },
+      "cert": {
+        "value": 6.79507253741441,
+        "probe": 6,
+        "nodes": 119,
+        "branches": 59,
+        "pruned": 50,
+        "subsetChecks": 14688,
+        "memoHits": 7
+      }
+    },
+    {
+      "family": "random",
+      "seed": 3912,
+      "ref": {
+        "value": 3,
+        "probe": 3,
+        "nodes": 799,
+        "branches": 399,
+        "pruned": 38,
+        "subsetChecks": 0,
+        "memoHits": 120
+      },
+      "pair": {
+        "value": 3,
+        "probe": 3,
+        "nodes": 109,
+        "branches": 54,
+        "pruned": 37,
+        "subsetChecks": 13736,
+        "memoHits": 4
+      },
+      "cert": {
+        "value": 3,
+        "probe": 3,
+        "nodes": 93,
+        "branches": 46,
+        "pruned": 39,
+        "subsetChecks": 13592,
+        "memoHits": 3
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3901,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 247,
+        "branches": 123,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 70
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3902,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 247,
+        "branches": 123,
+        "pruned": 4,
+        "subsetChecks": 0,
+        "memoHits": 64
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3903,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 289,
+        "branches": 144,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 68
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3904,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 361,
+        "branches": 180,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 87
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3905,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 341,
+        "branches": 170,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 103
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3906,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 241,
+        "branches": 120,
+        "pruned": 10,
+        "subsetChecks": 0,
+        "memoHits": 46
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3907,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 219,
+        "branches": 109,
+        "pruned": 2,
+        "subsetChecks": 0,
+        "memoHits": 48
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3908,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 313,
+        "branches": 156,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 90
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3909,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 221,
+        "branches": 110,
+        "pruned": 10,
+        "subsetChecks": 0,
+        "memoHits": 43
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3910,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 313,
+        "branches": 156,
+        "pruned": 8,
+        "subsetChecks": 0,
+        "memoHits": 58
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3911,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 247,
+        "branches": 123,
+        "pruned": 5,
+        "subsetChecks": 0,
+        "memoHits": 59
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    },
+    {
+      "family": "impossible",
+      "seed": 3912,
+      "ref": {
+        "value": null,
+        "probe": null,
+        "nodes": 365,
+        "branches": 182,
+        "pruned": 0,
+        "subsetChecks": 0,
+        "memoHits": 112
+      },
+      "pair": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      },
+      "cert": {
+        "value": null,
+        "probe": null,
+        "nodes": 1,
+        "branches": 0,
+        "pruned": 6,
+        "subsetChecks": 384,
+        "memoHits": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "execution": "connector runtime; GitHub verification separate",
+  "cases": 72,
+  "membership": 8064,
+  "ranges": 3456,
+  "margins": 1728,
+  "truthChecks": 78,
+  "zeroInconsistent": 5,
+  "fragile": 118,
+  "robustCert": 565,
+  "large": [
+    {
+      "n": 32,
+      "seed": 44101,
+      "baseCost": 3,
+      "actualExcess": 8,
+      "calls": 168,
+      "jobVisits": 4650,
+      "mandatory": 23
+    },
+    {
+      "n": 32,
+      "seed": 44102,
+      "baseCost": 8,
+      "actualExcess": 13,
+      "calls": 177,
+      "jobVisits": 5930,
+      "mandatory": 29
+    },
+    {
+      "n": 128,
+      "seed": 44101,
+      "baseCost": 0,
+      "actualExcess": 10,
+      "calls": 649,
+      "jobVisits": 26343,
+      "mandatory": 31
+    },
+    {
+      "n": 128,
+      "seed": 44102,
+      "baseCost": 0,
+      "actualExcess": 11,
+      "calls": 687,
+      "jobVisits": 25643,
+      "mandatory": 25
+    },
+    {
+      "n": 512,
+      "seed": 44101,
+      "baseCost": 7,
+      "actualExcess": 14,
+      "calls": 2463,
+      "jobVisits": 99894,
+      "mandatory": 29
+    },
+    {
+      "n": 512,
+      "seed": 44102,
+      "baseCost": 1,
+      "actualExcess": 11,
+      "calls": 2474,
+      "jobVisits": 83024,
+      "mandatory": 22
+    }
+  ],
+  "rows": [
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 248,
+      "jobVisits": 113,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 271,
+      "jobVisits": 138,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 512,
+      "jobVisits": 513,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 702,
+      "jobVisits": 873,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 677,
+      "jobVisits": 820,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "zero",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 720,
+      "jobVisits": 925,
+      "mandatory": 0
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 501,
+      "jobVisits": 1549,
+      "mandatory": 2
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 380,
+      "jobVisits": 759,
+      "mandatory": 1
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 465,
+      "jobVisits": 2369,
+      "mandatory": 4
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 780,
+      "jobVisits": 3781,
+      "mandatory": 3
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 577,
+      "jobVisits": 2505,
+      "mandatory": 3
+    },
+    {
+      "n": 4,
+      "family": "nominal",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 610,
+      "jobVisits": 2121,
+      "mandatory": 2
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 1,
+      "calls": 658,
+      "jobVisits": 3576,
+      "mandatory": 4
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 552,
+      "jobVisits": 4365,
+      "mandatory": 7
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44003,
+      "baseCost": 1,
+      "actualExcess": 4,
+      "calls": 418,
+      "jobVisits": 2525,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 447,
+      "jobVisits": 2714,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 2,
+      "calls": 462,
+      "jobVisits": 2732,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "surprise",
+      "seed": 44006,
+      "baseCost": 1,
+      "actualExcess": 2,
+      "calls": 545,
+      "jobVisits": 2378,
+      "mandatory": 3
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 572,
+      "jobVisits": 4056,
+      "mandatory": 6
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 296,
+      "jobVisits": 742,
+      "mandatory": 2
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 346,
+      "jobVisits": 1959,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 462,
+      "jobVisits": 2829,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 444,
+      "jobVisits": 2650,
+      "mandatory": 5
+    },
+    {
+      "n": 4,
+      "family": "dense",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 346,
+      "jobVisits": 1267,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 504,
+      "jobVisits": 504,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1134,
+      "jobVisits": 1940,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1101,
+      "jobVisits": 1835,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 486,
+      "jobVisits": 488,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1039,
+      "jobVisits": 1772,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "zero",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 887,
+      "jobVisits": 1251,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1280,
+      "jobVisits": 6732,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 589,
+      "jobVisits": 2607,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 723,
+      "jobVisits": 2039,
+      "mandatory": 1
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 943,
+      "jobVisits": 1829,
+      "mandatory": 0
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 616,
+      "jobVisits": 1379,
+      "mandatory": 1
+    },
+    {
+      "n": 6,
+      "family": "nominal",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1077,
+      "jobVisits": 3545,
+      "mandatory": 1
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 4,
+      "calls": 974,
+      "jobVisits": 4790,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44002,
+      "baseCost": 1,
+      "actualExcess": 3,
+      "calls": 733,
+      "jobVisits": 6977,
+      "mandatory": 8
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 4,
+      "calls": 1036,
+      "jobVisits": 5066,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 985,
+      "jobVisits": 4014,
+      "mandatory": 2
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 562,
+      "jobVisits": 2276,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "surprise",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 874,
+      "jobVisits": 3509,
+      "mandatory": 2
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 926,
+      "jobVisits": 5266,
+      "mandatory": 4
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 471,
+      "jobVisits": 1915,
+      "mandatory": 3
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 412,
+      "jobVisits": 874,
+      "mandatory": 1
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 504,
+      "jobVisits": 1554,
+      "mandatory": 2
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 444,
+      "jobVisits": 2135,
+      "mandatory": 4
+    },
+    {
+      "n": 6,
+      "family": "dense",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 574,
+      "jobVisits": 2496,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 673,
+      "jobVisits": 861,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1237,
+      "jobVisits": 2298,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1077,
+      "jobVisits": 1750,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 843,
+      "jobVisits": 1217,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 990,
+      "jobVisits": 1628,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "zero",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 840,
+      "jobVisits": 1238,
+      "mandatory": 0
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1050,
+      "jobVisits": 3237,
+      "mandatory": 1
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1388,
+      "jobVisits": 9093,
+      "mandatory": 4
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 720,
+      "jobVisits": 3362,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1740,
+      "jobVisits": 10488,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 1256,
+      "jobVisits": 6636,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "nominal",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 705,
+      "jobVisits": 2514,
+      "mandatory": 2
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 2,
+      "calls": 1182,
+      "jobVisits": 6250,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 3,
+      "calls": 921,
+      "jobVisits": 4440,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 2,
+      "calls": 1416,
+      "jobVisits": 7602,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 4,
+      "calls": 1452,
+      "jobVisits": 8217,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44005,
+      "baseCost": 1,
+      "actualExcess": 4,
+      "calls": 1137,
+      "jobVisits": 9325,
+      "mandatory": 6
+    },
+    {
+      "n": 8,
+      "family": "surprise",
+      "seed": 44006,
+      "baseCost": 1,
+      "actualExcess": 3,
+      "calls": 882,
+      "jobVisits": 7721,
+      "mandatory": 7
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44001,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 741,
+      "jobVisits": 2540,
+      "mandatory": 2
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44002,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 328,
+      "jobVisits": 1833,
+      "mandatory": 5
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44003,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 195,
+      "jobVisits": 585,
+      "mandatory": 3
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44004,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 444,
+      "jobVisits": 2702,
+      "mandatory": 5
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44005,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 441,
+      "jobVisits": 2154,
+      "mandatory": 4
+    },
+    {
+      "n": 8,
+      "family": "dense",
+      "seed": 44006,
+      "baseCost": 0,
+      "actualExcess": 0,
+      "calls": 447,
+      "jobVisits": 1338,
+      "mandatory": 2
+    }
+  ]
+}

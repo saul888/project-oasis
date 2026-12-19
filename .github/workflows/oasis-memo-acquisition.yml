@@ -1,0 +1,32 @@
+name: OASIS memo acquisition
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/partition-acquisition-bound.mjs
+      - scripts/oasis-memo-acquisition-check.mjs
+      - .github/workflows/oasis-memo-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  memo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Compare memoized exact planners with repeated timings
+        run: |
+          set -o pipefail
+          OASIS_MEMO_RESULTS_PATH="$RUNNER_TEMP/memo.json" node scripts/oasis-memo-acquisition-check.mjs | tee "$RUNNER_TEMP/memo.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: memo-acquisition-evidence
+          path: |
+            ${{ runner.temp }}/memo.json
+            ${{ runner.temp }}/memo.txt
+          retention-days: 30

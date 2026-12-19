@@ -1,0 +1,52 @@
+{
+  "runId": 49037089038,
+  "jobId": 150834413872,
+  "testedCommit": "96ec591ef0fbf5dcb3ff23e0ee8dec7035658085",
+  "summary": {
+    "full": {
+      "trials": 72,
+      "completed": 70,
+      "probes": 1893,
+      "gripUpdates": 46,
+      "carryRepairs": 36,
+      "searches": 202,
+      "actions": 1126,
+      "observations": 1106,
+      "actualCarryEvents": 60,
+      "gripInterlocks": 0,
+      "failures": {
+        "Carry target unreachable": 2
+      }
+    },
+    "selective": {
+      "trials": 72,
+      "completed": 70,
+      "probes": 1725,
+      "gripUpdates": 46,
+      "carryRepairs": 36,
+      "searches": 191,
+      "actions": 1130,
+      "observations": 1110,
+      "actualCarryEvents": 60,
+      "gripInterlocks": 0,
+      "failures": {
+        "Carry target unreachable": 2
+      }
+    },
+    "spatial-only": {
+      "trials": 72,
+      "completed": 70,
+      "probes": 1897,
+      "gripUpdates": 46,
+      "carryRepairs": 36,
+      "searches": 191,
+      "actions": 1130,
+      "observations": 1110,
+      "actualCarryEvents": 60,
+      "gripInterlocks": 0,
+      "failures": {
+        "Carry target unreachable": 2
+      }
+    }
+  }
+}

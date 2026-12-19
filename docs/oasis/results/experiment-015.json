@@ -1,0 +1,1913 @@
+{
+  "execution": "connector JavaScript runtime; CI verification separate",
+  "scenarios": 27,
+  "taskPositions": 81,
+  "totals": {
+    "exact": {
+      "cost": 17.79528,
+      "fail": 11.833680000000005,
+      "abstain": 0,
+      "probe": 49.68,
+      "complete": 69.16632,
+      "decisionNodes": 3276160
+    },
+    "lookahead2": {
+      "cost": 17.79528,
+      "fail": 11.833680000000005,
+      "abstain": 0,
+      "probe": 49.68,
+      "complete": 69.16632,
+      "decisionNodes": 262660
+    },
+    "myopic": {
+      "cost": 17.79528,
+      "fail": 11.833680000000005,
+      "abstain": 0,
+      "probe": 49.68,
+      "complete": 69.16632,
+      "decisionNodes": 20760
+    },
+    "marginal": {
+      "cost": 22.094399999999997,
+      "fail": 8.984400000000003,
+      "abstain": 21,
+      "probe": 48,
+      "complete": 51.015600000000006,
+      "decisionNodes": 18018
+    },
+    "reset": {
+      "cost": 21.024400000000004,
+      "fail": 13.464400000000001,
+      "abstain": 0,
+      "probe": 63,
+      "complete": 67.53559999999999,
+      "decisionNodes": 26712
+    }
+  },
+  "counterexample": [
+    {
+      "belief": [
+        0.5,
+        0,
+        0,
+        0.5
+      ],
+      "marginals": [
+        0.5,
+        0.5
+      ],
+      "parityOne": 0
+    },
+    {
+      "belief": [
+        0,
+        0.5,
+        0.5,
+        0
+      ],
+      "marginals": [
+        0.5,
+        0.5
+      ],
+      "parityOne": 1
+    }
+  ],
+  "rows": [
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 126444
+        },
+        "lookahead2": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 11644
+        },
+        "myopic": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 984
+        },
+        "marginal": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 126444
+        },
+        "lookahead2": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 11644
+        },
+        "myopic": {
+          "cost": 0.6168,
+          "fail": 0.3768,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 984
+        },
+        "marginal": {
+          "cost": 0.918,
+          "fail": 0.32800000000000007,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.672,
+          "decisionNodes": 354
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.58,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.66,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.58,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.66,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.58,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.66,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.58,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.66,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 126636
+        },
+        "lookahead2": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 11836
+        },
+        "myopic": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.30000000000000004,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.6999999999999997,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7200000000000001,
+          "fail": 0.4800000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.52,
+          "decisionNodes": 126444
+        },
+        "lookahead2": {
+          "cost": 0.7200000000000001,
+          "fail": 0.4800000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.52,
+          "decisionNodes": 11644
+        },
+        "myopic": {
+          "cost": 0.7200000000000001,
+          "fail": 0.4800000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.52,
+          "decisionNodes": 984
+        },
+        "marginal": {
+          "cost": 0.97,
+          "fail": 0.15000000000000002,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.85,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.79,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.79,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.79,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.79,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 126636
+        },
+        "lookahead2": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 11836
+        },
+        "myopic": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.30000000000000004,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.7000000000000002,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.81,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 126636
+        },
+        "lookahead2": {
+          "cost": 0.81,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 11836
+        },
+        "myopic": {
+          "cost": 0.81,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        },
+        "marginal": {
+          "cost": 0.97,
+          "fail": 0.15000000000000002,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.85,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "uniform",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.81,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 124420
+        },
+        "lookahead2": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 9620
+        },
+        "myopic": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 600
+        },
+        "marginal": {
+          "cost": 0.6168000000000001,
+          "fail": 0.3768000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.7014400000000001,
+          "fail": 0.4614400000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5385599999999995,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.44680000000000003,
+          "fail": 0.3268000000000001,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 107538
+        },
+        "lookahead2": {
+          "cost": 0.44680000000000003,
+          "fail": 0.3268000000000001,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 7088
+        },
+        "myopic": {
+          "cost": 0.44680000000000003,
+          "fail": 0.3268000000000001,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 528
+        },
+        "marginal": {
+          "cost": 0.918,
+          "fail": 0.32800000000000007,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.672,
+          "decisionNodes": 354
+        },
+        "reset": {
+          "cost": 0.53144,
+          "fail": 0.41144000000000003,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.5885599999999998,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 124468
+        },
+        "lookahead2": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 9668
+        },
+        "myopic": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 648
+        },
+        "marginal": {
+          "cost": 0.5800000000000001,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6599999999999997,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000002,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.5330000000000004,
+          "decisionNodes": 126540
+        },
+        "lookahead2": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.5330000000000004,
+          "decisionNodes": 11740
+        },
+        "myopic": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.5330000000000004,
+          "decisionNodes": 1080
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.30000000000000004,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.7,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.7840000000000001,
+          "fail": 0.544,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.456,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.5500000000000002,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 107538
+        },
+        "lookahead2": {
+          "cost": 0.5500000000000002,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 7088
+        },
+        "myopic": {
+          "cost": 0.5500000000000002,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 528
+        },
+        "marginal": {
+          "cost": 0.9700000000000001,
+          "fail": 0.15000000000000002,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.8500000000000001,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.6140000000000001,
+          "fail": 0.494,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.5060000000000002,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000002,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.3000000000000001,
+          "abstain": 1.0000000000000002,
+          "probe": 2,
+          "complete": 1.7000000000000002,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.9881600000000001,
+          "fail": 0.7481600000000003,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.2518400000000005,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6,
+          "decisionNodes": 107634
+        },
+        "lookahead2": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6,
+          "decisionNodes": 7184
+        },
+        "myopic": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6,
+          "decisionNodes": 624
+        },
+        "marginal": {
+          "cost": 0.9700000000000001,
+          "fail": 0.15000000000000005,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.8500000000000002,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.81816,
+          "fail": 0.6981600000000001,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.30184,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "positive-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.45,
+          0.05,
+          0.05,
+          0.45
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000003,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.5500000000000003,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 124420
+        },
+        "lookahead2": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 9620
+        },
+        "myopic": {
+          "cost": 0.4788,
+          "fail": 0.35880000000000006,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6411999999999995,
+          "decisionNodes": 600
+        },
+        "marginal": {
+          "cost": 0.6168,
+          "fail": 0.3768000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6231999999999998,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.7014400000000001,
+          "fail": 0.4614400000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5385599999999995,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.44680000000000003,
+          "fail": 0.32680000000000003,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 107538
+        },
+        "lookahead2": {
+          "cost": 0.44680000000000003,
+          "fail": 0.32680000000000003,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 7088
+        },
+        "myopic": {
+          "cost": 0.44680000000000003,
+          "fail": 0.32680000000000003,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.6731999999999996,
+          "decisionNodes": 528
+        },
+        "marginal": {
+          "cost": 0.918,
+          "fail": 0.32800000000000007,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.672,
+          "decisionNodes": 354
+        },
+        "reset": {
+          "cost": 0.53144,
+          "fail": 0.41144000000000003,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.5885599999999998,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "persistent",
+        "t": [
+          0.94,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 124468
+        },
+        "lookahead2": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 9668
+        },
+        "myopic": {
+          "cost": 0.46224,
+          "fail": 0.3374400000000001,
+          "abstain": 0,
+          "probe": 1.04,
+          "complete": 2.66256,
+          "decisionNodes": 648
+        },
+        "marginal": {
+          "cost": 0.5800000000000001,
+          "fail": 0.3400000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6599999999999997,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000002,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.533,
+          "decisionNodes": 126540
+        },
+        "lookahead2": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.533,
+          "decisionNodes": 11740
+        },
+        "myopic": {
+          "cost": 0.7430000000000002,
+          "fail": 0.4670000000000001,
+          "abstain": 0,
+          "probe": 2.3,
+          "complete": 2.533,
+          "decisionNodes": 1080
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.30000000000000004,
+          "abstain": 1,
+          "probe": 2,
+          "complete": 1.7,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.7840000000000001,
+          "fail": 0.544,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4559999999999995,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.55,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 107538
+        },
+        "lookahead2": {
+          "cost": 0.55,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 7088
+        },
+        "myopic": {
+          "cost": 0.55,
+          "fail": 0.43000000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.57,
+          "decisionNodes": 528
+        },
+        "marginal": {
+          "cost": 0.97,
+          "fail": 0.15000000000000002,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.8500000000000001,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.6140000000000001,
+          "fail": 0.49400000000000005,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.5060000000000002,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "coupled",
+        "t": [
+          0.7,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.7900000000000001,
+          "fail": 0.55,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.45,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000002,
+          "fail": 0.45000000000000007,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          1,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.8,
+          "fail": 0.56,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.4400000000000004,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.89,
+          "fail": 0.3000000000000001,
+          "abstain": 1.0000000000000002,
+          "probe": 2,
+          "complete": 1.7000000000000002,
+          "decisionNodes": 984
+        },
+        "reset": {
+          "cost": 0.9881600000000001,
+          "fail": 0.7481600000000002,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.2518400000000005,
+          "decisionNodes": 984
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          2,
+          0,
+          2
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6000000000000005,
+          "decisionNodes": 107634
+        },
+        "lookahead2": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6000000000000005,
+          "decisionNodes": 7184
+        },
+        "myopic": {
+          "cost": 0.6400000000000001,
+          "fail": 0.40000000000000013,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.6000000000000005,
+          "decisionNodes": 624
+        },
+        "marginal": {
+          "cost": 0.9700000000000001,
+          "fail": 0.15000000000000005,
+          "abstain": 2,
+          "probe": 1,
+          "complete": 0.8500000000000002,
+          "decisionNodes": 306
+        },
+        "reset": {
+          "cost": 0.81816,
+          "fail": 0.6981600000000001,
+          "abstain": 0,
+          "probe": 1,
+          "complete": 2.3018400000000003,
+          "decisionNodes": 528
+        }
+      }
+    },
+    {
+      "cfg": {
+        "name": "negative-correlation",
+        "drift": "independent",
+        "t": [
+          0.64,
+          0.16,
+          0.16,
+          0.04
+        ],
+        "prior": [
+          0.05,
+          0.45,
+          0.45,
+          0.05
+        ],
+        "tasks": [
+          0,
+          0,
+          1
+        ],
+        "accuracy": 0.85,
+        "cost": 0.12,
+        "abstain": 0.35
+      },
+      "results": {
+        "exact": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 124516
+        },
+        "lookahead2": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 9716
+        },
+        "myopic": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "marginal": {
+          "cost": 0.7400000000000001,
+          "fail": 0.5000000000000001,
+          "abstain": 0,
+          "probe": 2,
+          "complete": 2.5000000000000004,
+          "decisionNodes": 696
+        },
+        "reset": {
+          "cost": 0.8100000000000002,
+          "fail": 0.4500000000000002,
+          "abstain": 0,
+          "probe": 3,
+          "complete": 2.55,
+          "decisionNodes": 1176
+        }
+      }
+    }
+  ]
+}

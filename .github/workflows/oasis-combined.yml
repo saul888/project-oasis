@@ -1,0 +1,34 @@
+name: OASIS combined adaptation
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/object-discovery.mjs
+      - experiments/reality-engine/disturbance-trial.mjs
+      - experiments/reality-engine/selective-repair.mjs
+      - scripts/oasis-combined-check.mjs
+      - .github/workflows/oasis-combined.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  combined:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Run combined spatial and grip adaptation
+        run: |
+          set -o pipefail
+          OASIS_COMBINED_RESULTS_PATH="$RUNNER_TEMP/combined.json" node scripts/oasis-combined-check.mjs | tee "$RUNNER_TEMP/combined.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: combined-evidence
+          path: |
+            ${{ runner.temp }}/combined.json
+            ${{ runner.temp }}/combined.txt
+          retention-days: 30
