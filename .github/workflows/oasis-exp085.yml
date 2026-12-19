@@ -1,0 +1,44 @@
+name: OASIS Experiment 085 Release and Settle
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_085_release_settle.py'
+      - '.github/workflows/oasis-exp085.yml'
+permissions:
+  contents: read
+jobs:
+  settle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pybullet
+      - name: Unit tests
+        run: python research/experiment_085_release_settle.py --test
+      - name: Run settled-placement evaluation
+        run: |
+          mkdir -p artifacts
+          python research/experiment_085_release_settle.py > artifacts/experiment_085.json
+      - name: Report outcomes without hiding failures
+        run: |
+          python - <<'PY'
+          import json
+          r=json.load(open('artifacts/experiment_085.json'))
+          for name,case in r['cases'].items():
+              print(name, 'grasp=',case['grasp_success'],
+                    'settled=',case['settled_success'], 'replanned=',case['replanned'],
+                    'final=',case.get('final'), 'velocity=',case.get('velocity'))
+          assert not r['cases']['unobserved_displaced']['grasp_success']
+          assert r['cases']['observed_displaced']['replanned']
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp085-settled-placement
+          path: artifacts/
+          if-no-files-found: warn
