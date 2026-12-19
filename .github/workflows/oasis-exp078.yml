@@ -41,6 +41,7 @@ jobs:
           print('Confusion counts:', {k: r[k] for k in ('tp','fn','fp','tn')})
           print('Sensitivity:', r['tp'] / r['trials_per_condition'])
           print('False-positive rate:', r['fp'] / r['trials_per_condition'])
+          assert r['tp'] > 0, 'Detector has zero sensitivity: physics experiment not validated'
           PY
       - name: Upload measured evidence
         if: always()
