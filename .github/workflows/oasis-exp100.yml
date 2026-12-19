@@ -1,0 +1,29 @@
+name: OASIS Experiment 100 RGBD
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_100_rgbd.py'
+      - '.github/workflows/oasis-exp100.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pybullet
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_100_rgbd.py > artifacts/experiment_100.json
+          cat artifacts/experiment_100.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp100
+          path: artifacts/
