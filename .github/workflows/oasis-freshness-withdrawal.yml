@@ -1,0 +1,45 @@
+name: OASIS Experiment 074 physical freshness pilot
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/freshness*.py
+      - experiments/external-pybullet/requirements.txt
+      - .github/workflows/oasis-freshness-withdrawal.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [74151, 74152, 74153, 74154]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Transport and independent audit regression
+        run: |
+          python experiments/external-pybullet/freshness_witness_test.py > "$RUNNER_TEMP/transport.json"
+          python experiments/external-pybullet/freshness_withdrawal_audit_test.py
+      - name: Run frozen paired pilot (14 trials per seed)
+        run: |
+          set -o pipefail
+          python experiments/external-pybullet/freshness_withdrawal_robot.py --seeds ${{ matrix.seed }} --output "$RUNNER_TEMP/physical.json" | tee "$RUNNER_TEMP/physical.log"
+      - name: Independently audit signed trace and stop behavior
+        run: python experiments/external-pybullet/freshness_withdrawal_audit.py "$RUNNER_TEMP/physical.json" --output "$RUNNER_TEMP/audit.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-074-seed-${{ matrix.seed }}
+          path: |
+            ${{ runner.temp }}/physical.json
+            ${{ runner.temp }}/physical.log
+            ${{ runner.temp }}/audit.json
+            ${{ runner.temp }}/transport.json
+          retention-days: 30
