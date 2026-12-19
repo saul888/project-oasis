@@ -1,0 +1,28 @@
+name: OASIS Experiment 093 Exact Feedback
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_093_exact_feedback.py'
+      - '.github/workflows/oasis-exp093.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_093_exact_feedback.py > artifacts/experiment_093.json
+          cat artifacts/experiment_093.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp093
+          path: artifacts/
