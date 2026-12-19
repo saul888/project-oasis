@@ -1,0 +1,44 @@
+name: OASIS Experiment 084 Physical Pickup
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_084_physical_pickup.py'
+      - '.github/workflows/oasis-exp084.yml'
+permissions:
+  contents: read
+jobs:
+  pickup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pybullet
+      - name: Execute physical pickup tests
+        run: python research/experiment_084_physical_pickup.py --test
+      - name: Generate reproducible results
+        run: |
+          mkdir -p artifacts
+          python research/experiment_084_physical_pickup.py > artifacts/experiment_084.json
+      - name: Verify experimental controls
+        run: |
+          python - <<'PY'
+          import json
+          c=json.load(open('artifacts/experiment_084.json'))['cases']
+          assert c['displaced_observed']['success'] and c['displaced_observed']['replanned']
+          assert not c['displaced_unobserved']['success']
+          assert c['stationary']['success']
+          print('Observed displaced:',c['displaced_observed'])
+          print('Unobserved displaced:',c['displaced_unobserved'])
+          print('Stationary:',c['stationary'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp084-physical-pickup
+          path: artifacts/
+          if-no-files-found: warn
