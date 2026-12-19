@@ -1,0 +1,28 @@
+name: OASIS Experiment 090 Budgeted Adaptation
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_090_budgeted_adaptation.py'
+      - '.github/workflows/oasis-exp090.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_090_budgeted_adaptation.py > artifacts/experiment_090.json
+          cat artifacts/experiment_090.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp090-pilot
+          path: artifacts/
