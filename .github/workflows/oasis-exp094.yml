@@ -1,0 +1,28 @@
+name: OASIS Experiment 094 Structure Discovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_094_structure_discovery.py'
+      - '.github/workflows/oasis-exp094.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_094_structure_discovery.py > artifacts/experiment_094.json
+          cat artifacts/experiment_094.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp094
+          path: artifacts/
