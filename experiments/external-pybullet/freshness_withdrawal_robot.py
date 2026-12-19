@@ -6,6 +6,7 @@ by the controller. Source-stale intentionally signs old measurements anew.
 import argparse
 import copy
 import itertools
+import hashlib
 import json
 import secrets
 from pathlib import Path
@@ -20,11 +21,18 @@ MODES = ("legacy", "fresh")
 SEEDS = (74151, 74152, 74153, 74154)
 
 
+def simulation_keys(seed, family, mode):
+    # Public reproducible fixture keys for trace auditing ONLY.
+    # Never use this derivation for actual acquisition authentication.
+    return {k: hashlib.sha256(f"OASIS-074-fixture:{seed}:{family}:{mode}:{k}".encode()).digest()
+            for k in ("pressure", "height")}
+
+
 class FreshWorld(RefinedWorld):
     def __init__(self, seed, family, mode):
         self.family074 = family
         self.mode074 = mode
-        self.keys074 = {k: secrets.token_bytes(32) for k in ("pressure", "height")}
+        self.keys074 = simulation_keys(seed, family, mode)
         self.endpoints074 = {k: CaptureEndpoint(k, key) for k, key in self.keys074.items()}
         self.gate074 = FreshnessGate(self.keys074)
         self.old074 = {}
@@ -35,17 +43,20 @@ class FreshWorld(RefinedWorld):
 
     def monitor(self):
         tick = self.withdraw_ticks
-        raw = self.pressure()
-        self.monitor_reads += 1
-        hraw = self.height_profile() if self.tip()[2] >= HEIGHT_ACTIVATE else None
-        current = {"pressure": raw}
-        if hraw is not None:
-            current["height"] = hraw
+        # Issue the live request before obtaining measurements.
+        active = self.tip()[2] >= HEIGHT_ACTIVATE
+        required = ("pressure", "height") if active else ("pressure",)
         self.sequence074 += 1
         if self.mode074 == "fresh":
-            challenge = self.gate074.issue(tick, current.keys())
+            challenge = self.gate074.issue(tick, required)
         else:
             challenge = Challenge(self.gate074.session, self.sequence074, tick, secrets.token_hex(16))
+        raw = self.pressure()
+        self.monitor_reads += 1
+        hraw = self.height_profile() if active else None
+        current = {"pressure": raw}
+        if active:
+            current["height"] = hraw
         packets = {}
         for channel, payload in current.items():
             endpoint = self.endpoints074[channel]
@@ -74,7 +85,7 @@ class FreshWorld(RefinedWorld):
         # The 073 guard already revokes for a missing pressure report; every
         # envelope failure is mapped to that fail-closed path, including height.
         self.mark("freshness-check", tick=tick, mode=self.mode074,
-                  challenge=vars(challenge), packets=packets, ok=verdict["ok"],
+                  challenge=vars(challenge), required=list(required), packets=packets, ok=verdict["ok"],
                   reason=verdict["reason"])
         self.mark("withdraw-monitor", tick=tick, raw=raw, reported=reported,
                   height_raw=hraw, height_reported=hrep)
