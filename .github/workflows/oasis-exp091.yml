@@ -1,0 +1,28 @@
+name: OASIS Experiment 091 Value of Information
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_091_value_of_information.py'
+      - '.github/workflows/oasis-exp091.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_091_value_of_information.py > artifacts/experiment_091.json
+          cat artifacts/experiment_091.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp091-pilot
+          path: artifacts/
