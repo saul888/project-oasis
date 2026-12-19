@@ -1,0 +1,28 @@
+name: OASIS Experiment 092 Transfer
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_092_transfer.py'
+      - '.github/workflows/oasis-exp092.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_092_transfer.py > artifacts/experiment_092.json
+          cat artifacts/experiment_092.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp092
+          path: artifacts/
