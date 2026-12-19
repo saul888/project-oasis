@@ -1,0 +1,244 @@
+{
+  "scope": "synthetic fixed finite-grid; not physical simulation",
+  "trials": 16000,
+  "exact_oracle_cases": 384,
+  "critical_cells": 64,
+  "total_cells": 1024,
+  "min_disagreements": 4,
+  "alpha": 0.05,
+  "task_budget": 33,
+  "uniform_budget": 539,
+  "exact_task_miss": 0.04952185792349727,
+  "exact_uniform_miss": 0.049995284144001166,
+  "summary": [
+    {
+      "family": "clean",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 33.0
+    },
+    {
+      "family": "clean",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 539.0
+    },
+    {
+      "family": "clean",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 33.0
+    },
+    {
+      "family": "clean",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 1024.0
+    },
+    {
+      "family": "four-critical",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 467,
+      "mean_probes": 13.202
+    },
+    {
+      "family": "four-critical",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 475,
+      "mean_probes": 206.382
+    },
+    {
+      "family": "four-critical",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 73,
+      "mean_probes": 30.478
+    },
+    {
+      "family": "four-critical",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 211.67
+    },
+    {
+      "family": "eight-critical",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 499,
+      "mean_probes": 7.496
+    },
+    {
+      "family": "eight-critical",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 498,
+      "mean_probes": 112.544
+    },
+    {
+      "family": "eight-critical",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 107,
+      "mean_probes": 29.118
+    },
+    {
+      "family": "eight-critical",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 112.706
+    },
+    {
+      "family": "one-critical",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 245,
+      "mean_probes": 25.17
+    },
+    {
+      "family": "one-critical",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 267,
+      "mean_probes": 396.15
+    },
+    {
+      "family": "one-critical",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 22,
+      "mean_probes": 32.184
+    },
+    {
+      "family": "one-critical",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 510.546
+    },
+    {
+      "family": "four-outside",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 33.0
+    },
+    {
+      "family": "four-outside",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 471,
+      "mean_probes": 191.112
+    },
+    {
+      "family": "four-outside",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 65,
+      "mean_probes": 30.65
+    },
+    {
+      "family": "four-outside",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 196.332
+    },
+    {
+      "family": "common-mode",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 33.0
+    },
+    {
+      "family": "common-mode",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 539.0
+    },
+    {
+      "family": "common-mode",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 33.0
+    },
+    {
+      "family": "common-mode",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 0,
+      "mean_probes": 1024.0
+    },
+    {
+      "family": "reference-loss",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 1.0
+    },
+    {
+      "family": "reference-loss",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 1.0
+    },
+    {
+      "family": "reference-loss",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 1.0
+    },
+    {
+      "family": "reference-loss",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 1.0
+    },
+    {
+      "family": "reference-noise",
+      "mode": "task-bound",
+      "trials": 500,
+      "rejections": 245,
+      "mean_probes": 25.17
+    },
+    {
+      "family": "reference-noise",
+      "mode": "uniform-bound",
+      "trials": 500,
+      "rejections": 267,
+      "mean_probes": 396.15
+    },
+    {
+      "family": "reference-noise",
+      "mode": "uniform-same-budget",
+      "trials": 500,
+      "rejections": 22,
+      "mean_probes": 32.184
+    },
+    {
+      "family": "reference-noise",
+      "mode": "full",
+      "trials": 500,
+      "rejections": 500,
+      "mean_probes": 510.546
+    }
+  ],
+  "raw_sha256": "fd8285364e183b8527ce310792c39aedbbe0a623d2e4c503ad64572be2afc80d",
+  "raw_parts": [
+    "experiment-075-witness-part1.json.gz.b64",
+    "experiment-075-witness-part2.json.gz.b64"
+  ]
+}
