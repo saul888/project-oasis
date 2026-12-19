@@ -130,7 +130,7 @@ def replay(d):
                 if raw is not None:assert np.allclose(raw,e['raw'],atol=TOL) and np.allclose(np.array(raw)+dx,e['packet']['interval'],atol=TOL)
                 else:assert e['packet']['interval'] is None
                 q['positive_packets']+=int(raw is not None)
-                q['raw_bad_packets']+=int(raw is not None and (e['wrong_hits'] or raw[0]<truth[0,a]-E-TOL or raw[1]>truth[1,a]+E+TOL))
+                q['raw_bad_packets']+=int(bool(raw is not None and (e['wrong_hits'] or raw[0]<truth[0,a]-E-TOL or raw[1]>truth[1,a]+E+TOL)))
                 events.append(e);checks['beam_packets']+=1
             elif typ=='reference-acquisition':
                 a=e['record'];assert a['phase']==PHASES[phase_count];phase_count+=1
