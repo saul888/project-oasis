@@ -1,0 +1,57 @@
+name: OASIS Symbolic Research Regression
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - oasis/experiment-076-task-critical-regions
+    paths:
+      - 'research/experiment_076_task_regions.py'
+      - 'research/experiment_076_benchmark.py'
+      - 'research/experiment_077.py'
+      - 'research/experiment_079.py'
+      - '.github/workflows/oasis-symbolic-research.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  symbolic-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run symbolic unit tests
+        run: |
+          python research/experiment_076_task_regions.py --test
+          python research/experiment_076_benchmark.py --test
+          python research/experiment_077.py --test
+          python research/experiment_079.py --test
+      - name: Generate reproducible benchmark outputs
+        run: |
+          mkdir -p artifacts
+          python research/experiment_076_benchmark.py > artifacts/experiment_076.json
+          python research/experiment_077.py > artifacts/experiment_077.json
+          python research/experiment_079.py > artifacts/experiment_079.json
+      - name: Validate report structure and task success
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r76 = json.loads(Path('artifacts/experiment_076.json').read_text())
+          r77 = json.loads(Path('artifacts/experiment_077.json').read_text())
+          r79 = json.loads(Path('artifacts/experiment_079.json').read_text())
+          assert r76['results']['dependency_closure']['critical_recall'] == 1
+          assert r77['precision'] is not None and r77['recall'] is not None
+          assert r79['success'] and r79['replans'] >= 1
+          print('Symbolic baseline checks passed; these are not physical robot results.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-symbolic-research-evidence
+          path: artifacts/
+          if-no-files-found: warn
