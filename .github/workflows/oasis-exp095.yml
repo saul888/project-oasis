@@ -1,0 +1,28 @@
+name: OASIS Experiment 095 Interventions
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_095_interventions.py'
+      - '.github/workflows/oasis-exp095.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p artifacts
+          python research/experiment_095_interventions.py > artifacts/experiment_095.json
+          cat artifacts/experiment_095.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-exp095
+          path: artifacts/
