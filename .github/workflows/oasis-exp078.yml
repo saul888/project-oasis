@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install physics dependency
-        run: python -m pip install --disable-pip-version-check pybullet
+        run: python -m pip install --disable-pip-version-check numpy pybullet
       - name: Run unit tests
         run: python research/experiment_078.py --test
       - name: Run paired intervention benchmark
