@@ -14,7 +14,7 @@ def paired(d):
     for f in d['families']:
         for a,b in [('positive-070','negative-selective'),('negative-single','negative-selective'),('negative-full','negative-selective'),('negative-prefix','negative-selective')]:
             if a not in d['modes'] or b not in d['modes']:continue
-            res=dict(n=0,both_success=0,first_only=0,second_only=0,neither=0,queries_saved=0,ref_rays_saved=0,images_saved=0)
+            res=dict(n=0,both_success=0,first_only=0,second_only=0,neither=0,queries_saved=0,rays_saved=0,images_saved=0)
             for s in d['seeds']:
                 i,j=x[s,f,a],x[s,f,b];g=i['actual_success'] and i['verified'];h=j['actual_success'] and j['verified']
                 res['n']+=1;res['both_success']+=int(g and h);res['first_only']+=int(g and not h);res['second_only']+=int(h and not g);res['neither']+=int(not g and not h)
