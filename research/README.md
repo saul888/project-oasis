@@ -1,5 +1,8 @@
 # OASIS Intelligence · Recovery after a target moves
 
+**Recovery visibility studies 119–122 · Denzel Mboya**  
+[How to cite this work](CITATION.cff) · [Study report](RECOVERY_COVERAGE.md)
+
 An articulated arm tries to place a red cylinder on a pad. If the target moves while the arm approaches, the controller can revise the grasp, check the finger opening, and take another camera reading. The original placement goal stays fixed throughout.
 
 **Latest research · [When a better first grasp loses after a retry](RECOVERY_COVERAGE.md).** Studies 119–122 add 6,144 paired executions on 768 new scenes. The recovery view reversed the effect of following a probe reading. A rule based on forecast camera availability achieved 79.87% expected placement versus 77.21% for always probing and 73.63% for trying the hidden side first under a uniform independent shutter model. The rule used more attempts than always probing. See the [related work and limitations](RECOVERY_RELATED_WORK.md).

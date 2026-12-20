@@ -1,5 +1,8 @@
 # When a better first grasp loses after a retry
 
+**Denzel Mboya** · Carnegie Mellon University Africa  
+[Research citation](CITATION.cff)
+
 In OASIS, a simulated Panda reaches for a red object that moves on a tray. Two controllers make the same diagnostic motion. One uses the displacement reading to aim. The other always aims in the nominal positive direction. **Changing only which half of the image is available after a miss reverses their ranking by final placement success.** A change in the view cannot affect the first grasp of either controller.
 
 These are four CPU simulation studies, 6,144 executions on 768 distinct scenes. The first two compare equal numbers of image columns. The next two render an opaque visual screen. The decision test in 122 integrates a separate, hypothetical camera outage. No real robot, learned policy or measured outage data are involved.

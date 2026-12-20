@@ -1,5 +1,7 @@
 # Recovery visibility · Prior work and claim boundaries
 
+**Research author · Denzel Mboya**
+
 Targeted search through 20 December 2026. This is a comparison with the closest work located, with no claim of a complete systematic review. The search used web and arXiv records, proceedings, journal abstracts and available full texts. Search terms combined active system identification, sensory ablation, next-best-view grasping, grasp failure, retry under occlusion, recovery benchmarks, ranking reversal, sensor reliability and planning under partial observability. Some recent comparisons rely on abstracts or preprints.
 
 ## What is already established?

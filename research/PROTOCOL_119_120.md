@@ -1,5 +1,7 @@
 # OASIS 119–120 · Can a recovery camera reverse the measured value of probing?
 
+**Research author · Denzel Mboya**
+
 This is a time-stamped internal protocol, not third-party preregistration. Development ran one eight-scene block with seeds 59500–59507 in both variants. We saw a reversal in those pilot scenes. Freeze the code, hypotheses and analysis below before evaluating the fresh seeds. Treat the result as a designed stress test, not an estimate of deployment frequencies.
 
 ## Design

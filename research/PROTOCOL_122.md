@@ -1,5 +1,7 @@
 # OASIS 122 · Can a forecast improve the choice to probe?
 
+**Research author · Denzel Mboya**
+
 This is a planned follow-up after reviewing 119–121. The new element is a known probability q that an additional independent shutter will pass the recovery frame. This probability is given before a pulse. The realized shutter state, true direction and target visibility are unavailable. The initial camera is unaffected. When the frame is blocked, stop after the miss. The panel can still occlude the target when the shutter opens.
 
 ## Frozen rule and design

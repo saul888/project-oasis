@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: To cite the OASIS recovery visibility studies, use this research report and its archived evidence.
+type: software
+title: OASIS recovery visibility experiments 119–122
+authors:
+- given-names: Denzel
+  family-names: Mboya
+  affiliation: Carnegie Mellon University Africa
+repository-code: https://github.com/saul888/project-oasis
+commit: 125ab7453af5b7ef9926b1d8e8ae4963e4bcc701
+url: https://github.com/saul888/project-oasis/tree/125ab7453af5b7ef9926b1d8e8ae4963e4bcc701/research
+preferred-citation:
+  type: report
+  authors:
+  - given-names: Denzel
+    family-names: Mboya
+    affiliation: Carnegie Mellon University Africa
+  title: When a Better First Grasp Loses After a Retry
+  year: 2026
+  url: https://github.com/saul888/project-oasis/blob/125ab7453af5b7ef9926b1d8e8ae4963e4bcc701/research/RECOVERY_COVERAGE.md
