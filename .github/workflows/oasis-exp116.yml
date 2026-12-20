@@ -1,0 +1,35 @@
+name: OASIS 116 gripper and withdrawal
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/*116*.py'
+      - 'research/adaptation_115.py'
+      - 'research/experiment_115_integrated.py'
+      - 'research/analyze_115.py'
+      - 'research/results/116*'
+      - '.github/workflows/oasis-exp116.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 pybullet==3.2.7
+      - name: Check evidence and replay all 1632 records
+        run: |
+          sha256sum --check research/results/116.sha256
+          python research/analyze_116.py research/results/116.jsonl.xz > reanalysis.json
+          diff -u research/results/116_summary.json reanalysis.json
+      - name: Test the reference arm and simulate a complete matched scene
+        run: python research/test_116.py -v
