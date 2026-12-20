@@ -1,0 +1,31 @@
+name: OASIS 119–121 paired recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/*coverage.py'
+      - 'research/panel_replication.py'
+      - 'research/results/119*'
+      - 'research/results/12[01]*'
+      - '.github/workflows/oasis-recovery-coverage.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 pybullet==3.2.7
+      - name: Verify archives and recompute paired estimates
+        run: sha256sum --check research/results/119-121.sha256
+      - name: Check all rows, reject corrupted records and resimulate 30 runs
+        run: python research/test_coverage.py -v

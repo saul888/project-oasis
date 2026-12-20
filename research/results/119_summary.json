@@ -1,0 +1,658 @@
+{
+  "experiment": 119,
+  "scenes": 128,
+  "runs": 1280,
+  "totals": {
+    "nominal_-1": {
+      "stable": 128,
+      "first": 64,
+      "rescued": 64,
+      "attempts": 192,
+      "lost": 0,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 547584,
+      "released_unstable": 0
+    },
+    "nominal_1": {
+      "stable": 64,
+      "first": 64,
+      "rescued": 0,
+      "attempts": 128,
+      "lost": 64,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 428544,
+      "released_unstable": 0
+    },
+    "opposite_-1": {
+      "stable": 64,
+      "first": 64,
+      "rescued": 0,
+      "attempts": 128,
+      "lost": 64,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 428544,
+      "released_unstable": 0
+    },
+    "opposite_1": {
+      "stable": 128,
+      "first": 64,
+      "rescued": 64,
+      "attempts": 192,
+      "lost": 0,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 547584,
+      "released_unstable": 0
+    },
+    "withheld_-1": {
+      "stable": 128,
+      "first": 64,
+      "rescued": 64,
+      "attempts": 192,
+      "lost": 0,
+      "frames": 320,
+      "pulses": 128,
+      "steps": 547584,
+      "released_unstable": 0
+    },
+    "withheld_1": {
+      "stable": 64,
+      "first": 64,
+      "rescued": 0,
+      "attempts": 128,
+      "lost": 64,
+      "frames": 320,
+      "pulses": 128,
+      "steps": 428544,
+      "released_unstable": 0
+    },
+    "read_-1": {
+      "stable": 112,
+      "first": 96,
+      "rescued": 16,
+      "attempts": 144,
+      "lost": 16,
+      "frames": 288,
+      "pulses": 128,
+      "steps": 481344,
+      "released_unstable": 0
+    },
+    "read_1": {
+      "stable": 112,
+      "first": 96,
+      "rescued": 16,
+      "attempts": 144,
+      "lost": 16,
+      "frames": 288,
+      "pulses": 128,
+      "steps": 481344,
+      "released_unstable": 0
+    },
+    "hidden_first_-1": {
+      "stable": 128,
+      "first": 64,
+      "rescued": 64,
+      "attempts": 192,
+      "lost": 0,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 547584,
+      "released_unstable": 0
+    },
+    "hidden_first_1": {
+      "stable": 128,
+      "first": 64,
+      "rescued": 64,
+      "attempts": 192,
+      "lost": 0,
+      "frames": 320,
+      "pulses": 0,
+      "steps": 547584,
+      "released_unstable": 0
+    }
+  },
+  "paired": {
+    "read-withheld_-1": {
+      "wins": 0,
+      "losses": 16,
+      "mean_lo_hi": {
+        "stable": [
+          -0.125,
+          -0.125,
+          -0.125
+        ],
+        "first": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "rescued": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "attempts": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "lost": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "frames": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "pulses": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steps": [
+          -517.5,
+          -517.5,
+          -517.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "read-withheld_1": {
+      "wins": 48,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "first": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "rescued": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "attempts": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "lost": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "frames": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "pulses": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steps": [
+          412.5,
+          412.5,
+          412.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "withheld-nominal_-1": {
+      "wins": 0,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rescued": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "attempts": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frames": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pulses": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "withheld-nominal_1": {
+      "wins": 0,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "first": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rescued": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "attempts": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lost": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frames": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pulses": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "read-nominal_-1": {
+      "wins": 0,
+      "losses": 16,
+      "mean_lo_hi": {
+        "stable": [
+          -0.125,
+          -0.125,
+          -0.125
+        ],
+        "first": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "rescued": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "attempts": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "lost": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "frames": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "pulses": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": [
+          -517.5,
+          -517.5,
+          -517.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "read-nominal_1": {
+      "wins": 48,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "first": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "rescued": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "attempts": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "lost": [
+          -0.375,
+          -0.375,
+          -0.375
+        ],
+        "frames": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "pulses": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "steps": [
+          412.5,
+          412.5,
+          412.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "hidden_first-read_-1": {
+      "wins": 16,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "first": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "rescued": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "attempts": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "lost": [
+          -0.125,
+          -0.125,
+          -0.125
+        ],
+        "frames": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "pulses": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "steps": [
+          517.5,
+          517.5,
+          517.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "hidden_first-read_1": {
+      "wins": 16,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.125,
+          0.125,
+          0.125
+        ],
+        "first": [
+          -0.25,
+          -0.25,
+          -0.25
+        ],
+        "rescued": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "attempts": [
+          0.375,
+          0.375,
+          0.375
+        ],
+        "lost": [
+          -0.125,
+          -0.125,
+          -0.125
+        ],
+        "frames": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "pulses": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "steps": [
+          517.5,
+          517.5,
+          517.5
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "opposite-nominal_-1": {
+      "wins": 0,
+      "losses": 64,
+      "mean_lo_hi": {
+        "stable": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "first": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rescued": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "attempts": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "lost": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "frames": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pulses": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steps": [
+          -930.0,
+          -930.0,
+          -930.0
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "opposite-nominal_1": {
+      "wins": 64,
+      "losses": 0,
+      "mean_lo_hi": {
+        "stable": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "first": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rescued": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "attempts": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "lost": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "frames": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pulses": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "steps": [
+          930.0,
+          930.0,
+          930.0
+        ],
+        "released_unstable": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "interaction": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "positive_negative_zero": [
+    16,
+    0,
+    0
+  ],
+  "block_sign_p": 3.0517578125e-05,
+  "blocks": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ]
+}
