@@ -1,0 +1,35 @@
+name: OASIS 117 and 118 camera loss
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/experiment_11[78]*.py'
+      - 'research/test_view_recovery.py'
+      - 'research/results/11[78]*'
+      - '.github/workflows/oasis-view-recovery.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 pybullet==3.2.7
+      - name: Verify the camera records and paired comparisons
+        run: |
+          sha256sum --check research/results/117-118.sha256
+          python research/experiment_117_compound.py research/results/117.jsonl.xz > check117.json
+          python research/experiment_118_view.py research/results/118.jsonl.xz > check118.json
+          diff -u research/results/117_summary.json check117.json
+          diff -u research/results/118_summary.json check118.json
+      - name: Test view selection and run paired physics trials
+        run: python research/test_view_recovery.py -v

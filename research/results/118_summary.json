@@ -1,0 +1,165 @@
+{
+  "trials": 432,
+  "comparisons": {
+    "late": {
+      "direct": {
+        "primary": {
+          "successes": 8,
+          "trials": 24,
+          "frames": 64,
+          "probes": 0,
+          "switches": 0,
+          "mean_steps": 3228.0
+        },
+        "independent": {
+          "successes": 24,
+          "trials": 24,
+          "frames": 64,
+          "probes": 0,
+          "switches": 16,
+          "mean_steps": 4468.0
+        },
+        "shared": {
+          "successes": 8,
+          "trials": 24,
+          "frames": 64,
+          "probes": 0,
+          "switches": 16,
+          "mean_steps": 3228.0
+        }
+      },
+      "geometry_retry": {
+        "primary": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 0,
+          "mean_steps": 3888.0
+        },
+        "independent": {
+          "successes": 24,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 4848.0
+        },
+        "shared": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 3888.0
+        }
+      },
+      "adaptive": {
+        "primary": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 120,
+          "probes": 24,
+          "switches": 0,
+          "mean_steps": 3888.0
+        },
+        "independent": {
+          "successes": 24,
+          "trials": 24,
+          "frames": 120,
+          "probes": 24,
+          "switches": 24,
+          "mean_steps": 4848.0
+        },
+        "shared": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 120,
+          "probes": 24,
+          "switches": 24,
+          "mean_steps": 3888.0
+        }
+      }
+    },
+    "reverse": {
+      "direct": {
+        "primary": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 72,
+          "probes": 0,
+          "switches": 0,
+          "mean_steps": 2988.0
+        },
+        "independent": {
+          "successes": 22,
+          "trials": 24,
+          "frames": 72,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 4730.5
+        },
+        "shared": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 72,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 2988.0
+        }
+      },
+      "geometry_retry": {
+        "primary": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 0,
+          "mean_steps": 3888.0
+        },
+        "independent": {
+          "successes": 24,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 4848.0
+        },
+        "shared": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 96,
+          "probes": 0,
+          "switches": 24,
+          "mean_steps": 3888.0
+        }
+      },
+      "adaptive": {
+        "primary": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 144,
+          "probes": 48,
+          "switches": 0,
+          "mean_steps": 3888.0
+        },
+        "independent": {
+          "successes": 24,
+          "trials": 24,
+          "frames": 144,
+          "probes": 48,
+          "switches": 24,
+          "mean_steps": 4848.0
+        },
+        "shared": {
+          "successes": 0,
+          "trials": 24,
+          "frames": 144,
+          "probes": 48,
+          "switches": 24,
+          "mean_steps": 3888.0
+        }
+      }
+    }
+  }
+}

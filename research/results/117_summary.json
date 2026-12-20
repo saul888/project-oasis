@@ -1,0 +1,143 @@
+{
+  "trials": 288,
+  "comparisons": {
+    "late": {
+      "geometry_retry": {
+        "new_wins": 0,
+        "new_losses": 24,
+        "conditions": {
+          "visible": {
+            "successes": 24,
+            "trials": 24,
+            "frames": 96,
+            "probes": 0,
+            "failures": {}
+          },
+          "covered": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 96,
+            "probes": 0,
+            "failures": {
+              "empty_grasp": 24
+            }
+          }
+        }
+      },
+      "probe_retry": {
+        "new_wins": 0,
+        "new_losses": 24,
+        "conditions": {
+          "visible": {
+            "successes": 24,
+            "trials": 24,
+            "frames": 120,
+            "probes": 24,
+            "failures": {}
+          },
+          "covered": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 120,
+            "probes": 24,
+            "failures": {
+              "recovery_unseen": 24
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "new_wins": 0,
+        "new_losses": 24,
+        "conditions": {
+          "visible": {
+            "successes": 24,
+            "trials": 24,
+            "frames": 120,
+            "probes": 24,
+            "failures": {}
+          },
+          "covered": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 120,
+            "probes": 24,
+            "failures": {
+              "empty_grasp": 24
+            }
+          }
+        }
+      }
+    },
+    "reverse": {
+      "geometry_retry": {
+        "new_wins": 0,
+        "new_losses": 0,
+        "conditions": {
+          "first_missing": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 96,
+            "probes": 0,
+            "failures": {
+              "empty_grasp": 24
+            }
+          },
+          "both_missing": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 96,
+            "probes": 0,
+            "failures": {
+              "empty_grasp": 24
+            }
+          }
+        }
+      },
+      "probe_retry": {
+        "new_wins": 0,
+        "new_losses": 24,
+        "conditions": {
+          "first_missing": {
+            "successes": 24,
+            "trials": 24,
+            "frames": 120,
+            "probes": 48,
+            "failures": {}
+          },
+          "both_missing": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 144,
+            "probes": 48,
+            "failures": {
+              "recovery_unseen": 24
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "new_wins": 0,
+        "new_losses": 24,
+        "conditions": {
+          "first_missing": {
+            "successes": 24,
+            "trials": 24,
+            "frames": 120,
+            "probes": 48,
+            "failures": {}
+          },
+          "both_missing": {
+            "successes": 0,
+            "trials": 24,
+            "frames": 144,
+            "probes": 48,
+            "failures": {
+              "empty_grasp": 24
+            }
+          }
+        }
+      }
+    }
+  }
+}
