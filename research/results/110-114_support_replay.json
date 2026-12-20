@@ -1,0 +1,212 @@
+{
+  "110_exhaustive_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "110_exhaustive_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "110_exhaustive_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "110_random_first_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 2
+  },
+  "110_random_first_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 2.1
+  },
+  "110_random_first_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "110_prior_first_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1
+  },
+  "110_prior_first_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 2.575
+  },
+  "110_prior_first_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_exhaustive_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_exhaustive_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_exhaustive_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_random_first_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1.925
+  },
+  "111_random_first_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1.95
+  },
+  "111_random_first_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_prior_first_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1
+  },
+  "111_prior_first_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 2.425
+  },
+  "111_prior_first_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "111_geometry_first_0_False": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1
+  },
+  "111_geometry_first_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 1
+  },
+  "111_geometry_first_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0.2_True": {
+    "trials": 40,
+    "successes": 34,
+    "unknown": 6,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0.2_independent": {
+    "trials": 40,
+    "successes": 22,
+    "unknown": 18,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0.5_True": {
+    "trials": 40,
+    "successes": 22,
+    "unknown": 18,
+    "mean_probes": 3
+  },
+  "113_exhaustive_0.5_independent": {
+    "trials": 40,
+    "successes": 7,
+    "unknown": 33,
+    "mean_probes": 3
+  },
+  "114_exhaustive_0.2_True": {
+    "trials": 40,
+    "successes": 34,
+    "unknown": 6,
+    "mean_probes": 3
+  },
+  "114_exhaustive_0.2_independent": {
+    "trials": 40,
+    "successes": 21,
+    "unknown": 19,
+    "mean_probes": 3
+  },
+  "114_exhaustive_0.5_True": {
+    "trials": 40,
+    "successes": 26,
+    "unknown": 14,
+    "mean_probes": 3
+  },
+  "114_exhaustive_0.5_independent": {
+    "trials": 40,
+    "successes": 4,
+    "unknown": 36,
+    "mean_probes": 3
+  },
+  "114_retry_missing_0.2_True": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3.6
+  },
+  "114_retry_missing_0.2_independent": {
+    "trials": 40,
+    "successes": 40,
+    "unknown": 0,
+    "mean_probes": 3.6
+  },
+  "114_retry_missing_0.5_True": {
+    "trials": 40,
+    "successes": 38,
+    "unknown": 2,
+    "mean_probes": 5.15
+  },
+  "114_retry_missing_0.5_independent": {
+    "trials": 40,
+    "successes": 29,
+    "unknown": 11,
+    "mean_probes": 5.15
+  }
+}

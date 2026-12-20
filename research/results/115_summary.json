@@ -1,0 +1,1108 @@
+{
+  "trials": 1344,
+  "seeds": 96,
+  "start": 21500,
+  "heldout": true,
+  "interval": "95% paired stratified percentile bootstrap, 10000 draws",
+  "budgets": {
+    "4": {
+      "controllers": {
+        "direct": {
+          "successes": 39,
+          "by_family": {
+            "visible": 5,
+            "covered": 2,
+            "rewired": 1,
+            "independent": 5,
+            "intermittent": 2,
+            "switched": 1,
+            "late": 6,
+            "small": 5,
+            "partial": 1,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 39,
+            "unstable_or_misplaced": 18
+          },
+          "forecast_over_12mm": null,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.40625,
+            "index": 1.749146,
+            "frames": 2.489583,
+            "probes": 0.0,
+            "attempts": 1.083333,
+            "steps": 3510.5,
+            "missing": 0.989583,
+            "replans": 0.34375,
+            "retries": 0.083333
+          }
+        },
+        "periodic": {
+          "successes": 38,
+          "by_family": {
+            "visible": 5,
+            "covered": 4,
+            "rewired": 2,
+            "independent": 6,
+            "intermittent": 3,
+            "switched": 1,
+            "late": 0,
+            "small": 5,
+            "partial": 1,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "empty_grasp": 37,
+            "unstable_or_misplaced": 21
+          },
+          "forecast_over_12mm": null,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.395833,
+            "index": 2.056333,
+            "frames": 4.0,
+            "probes": 0.0,
+            "attempts": 1.0,
+            "steps": 3338.0,
+            "missing": 0.666667,
+            "replans": 0.5625,
+            "retries": 0.0
+          }
+        },
+        "geometry": {
+          "successes": 38,
+          "by_family": {
+            "visible": 5,
+            "covered": 7,
+            "rewired": 0,
+            "independent": 2,
+            "intermittent": 0,
+            "switched": 0,
+            "late": 6,
+            "small": 5,
+            "partial": 2,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 42,
+            "unstable_or_misplaced": 16
+          },
+          "forecast_over_12mm": 56,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.395833,
+            "index": 2.003208,
+            "frames": 3.520833,
+            "probes": 0.0,
+            "attempts": 1.083333,
+            "steps": 3488.0,
+            "missing": 1.020833,
+            "replans": 1.114583,
+            "retries": 0.083333
+          }
+        },
+        "geometry_retry": {
+          "successes": 60,
+          "by_family": {
+            "visible": 5,
+            "covered": 7,
+            "rewired": 6,
+            "independent": 5,
+            "intermittent": 5,
+            "switched": 6,
+            "late": 6,
+            "small": 5,
+            "partial": 4,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "unstable_or_misplaced": 26,
+            "empty_grasp": 10
+          },
+          "forecast_over_12mm": 56,
+          "alternate_uses": 42,
+          "means": {
+            "success": 0.625,
+            "index": 2.340917,
+            "frames": 3.520833,
+            "probes": 0.0,
+            "attempts": 1.520833,
+            "steps": 4201.75,
+            "missing": 1.020833,
+            "replans": 1.552083,
+            "retries": 0.520833
+          }
+        },
+        "probe_once": {
+          "successes": 52,
+          "by_family": {
+            "visible": 6,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 0,
+            "switched": 0,
+            "late": 0,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "empty_grasp": 24,
+            "unstable_or_misplaced": 20
+          },
+          "forecast_over_12mm": 24,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.541667,
+            "index": 2.5155,
+            "frames": 3.916667,
+            "probes": 0.916667,
+            "attempts": 1.0,
+            "steps": 3468.0,
+            "missing": 0.666667,
+            "replans": 0.9375,
+            "retries": 0.0
+          }
+        },
+        "probe_retry": {
+          "successes": 52,
+          "by_family": {
+            "visible": 6,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 0,
+            "switched": 0,
+            "late": 0,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "empty_grasp": 24,
+            "unstable_or_misplaced": 20
+          },
+          "forecast_over_12mm": 24,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.541667,
+            "index": 2.5155,
+            "frames": 3.916667,
+            "probes": 0.916667,
+            "attempts": 1.0,
+            "steps": 3468.0,
+            "missing": 0.666667,
+            "replans": 0.9375,
+            "retries": 0.0
+          }
+        },
+        "adaptive": {
+          "successes": 65,
+          "by_family": {
+            "visible": 5,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 5,
+            "switched": 6,
+            "late": 6,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 5,
+            "unchanged": 3
+          },
+          "failed": {
+            "unstable_or_misplaced": 31
+          },
+          "forecast_over_12mm": 24,
+          "alternate_uses": 16,
+          "means": {
+            "success": 0.677083,
+            "index": 2.639667,
+            "frames": 3.333333,
+            "probes": 0.916667,
+            "attempts": 1.333333,
+            "steps": 4088.0,
+            "missing": 0.25,
+            "replans": 1.1875,
+            "retries": 0.333333
+          }
+        }
+      },
+      "adaptive_minus": {
+        "direct": {
+          "wins": 31,
+          "losses": 5,
+          "delta_low_high": {
+            "success": [
+              0.270833,
+              0.1875,
+              0.354167
+            ],
+            "index": [
+              0.890521,
+              0.882396,
+              0.898646
+            ],
+            "frames": [
+              0.84375,
+              0.78125,
+              0.90625
+            ],
+            "probes": [
+              0.916667,
+              0.916667,
+              0.916667
+            ],
+            "attempts": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "steps": [
+              577.5,
+              532.5,
+              622.5
+            ],
+            "missing": [
+              -0.739583,
+              -0.802083,
+              -0.677083
+            ],
+            "replans": [
+              0.84375,
+              0.75,
+              0.9375
+            ],
+            "retries": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          }
+        },
+        "periodic": {
+          "wins": 31,
+          "losses": 4,
+          "delta_low_high": {
+            "success": [
+              0.28125,
+              0.197917,
+              0.364583
+            ],
+            "index": [
+              0.583333,
+              0.573333,
+              0.593333
+            ],
+            "frames": [
+              -0.666667,
+              -0.666667,
+              -0.666667
+            ],
+            "probes": [
+              0.916667,
+              0.916667,
+              0.916667
+            ],
+            "attempts": [
+              0.333333,
+              0.333333,
+              0.333333
+            ],
+            "steps": [
+              750.0,
+              690.0,
+              810.0
+            ],
+            "missing": [
+              -0.416667,
+              -0.416667,
+              -0.416667
+            ],
+            "replans": [
+              0.625,
+              0.5625,
+              0.6875
+            ],
+            "retries": [
+              0.333333,
+              0.333333,
+              0.333333
+            ]
+          }
+        },
+        "geometry": {
+          "wins": 32,
+          "losses": 5,
+          "delta_low_high": {
+            "success": [
+              0.28125,
+              0.197917,
+              0.354167
+            ],
+            "index": [
+              0.636458,
+              0.631042,
+              0.641875
+            ],
+            "frames": [
+              -0.1875,
+              -0.229167,
+              -0.145833
+            ],
+            "probes": [
+              0.916667,
+              0.916667,
+              0.916667
+            ],
+            "attempts": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "steps": [
+              600.0,
+              570.0,
+              630.0
+            ],
+            "missing": [
+              -0.770833,
+              -0.8125,
+              -0.729167
+            ],
+            "replans": [
+              0.072917,
+              -0.010417,
+              0.15625
+            ],
+            "retries": [
+              0.25,
+              0.25,
+              0.25
+            ]
+          }
+        },
+        "geometry_retry": {
+          "wins": 10,
+          "losses": 5,
+          "delta_low_high": {
+            "success": [
+              0.052083,
+              -0.020833,
+              0.125
+            ],
+            "index": [
+              0.29875,
+              0.262917,
+              0.33625
+            ],
+            "frames": [
+              -0.1875,
+              -0.229167,
+              -0.145833
+            ],
+            "probes": [
+              0.916667,
+              0.916667,
+              0.916667
+            ],
+            "attempts": [
+              -0.1875,
+              -0.229167,
+              -0.145833
+            ],
+            "steps": [
+              -113.75,
+              -157.5,
+              -70.0
+            ],
+            "missing": [
+              -0.770833,
+              -0.8125,
+              -0.729167
+            ],
+            "replans": [
+              -0.364583,
+              -0.46875,
+              -0.260417
+            ],
+            "retries": [
+              -0.1875,
+              -0.229167,
+              -0.145833
+            ]
+          }
+        },
+        "probe_once": {
+          "wins": 17,
+          "losses": 4,
+          "delta_low_high": {
+            "success": [
+              0.135417,
+              0.072917,
+              0.1875
+            ],
+            "index": [
+              0.124167,
+              0.124167,
+              0.124167
+            ],
+            "frames": [
+              -0.583333,
+              -0.583333,
+              -0.583333
+            ],
+            "probes": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts": [
+              0.333333,
+              0.333333,
+              0.333333
+            ],
+            "steps": [
+              620.0,
+              620.0,
+              620.0
+            ],
+            "missing": [
+              -0.416667,
+              -0.416667,
+              -0.416667
+            ],
+            "replans": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "retries": [
+              0.333333,
+              0.333333,
+              0.333333
+            ]
+          }
+        },
+        "probe_retry": {
+          "wins": 17,
+          "losses": 4,
+          "delta_low_high": {
+            "success": [
+              0.135417,
+              0.072917,
+              0.1875
+            ],
+            "index": [
+              0.124167,
+              0.124167,
+              0.124167
+            ],
+            "frames": [
+              -0.583333,
+              -0.583333,
+              -0.583333
+            ],
+            "probes": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts": [
+              0.333333,
+              0.333333,
+              0.333333
+            ],
+            "steps": [
+              620.0,
+              620.0,
+              620.0
+            ],
+            "missing": [
+              -0.416667,
+              -0.416667,
+              -0.416667
+            ],
+            "replans": [
+              0.25,
+              0.25,
+              0.25
+            ],
+            "retries": [
+              0.333333,
+              0.333333,
+              0.333333
+            ]
+          }
+        }
+      }
+    },
+    "8": {
+      "controllers": {
+        "direct": {
+          "successes": 39,
+          "by_family": {
+            "visible": 5,
+            "covered": 2,
+            "rewired": 1,
+            "independent": 5,
+            "intermittent": 2,
+            "switched": 1,
+            "late": 6,
+            "small": 5,
+            "partial": 1,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 39,
+            "unstable_or_misplaced": 18
+          },
+          "forecast_over_12mm": null,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.40625,
+            "index": 1.437948,
+            "frames": 2.489583,
+            "probes": 0.0,
+            "attempts": 1.083333,
+            "steps": 3510.5,
+            "missing": 0.989583,
+            "replans": 0.34375,
+            "retries": 0.083333
+          }
+        },
+        "periodic": {
+          "successes": 43,
+          "by_family": {
+            "visible": 5,
+            "covered": 4,
+            "rewired": 2,
+            "independent": 6,
+            "intermittent": 2,
+            "switched": 1,
+            "late": 6,
+            "small": 5,
+            "partial": 1,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 29,
+            "unstable_or_misplaced": 24
+          },
+          "forecast_over_12mm": null,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.447917,
+            "index": 1.937427,
+            "frames": 6.385417,
+            "probes": 0.0,
+            "attempts": 1.083333,
+            "steps": 3585.5,
+            "missing": 1.552083,
+            "replans": 0.645833,
+            "retries": 0.083333
+          }
+        },
+        "geometry": {
+          "successes": 38,
+          "by_family": {
+            "visible": 5,
+            "covered": 7,
+            "rewired": 0,
+            "independent": 2,
+            "intermittent": 0,
+            "switched": 0,
+            "late": 6,
+            "small": 5,
+            "partial": 2,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 42,
+            "unstable_or_misplaced": 16
+          },
+          "forecast_over_12mm": 56,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.395833,
+            "index": 1.563104,
+            "frames": 3.520833,
+            "probes": 0.0,
+            "attempts": 1.083333,
+            "steps": 3488.0,
+            "missing": 1.020833,
+            "replans": 1.114583,
+            "retries": 0.083333
+          }
+        },
+        "geometry_retry": {
+          "successes": 60,
+          "by_family": {
+            "visible": 5,
+            "covered": 7,
+            "rewired": 6,
+            "independent": 5,
+            "intermittent": 5,
+            "switched": 6,
+            "late": 6,
+            "small": 5,
+            "partial": 4,
+            "reverse": 0,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "unstable_or_misplaced": 26,
+            "empty_grasp": 10
+          },
+          "forecast_over_12mm": 56,
+          "alternate_uses": 42,
+          "means": {
+            "success": 0.625,
+            "index": 1.900812,
+            "frames": 3.520833,
+            "probes": 0.0,
+            "attempts": 1.520833,
+            "steps": 4201.75,
+            "missing": 1.020833,
+            "replans": 1.552083,
+            "retries": 0.520833
+          }
+        },
+        "probe_once": {
+          "successes": 58,
+          "by_family": {
+            "visible": 6,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 0,
+            "switched": 0,
+            "late": 6,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 16,
+            "unstable_or_misplaced": 22
+          },
+          "forecast_over_12mm": 24,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.604167,
+            "index": 2.134667,
+            "frames": 4.166667,
+            "probes": 0.916667,
+            "attempts": 1.083333,
+            "steps": 3683.0,
+            "missing": 0.833333,
+            "replans": 1.020833,
+            "retries": 0.083333
+          }
+        },
+        "probe_retry": {
+          "successes": 63,
+          "by_family": {
+            "visible": 6,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 5,
+            "switched": 0,
+            "late": 6,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "recovery_unseen": 8,
+            "unstable_or_misplaced": 25
+          },
+          "forecast_over_12mm": 16,
+          "alternate_uses": 0,
+          "means": {
+            "success": 0.65625,
+            "index": 2.186333,
+            "frames": 4.166667,
+            "probes": 1.0,
+            "attempts": 1.083333,
+            "steps": 3743.0,
+            "missing": 0.75,
+            "replans": 0.979167,
+            "retries": 0.083333
+          }
+        },
+        "adaptive": {
+          "successes": 69,
+          "by_family": {
+            "visible": 6,
+            "covered": 7,
+            "rewired": 8,
+            "independent": 6,
+            "intermittent": 5,
+            "switched": 6,
+            "late": 6,
+            "small": 5,
+            "partial": 5,
+            "reverse": 4,
+            "redirect": 7,
+            "unchanged": 4
+          },
+          "failed": {
+            "unstable_or_misplaced": 27
+          },
+          "forecast_over_12mm": 16,
+          "alternate_uses": 8,
+          "means": {
+            "success": 0.71875,
+            "index": 2.253833,
+            "frames": 4.166667,
+            "probes": 1.0,
+            "attempts": 1.166667,
+            "steps": 3898.0,
+            "missing": 0.75,
+            "replans": 1.0625,
+            "retries": 0.166667
+          }
+        }
+      },
+      "adaptive_minus": {
+        "direct": {
+          "wins": 31,
+          "losses": 1,
+          "delta_low_high": {
+            "success": [
+              0.3125,
+              0.239583,
+              0.385677
+            ],
+            "index": [
+              0.815885,
+              0.815573,
+              0.816198
+            ],
+            "frames": [
+              1.677083,
+              1.614583,
+              1.739583
+            ],
+            "probes": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "attempts": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "steps": [
+              387.5,
+              342.5,
+              432.5
+            ],
+            "missing": [
+              -0.239583,
+              -0.302083,
+              -0.177083
+            ],
+            "replans": [
+              0.71875,
+              0.625,
+              0.8125
+            ],
+            "retries": [
+              0.083333,
+              0.083333,
+              0.083333
+            ]
+          }
+        },
+        "periodic": {
+          "wins": 26,
+          "losses": 0,
+          "delta_low_high": {
+            "success": [
+              0.270833,
+              0.197917,
+              0.34375
+            ],
+            "index": [
+              0.316406,
+              0.316094,
+              0.316719
+            ],
+            "frames": [
+              -2.21875,
+              -2.28125,
+              -2.15625
+            ],
+            "probes": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "attempts": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "steps": [
+              312.5,
+              267.5,
+              357.5
+            ],
+            "missing": [
+              -0.802083,
+              -0.864583,
+              -0.739583
+            ],
+            "replans": [
+              0.416667,
+              0.354167,
+              0.479167
+            ],
+            "retries": [
+              0.083333,
+              0.083333,
+              0.083333
+            ]
+          }
+        },
+        "geometry": {
+          "wins": 33,
+          "losses": 2,
+          "delta_low_high": {
+            "success": [
+              0.322917,
+              0.25,
+              0.395833
+            ],
+            "index": [
+              0.690729,
+              0.690521,
+              0.690937
+            ],
+            "frames": [
+              0.645833,
+              0.604167,
+              0.6875
+            ],
+            "probes": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "attempts": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "steps": [
+              410.0,
+              380.0,
+              440.0
+            ],
+            "missing": [
+              -0.270833,
+              -0.3125,
+              -0.229167
+            ],
+            "replans": [
+              -0.052083,
+              -0.145833,
+              0.041667
+            ],
+            "retries": [
+              0.083333,
+              0.083333,
+              0.083333
+            ]
+          }
+        },
+        "geometry_retry": {
+          "wins": 12,
+          "losses": 3,
+          "delta_low_high": {
+            "success": [
+              0.09375,
+              0.020833,
+              0.166667
+            ],
+            "index": [
+              0.353021,
+              0.322396,
+              0.385312
+            ],
+            "frames": [
+              0.645833,
+              0.604167,
+              0.6875
+            ],
+            "probes": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "attempts": [
+              -0.354167,
+              -0.395833,
+              -0.3125
+            ],
+            "steps": [
+              -303.75,
+              -347.5,
+              -260.0
+            ],
+            "missing": [
+              -0.270833,
+              -0.3125,
+              -0.229167
+            ],
+            "replans": [
+              -0.489583,
+              -0.604167,
+              -0.375
+            ],
+            "retries": [
+              -0.354167,
+              -0.395833,
+              -0.3125
+            ]
+          },
+          "exact_two_sided_p": 0.03515625
+        },
+        "probe_once": {
+          "wins": 11,
+          "losses": 0,
+          "delta_low_high": {
+            "success": [
+              0.114583,
+              0.072917,
+              0.145833
+            ],
+            "index": [
+              0.119167,
+              0.119167,
+              0.119167
+            ],
+            "frames": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "probes": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "attempts": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "steps": [
+              215.0,
+              215.0,
+              215.0
+            ],
+            "missing": [
+              -0.083333,
+              -0.083333,
+              -0.083333
+            ],
+            "replans": [
+              0.041667,
+              0.0,
+              0.104167
+            ],
+            "retries": [
+              0.083333,
+              0.083333,
+              0.083333
+            ]
+          }
+        },
+        "probe_retry": {
+          "wins": 6,
+          "losses": 0,
+          "delta_low_high": {
+            "success": [
+              0.0625,
+              0.03125,
+              0.083333
+            ],
+            "index": [
+              0.0675,
+              0.0675,
+              0.0675
+            ],
+            "frames": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "probes": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "steps": [
+              155.0,
+              155.0,
+              155.0
+            ],
+            "missing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "replans": [
+              0.083333,
+              0.083333,
+              0.083333
+            ],
+            "retries": [
+              0.083333,
+              0.083333,
+              0.083333
+            ]
+          }
+        }
+      }
+    }
+  }
+}

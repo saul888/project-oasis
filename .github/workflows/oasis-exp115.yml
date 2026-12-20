@@ -1,0 +1,59 @@
+name: OASIS 115 integrated manipulation
+on:
+  workflow_dispatch:
+  push:
+    branches: [oasis/experiment-076-task-critical-regions]
+    paths:
+      - 'research/*115*.py'
+      - 'research/results/115*'
+      - '.github/workflows/oasis-exp115.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 pybullet==3.2.7
+      - name: Run controller and trace integrity tests
+        run: |
+          python research/experiment_088_feedback_release.py --test
+          python research/experiment_112_release_correction.py --test
+          python research/test_115.py
+          python research/test_audit_115.py
+      - name: Replay archived observations and verify all paired estimates
+        run: |
+          sha256sum --check research/results/115.sha256
+          python research/analyze_115.py research/results/115.jsonl.xz > reanalysis.json
+          diff -u research/results/115_summary.json reanalysis.json
+      - name: Reproduce a held-out block with fresh physics
+        run: |
+          python research/experiment_115_integrated.py --heldout --start 21500 --blocks 1 --workers 3 --out fresh.jsonl
+          python research/analyze_115.py fresh.jsonl --blocks 1 > fresh_summary.json
+          python - <<'PY'
+          import json, lzma
+          with lzma.open("research/results/115.jsonl.xz","rt") as stored, open("fresh.jsonl") as fresh:
+              rows = [json.loads(line) for line in fresh]
+              reference = [json.loads(next(stored)) for _ in rows]
+              keys = ("scene","policy","budget","frames","probes","attempts","steps","success","reason")
+              changed = [i for i,(a,b) in enumerate(zip(rows,reference)) if any(a[k]!=b[k] for k in keys)]
+              print("Replayed",len(rows),"records. Divergent outcome or resource rows",changed)
+              if len(rows)!=168 or changed:
+                  raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oasis-115-physics-replication
+          path: |
+            fresh.jsonl
+            fresh_summary.json
+            reanalysis.json
