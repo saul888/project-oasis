@@ -6,6 +6,8 @@ on:
     paths:
       - 'research/experiment_11[78]*.py'
       - 'research/test_view_recovery.py'
+      - 'research/run_recovery.py'
+      - 'research/test_recovery_demo.py'
       - 'research/results/11[78]*'
       - '.github/workflows/oasis-view-recovery.yml'
 permissions:
@@ -33,3 +35,5 @@ jobs:
           diff -u research/results/118_summary.json check118.json
       - name: Test view selection and run paired physics trials
         run: python research/test_view_recovery.py -v
+      - name: Check that a missed grasp needs a new observation in the demo
+        run: python research/test_recovery_demo.py -v
