@@ -145,11 +145,11 @@ class SceneRunner(Transport):
         return result
 
 
-def run(job):
+def run(job, engine=SceneRunner):
     scene, meta, arm, side = job
     cid = p.connect(p.DIRECT)
     try:
-        env = SceneRunner(scene, meta)
+        env = engine(scene, meta)
         anchor = env.observe(0)
         env.approach(anchor)
         pulse = arm in ("read", "withheld")
