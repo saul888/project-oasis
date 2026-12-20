@@ -36,7 +36,7 @@ def audit(r, job):
         if e[1] != "gap":
             visible = (
                 e[2] + e[3]
-                if e[1] != 2 or meta["experiment"] == 121
+                if e[1] != 2 or meta["experiment"] in (121, 122)
                 else e[2 if side < 0 else 3]
             )
             check((visible >= 10) == (e[4] is not None), "pixel threshold")

@@ -14,9 +14,9 @@ from experiment_115_integrated import make_scene
 from recovery_coverage import ARMS, SceneRunner, run
 
 
-def design121(blocks=16, development=False):
+def design121(blocks=16, development=False, *, start=81500, experiment=121):
     for i in range(8 * blocks):
-        seed = (60500 if development else 81500) + i
+        seed = (60500 if development else start) + i
         rng = random.Random(110000 + seed)
         base = make_scene(seed, "visible", True)
         pre = rng.choice([-1, 1])
@@ -31,7 +31,7 @@ def design121(blocks=16, development=False):
             cylinder=rng.random() < 0.5,
         )
         meta = {
-            "experiment": 121,
+            "experiment": experiment,
             "block": i // 8,
             "index": i % 8,
             "initial_gain": pre * gain,
