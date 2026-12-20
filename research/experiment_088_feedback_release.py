@@ -59,9 +59,9 @@ def episode(displaced=True, observe=True, speed_threshold=.07,
                 released=True
                 break
         if not released:
-            p.removeConstraint(constraint,physicsClientId=cid)
+            retained=p.getConstraintInfo(constraint,physicsClientId=cid) is not None
             return {"grasp":True,"released":False,"settled":False,
-                    "replanned":replanned,"brake_steps":max_brake_steps,
+                    "replanned":replanned,"brake_steps":max_brake_steps,"constraint_retained":retained,
                     "reason":"release_safety_timeout","speed_trace":trace}
         p.removeConstraint(constraint,physicsClientId=cid)
         for _ in range(settle_steps):p.stepSimulation(physicsClientId=cid)
@@ -97,6 +97,7 @@ class Tests(unittest.TestCase):
     def test_timeout_does_not_release(self):
         r=episode(True,True,speed_threshold=1e-12,max_brake_steps=5)
         self.assertFalse(r["released"])
+        self.assertTrue(r["constraint_retained"])
 
 
 if __name__=="__main__":

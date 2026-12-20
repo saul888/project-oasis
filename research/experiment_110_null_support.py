@@ -4,6 +4,16 @@ import numpy as np
 import pybullet as p
 import pybullet_data
 
+def infer_support(effects):
+    """A missing observation cannot rule out an unobserved support."""
+    positives = [i for i, effect in effects if effect > .015]
+    if len(positives) == 1:
+        return positives[0]
+    if positives or {i for i, effect in effects if 0 <= effect <= .015} != {0, 1, 2}:
+        return "unknown"
+    return None
+
+
 def trial(seed,policy,changed):
     rng=random.Random(seed);c=p.connect(p.DIRECT)
     try:
@@ -43,14 +53,14 @@ def trial(seed,policy,changed):
             effects.append((i,abs(after-before) if before is not None and after is not None else -1))
             p.setJointMotorControl2(supports[i],0,p.VELOCITY_CONTROL,targetVelocity=0,force=100)
             step(120)
-        predicted=max(effects,key=lambda pair:pair[1])[0] if max(x[1] for x in effects)>.015 else None
+        predicted=infer_support(effects)
         # Transfer target to another support, then test stale versus updated dependency.
         new_parent=None if changed=="independent" else rng.choice([i for i in range(3) if i!=parent]) if changed else parent
         pos=p.getLinkState(supports[new_parent],0)[0] if new_parent is not None else [.72,0,-.025]
         p.resetBasePositionAndOrientation(obj,[pos[0],pos[1],pos[2]+.046],[0,0,0,1])
         p.resetBaseVelocity(obj,[0,0,0],[0,0,0]);step(240)
         updated=[]
-        probe_order=([predicted]+[i for i in order if i!=predicted]) if policy=="prior_first" and predicted is not None else order
+        probe_order=([predicted]+[i for i in order if i!=predicted]) if policy=="prior_first" and isinstance(predicted, int) else order
         for i in probe_order:
             before=observe()
             p.setJointMotorControl2(supports[i],0,p.VELOCITY_CONTROL,targetVelocity=-.08,force=100)
@@ -59,13 +69,13 @@ def trial(seed,policy,changed):
             p.setJointMotorControl2(supports[i],0,p.VELOCITY_CONTROL,targetVelocity=0,force=100)
             step(120)
             if policy!="exhaustive" and updated[-1][1]>.015:break
-        revised=max(updated,key=lambda pair:pair[1])[0] if max(x[1] for x in updated)>.015 else None
-        return {"seed":seed,"predicted":predicted,"actual":parent,"effects":effects,"success":predicted==parent,"stale_success":predicted==new_parent,"updated_success":revised==new_parent,"updated_effects":updated,"policy":policy,"changed":changed,"probes":len(updated),"new_parent":new_parent,"revised":revised}
+        revised=infer_support(updated)
+        return {"seed":seed,"predicted":predicted,"actual":parent,"effects":effects,"success":predicted==parent,"stale_success":predicted==new_parent,"unknown":revised=="unknown","updated_success":revised==new_parent,"updated_effects":updated,"policy":policy,"changed":changed,"probes":len(updated),"new_parent":new_parent,"revised":revised}
     finally:p.disconnect(c)
 if __name__=="__main__":
     results={}
     for policy in ("exhaustive","random_first","prior_first"):
         for changed in (False,True,"independent"):
             rows=[trial(s,policy,changed) for s in range(300,340)]
-            results[f"{policy}_{changed}"]={"trials":len(rows),"successes":sum(x["updated_success"] for x in rows),"mean_probes":sum(x["probes"] for x in rows)/len(rows),"details":rows}
+            results[f"{policy}_{changed}"]={"trials":len(rows),"successes":sum(x["updated_success"] for x in rows),"unknown":sum(x["unknown"] for x in rows),"mean_probes":sum(x["probes"] for x in rows)/len(rows),"details":rows}
     print(json.dumps(results,indent=2))
