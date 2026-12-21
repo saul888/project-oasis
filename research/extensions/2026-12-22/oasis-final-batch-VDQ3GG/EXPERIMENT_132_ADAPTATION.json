@@ -1,0 +1,404 @@
+{
+  "stationary_normal": {
+    "original": {
+      "success": 76.1658,
+      "probe_rate": 57.5134,
+      "utility": 75.5906
+    },
+    "always_hidden": {
+      "success": 71.9177,
+      "probe_rate": 0.0,
+      "utility": 71.9177
+    },
+    "always_read": {
+      "success": 72.3022,
+      "probe_rate": 100.0,
+      "utility": 71.3022
+    },
+    "always_reverse": {
+      "success": 48.0225,
+      "probe_rate": 100.0,
+      "utility": 47.0225
+    },
+    "pooled_two": {
+      "success": 73.0347,
+      "probe_rate": 8.4351,
+      "utility": 72.9503
+    },
+    "pooled_three": {
+      "success": 66.8884,
+      "probe_rate": 22.644,
+      "utility": 66.662
+    },
+    "discounted_three": {
+      "success": 68.5303,
+      "probe_rate": 19.3298,
+      "utility": 68.337
+    },
+    "adaptive_two": {
+      "success": 73.8403,
+      "probe_rate": 21.4417,
+      "utility": 73.6259
+    },
+    "adaptive_three": {
+      "success": 72.29,
+      "probe_rate": 24.1577,
+      "utility": 72.0485
+    },
+    "adaptive_first_only": {
+      "success": 72.3206,
+      "probe_rate": 24.0479,
+      "utility": 72.0801
+    },
+    "adaptive_side_blind": {
+      "success": 71.8628,
+      "probe_rate": 17.4072,
+      "utility": 71.6887
+    },
+    "adaptive_explore": {
+      "success": 72.2107,
+      "probe_rate": 26.6846,
+      "utility": 71.9438
+    },
+    "privileged_nearest_model": {
+      "success": 75.8728,
+      "probe_rate": 49.5972,
+      "utility": 75.3768
+    }
+  },
+  "stationary_intermediate": {
+    "original": {
+      "success": 66.1499,
+      "probe_rate": 57.5134,
+      "utility": 65.5748
+    },
+    "always_hidden": {
+      "success": 72.0642,
+      "probe_rate": 0.0,
+      "utility": 72.0642
+    },
+    "always_read": {
+      "success": 57.2083,
+      "probe_rate": 100.0,
+      "utility": 56.2083
+    },
+    "always_reverse": {
+      "success": 61.5662,
+      "probe_rate": 100.0,
+      "utility": 60.5662
+    },
+    "pooled_two": {
+      "success": 71.0571,
+      "probe_rate": 8.4351,
+      "utility": 70.9728
+    },
+    "pooled_three": {
+      "success": 69.5374,
+      "probe_rate": 22.644,
+      "utility": 69.3109
+    },
+    "discounted_three": {
+      "success": 69.8669,
+      "probe_rate": 24.1211,
+      "utility": 69.6257
+    },
+    "adaptive_two": {
+      "success": 69.7632,
+      "probe_rate": 16.7542,
+      "utility": 69.5956
+    },
+    "adaptive_three": {
+      "success": 68.9148,
+      "probe_rate": 22.7112,
+      "utility": 68.6877
+    },
+    "adaptive_first_only": {
+      "success": 68.9087,
+      "probe_rate": 22.7356,
+      "utility": 68.6813
+    },
+    "adaptive_side_blind": {
+      "success": 71.1365,
+      "probe_rate": 18.4448,
+      "utility": 70.952
+    },
+    "adaptive_explore": {
+      "success": 68.5181,
+      "probe_rate": 25.2502,
+      "utility": 68.2656
+    },
+    "privileged_nearest_model": {
+      "success": 69.1772,
+      "probe_rate": 30.719,
+      "utility": 68.8701
+    }
+  },
+  "stationary_degraded": {
+    "original": {
+      "success": 57.5378,
+      "probe_rate": 57.5134,
+      "utility": 56.9627
+    },
+    "always_hidden": {
+      "success": 71.7468,
+      "probe_rate": 0.0,
+      "utility": 71.7468
+    },
+    "always_read": {
+      "success": 44.7815,
+      "probe_rate": 100.0,
+      "utility": 43.7815
+    },
+    "always_reverse": {
+      "success": 74.6643,
+      "probe_rate": 100.0,
+      "utility": 73.6643
+    },
+    "pooled_two": {
+      "success": 68.8721,
+      "probe_rate": 8.4351,
+      "utility": 68.7877
+    },
+    "pooled_three": {
+      "success": 72.0154,
+      "probe_rate": 22.644,
+      "utility": 71.7889
+    },
+    "discounted_three": {
+      "success": 74.5117,
+      "probe_rate": 34.0271,
+      "utility": 74.1714
+    },
+    "adaptive_two": {
+      "success": 66.8945,
+      "probe_rate": 14.4043,
+      "utility": 66.7505
+    },
+    "adaptive_three": {
+      "success": 68.9636,
+      "probe_rate": 24.6948,
+      "utility": 68.7167
+    },
+    "adaptive_first_only": {
+      "success": 68.9758,
+      "probe_rate": 24.5667,
+      "utility": 68.7302
+    },
+    "adaptive_side_blind": {
+      "success": 73.114,
+      "probe_rate": 25.1526,
+      "utility": 72.8625
+    },
+    "adaptive_explore": {
+      "success": 68.8049,
+      "probe_rate": 27.2156,
+      "utility": 68.5328
+    },
+    "privileged_nearest_model": {
+      "success": 75.177,
+      "probe_rate": 62.4695,
+      "utility": 74.5523
+    }
+  },
+  "deterioration": {
+    "original": {
+      "success": 66.5527,
+      "probe_rate": 57.5134,
+      "utility": 65.9776
+    },
+    "always_hidden": {
+      "success": 71.5637,
+      "probe_rate": 0.0,
+      "utility": 71.5637
+    },
+    "always_read": {
+      "success": 58.3862,
+      "probe_rate": 100.0,
+      "utility": 57.3862
+    },
+    "always_reverse": {
+      "success": 61.5784,
+      "probe_rate": 100.0,
+      "utility": 60.5784
+    },
+    "pooled_two": {
+      "success": 70.6482,
+      "probe_rate": 8.4351,
+      "utility": 70.5638
+    },
+    "pooled_three": {
+      "success": 69.1772,
+      "probe_rate": 22.644,
+      "utility": 68.9508
+    },
+    "discounted_three": {
+      "success": 70.3613,
+      "probe_rate": 22.3267,
+      "utility": 70.1381
+    },
+    "adaptive_two": {
+      "success": 70.4224,
+      "probe_rate": 18.9026,
+      "utility": 70.2333
+    },
+    "adaptive_three": {
+      "success": 71.283,
+      "probe_rate": 24.7803,
+      "utility": 71.0352
+    },
+    "adaptive_first_only": {
+      "success": 71.2463,
+      "probe_rate": 24.7742,
+      "utility": 70.9986
+    },
+    "adaptive_side_blind": {
+      "success": 73.2666,
+      "probe_rate": 21.6675,
+      "utility": 73.0499
+    },
+    "adaptive_explore": {
+      "success": 71.1365,
+      "probe_rate": 27.3193,
+      "utility": 70.8633
+    },
+    "privileged_nearest_model": {
+      "success": 75.4089,
+      "probe_rate": 56.1279,
+      "utility": 74.8477
+    }
+  },
+  "recovery": {
+    "original": {
+      "success": 67.1509,
+      "probe_rate": 57.5134,
+      "utility": 66.5757
+    },
+    "always_hidden": {
+      "success": 72.1008,
+      "probe_rate": 0.0,
+      "utility": 72.1008
+    },
+    "always_read": {
+      "success": 58.6975,
+      "probe_rate": 100.0,
+      "utility": 57.6975
+    },
+    "always_reverse": {
+      "success": 61.1084,
+      "probe_rate": 100.0,
+      "utility": 60.1084
+    },
+    "pooled_two": {
+      "success": 71.2585,
+      "probe_rate": 8.4351,
+      "utility": 71.1742
+    },
+    "pooled_three": {
+      "success": 69.7266,
+      "probe_rate": 22.644,
+      "utility": 69.5001
+    },
+    "discounted_three": {
+      "success": 70.6787,
+      "probe_rate": 28.4912,
+      "utility": 70.3938
+    },
+    "adaptive_two": {
+      "success": 69.751,
+      "probe_rate": 16.2354,
+      "utility": 69.5886
+    },
+    "adaptive_three": {
+      "success": 68.8293,
+      "probe_rate": 22.9065,
+      "utility": 68.6003
+    },
+    "adaptive_first_only": {
+      "success": 68.9148,
+      "probe_rate": 22.7722,
+      "utility": 68.6871
+    },
+    "adaptive_side_blind": {
+      "success": 70.8557,
+      "probe_rate": 18.5913,
+      "utility": 70.6698
+    },
+    "adaptive_explore": {
+      "success": 68.7256,
+      "probe_rate": 25.2563,
+      "utility": 68.473
+    },
+    "privileged_nearest_model": {
+      "success": 75.6409,
+      "probe_rate": 55.9387,
+      "utility": 75.0815
+    }
+  },
+  "repeated": {
+    "original": {
+      "success": 68.9819,
+      "probe_rate": 57.5134,
+      "utility": 68.4068
+    },
+    "always_hidden": {
+      "success": 71.814,
+      "probe_rate": 0.0,
+      "utility": 71.814
+    },
+    "always_read": {
+      "success": 61.6943,
+      "probe_rate": 100.0,
+      "utility": 60.6943
+    },
+    "always_reverse": {
+      "success": 57.959,
+      "probe_rate": 100.0,
+      "utility": 56.959
+    },
+    "pooled_two": {
+      "success": 71.5881,
+      "probe_rate": 8.4351,
+      "utility": 71.5038
+    },
+    "pooled_three": {
+      "success": 68.7805,
+      "probe_rate": 22.644,
+      "utility": 68.5541
+    },
+    "discounted_three": {
+      "success": 69.6045,
+      "probe_rate": 22.3022,
+      "utility": 69.3815
+    },
+    "adaptive_two": {
+      "success": 71.106,
+      "probe_rate": 18.4204,
+      "utility": 70.9218
+    },
+    "adaptive_three": {
+      "success": 70.5078,
+      "probe_rate": 23.7915,
+      "utility": 70.2699
+    },
+    "adaptive_first_only": {
+      "success": 70.4956,
+      "probe_rate": 23.7244,
+      "utility": 70.2584
+    },
+    "adaptive_side_blind": {
+      "success": 71.9971,
+      "probe_rate": 20.3125,
+      "utility": 71.7939
+    },
+    "adaptive_explore": {
+      "success": 70.2515,
+      "probe_rate": 26.5015,
+      "utility": 69.9865
+    },
+    "privileged_nearest_model": {
+      "success": 73.999,
+      "probe_rate": 47.8333,
+      "utility": 73.5207
+    }
+  }
+}

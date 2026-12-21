@@ -1,0 +1,352 @@
+pybullet build time: Jan 29 2025 23:17:20
+Synthetic indexing and policy checks passed
+=== 131: ARCHIVED MULTIMODAL DEVELOPMENT CHECK ===
+Replay completed: stationary_normal
+Replay completed: stationary_intermediate
+Replay completed: stationary_degraded
+Replay completed: deterioration
+Replay completed: recovery
+Replay completed: repeated
+Replay completed: matched_intermediate
+Replay completed: low_availability
+Replay completed: high_availability
+Replay completed: forecast_error
+Replay completed: forecast_matched_control
+=== 132–134: FRESH PAIRED PHYSICS ===
+Physics: 24/3584
+Physics: 48/3584
+Physics: 72/3584
+Physics: 96/3584
+Physics: 120/3584
+Physics: 144/3584
+Physics: 168/3584
+Physics: 192/3584
+Physics: 216/3584
+Physics: 240/3584
+Physics: 264/3584
+Physics: 288/3584
+Physics: 312/3584
+Physics: 336/3584
+Physics: 360/3584
+Physics: 384/3584
+Physics: 408/3584
+Physics: 432/3584
+Physics: 456/3584
+Physics: 480/3584
+Physics: 504/3584
+Physics: 528/3584
+Physics: 552/3584
+Physics: 576/3584
+Physics: 600/3584
+Physics: 624/3584
+Physics: 648/3584
+Physics: 672/3584
+Physics: 696/3584
+Physics: 720/3584
+Physics: 744/3584
+Physics: 768/3584
+Physics: 792/3584
+Physics: 816/3584
+Physics: 840/3584
+Physics: 864/3584
+Physics: 888/3584
+Physics: 912/3584
+Physics: 936/3584
+Physics: 960/3584
+Physics: 984/3584
+Physics: 1008/3584
+Physics: 1032/3584
+Physics: 1056/3584
+Physics: 1080/3584
+Physics: 1104/3584
+Physics: 1128/3584
+Physics: 1152/3584
+Physics: 1176/3584
+Physics: 1200/3584
+Physics: 1224/3584
+Physics: 1248/3584
+Physics: 1272/3584
+Physics: 1296/3584
+Physics: 1320/3584
+Physics: 1344/3584
+Physics: 1368/3584
+Physics: 1392/3584
+Physics: 1416/3584
+Physics: 1440/3584
+Physics: 1464/3584
+Physics: 1488/3584
+Physics: 1512/3584
+Physics: 1536/3584
+Physics: 1560/3584
+Physics: 1584/3584
+Physics: 1608/3584
+Physics: 1632/3584
+Physics: 1656/3584
+Physics: 1680/3584
+Physics: 1704/3584
+Physics: 1728/3584
+Physics: 1752/3584
+Physics: 1776/3584
+Physics: 1800/3584
+Physics: 1824/3584
+Physics: 1848/3584
+Physics: 1872/3584
+Physics: 1896/3584
+Physics: 1920/3584
+Physics: 1944/3584
+Physics: 1968/3584
+Physics: 1992/3584
+Physics: 2016/3584
+Physics: 2040/3584
+Physics: 2064/3584
+Physics: 2088/3584
+Physics: 2112/3584
+Physics: 2136/3584
+Physics: 2160/3584
+Physics: 2184/3584
+Physics: 2208/3584
+Physics: 2232/3584
+Physics: 2256/3584
+Physics: 2280/3584
+Physics: 2304/3584
+Physics: 2328/3584
+Physics: 2352/3584
+Physics: 2376/3584
+Physics: 2400/3584
+Physics: 2424/3584
+Physics: 2448/3584
+Physics: 2472/3584
+Physics: 2496/3584
+Physics: 2520/3584
+Physics: 2544/3584
+Physics: 2568/3584
+Physics: 2592/3584
+Physics: 2616/3584
+Physics: 2640/3584
+Physics: 2664/3584
+Physics: 2688/3584
+Physics: 2712/3584
+Physics: 2736/3584
+Physics: 2760/3584
+Physics: 2784/3584
+Physics: 2808/3584
+Physics: 2832/3584
+Physics: 2856/3584
+Physics: 2880/3584
+Physics: 2904/3584
+Physics: 2928/3584
+Physics: 2952/3584
+Physics: 2976/3584
+Physics: 3000/3584
+Physics: 3024/3584
+Physics: 3048/3584
+Physics: 3072/3584
+Physics: 3096/3584
+Physics: 3120/3584
+Physics: 3144/3584
+Physics: 3168/3584
+Physics: 3192/3584
+Physics: 3216/3584
+Physics: 3240/3584
+Physics: 3264/3584
+Physics: 3288/3584
+Physics: 3312/3584
+Physics: 3336/3584
+Physics: 3360/3584
+Physics: 3384/3584
+Physics: 3408/3584
+Physics: 3432/3584
+Physics: 3456/3584
+Physics: 3480/3584
+Physics: 3504/3584
+Physics: 3528/3584
+Physics: 3552/3584
+Physics: 3576/3584
+Replay completed: stationary_normal
+Replay completed: stationary_intermediate
+Replay completed: stationary_degraded
+Replay completed: deterioration
+Replay completed: recovery
+Replay completed: repeated
+Replay completed: unseen_extremes
+Replay completed: matched_intermediate
+Replay completed: noise_only
+Replay completed: noise_and_camera
+Replay completed: low_availability
+Replay completed: high_availability
+Replay completed: forecast_error
+Replay completed: forecast_matched_control
+=== 135: PAIRED SCENE-BLOCK STATISTICS ===
+Paired bootstrap completed: deterioration
+Paired bootstrap completed: recovery
+Paired bootstrap completed: repeated
+{
+  "fresh_physics_executions": 3584,
+  "fresh_scenes": 64,
+  "primary_average": {
+    "original": {
+      "success": 67.5618,
+      "probe_rate": 57.5134,
+      "utility": 66.9867
+    },
+    "always_hidden": {
+      "success": 71.8262,
+      "probe_rate": 0.0,
+      "utility": 71.8262
+    },
+    "always_read": {
+      "success": 59.5927,
+      "probe_rate": 100.0,
+      "utility": 58.5927
+    },
+    "always_reverse": {
+      "success": 60.2153,
+      "probe_rate": 100.0,
+      "utility": 59.2153
+    },
+    "pooled_two": {
+      "success": 71.1649,
+      "probe_rate": 8.4351,
+      "utility": 71.0806
+    },
+    "pooled_three": {
+      "success": 69.2281,
+      "probe_rate": 22.644,
+      "utility": 69.0017
+    },
+    "discounted_three": {
+      "success": 70.2148,
+      "probe_rate": 24.3734,
+      "utility": 69.9711
+    },
+    "adaptive_two": {
+      "success": 70.4265,
+      "probe_rate": 17.8528,
+      "utility": 70.2479
+    },
+    "adaptive_three": {
+      "success": 70.2067,
+      "probe_rate": 23.8261,
+      "utility": 69.9685
+    },
+    "adaptive_first_only": {
+      "success": 70.2189,
+      "probe_rate": 23.7569,
+      "utility": 69.9814
+    },
+    "adaptive_side_blind": {
+      "success": 72.0398,
+      "probe_rate": 20.1904,
+      "utility": 71.8379
+    },
+    "adaptive_explore": {
+      "success": 70.0379,
+      "probe_rate": 26.359,
+      "utility": 69.7743
+    },
+    "privileged_nearest_model": {
+      "success": 75.0163,
+      "probe_rate": 53.3,
+      "utility": 74.4833
+    }
+  },
+  "paired_comparisons": {
+    "adaptive_two": {
+      "point_success_pp": -0.2198,
+      "point_utility_pp": -0.2794,
+      "ci95_success_pp": [
+        -1.5190972222222214,
+        1.694878472222213
+      ],
+      "ci95_utility_pp": [
+        -1.573231336805557,
+        1.6099934895833306
+      ]
+    },
+    "always_hidden": {
+      "point_success_pp": -1.6195,
+      "point_utility_pp": -1.8577,
+      "ci95_success_pp": [
+        -3.732638888888884,
+        1.0850694444444424
+      ],
+      "ci95_utility_pp": [
+        -3.9506076388888713,
+        0.848806423611109
+      ]
+    },
+    "pooled_three": {
+      "point_success_pp": 0.9786,
+      "point_utility_pp": 0.9668,
+      "ci95_success_pp": [
+        -1.6948784722222363,
+        4.167751736111107
+      ],
+      "ci95_utility_pp": [
+        -1.7189995659722297,
+        4.136490885416672
+      ]
+    },
+    "discounted_three": {
+      "point_success_pp": -0.0081,
+      "point_utility_pp": -0.0026,
+      "ci95_success_pp": [
+        -3.3875868055555514,
+        2.3448350694444438
+      ],
+      "ci95_utility_pp": [
+        -3.365060763888882,
+        2.3786024305555724
+      ]
+    },
+    "original": {
+      "point_success_pp": 2.6449,
+      "point_utility_pp": 2.9818,
+      "ci95_success_pp": [
+        -2.4739583333333264,
+        7.383897569444449
+      ],
+      "ci95_utility_pp": [
+        -2.1241427951388854,
+        7.7118164062499845
+      ]
+    },
+    "adaptive_first_only": {
+      "point_success_pp": -0.0122,
+      "point_utility_pp": -0.0129,
+      "ci95_success_pp": [
+        -0.34830729166667596,
+        0.390625
+      ],
+      "ci95_utility_pp": [
+        -0.3537217881944351,
+        0.3854600694444487
+      ]
+    },
+    "adaptive_side_blind": {
+      "point_success_pp": -1.8331,
+      "point_utility_pp": -1.8694,
+      "ci95_success_pp": [
+        -4.254557291666676,
+        0.261501736111117
+      ],
+      "ci95_utility_pp": [
+        -4.269672309027774,
+        0.22608506944444598
+      ]
+    },
+    "adaptive_explore": {
+      "point_success_pp": 0.1688,
+      "point_utility_pp": 0.1942,
+      "ci95_success_pp": [
+        -0.6076388888888842,
+        1.258680555555547
+      ],
+      "ci95_utility_pp": [
+        -0.578342013888874,
+        1.2727539062499935
+      ]
+    }
+  }
+}
+OASIS 131–135 ANALYSIS COMPLETE
