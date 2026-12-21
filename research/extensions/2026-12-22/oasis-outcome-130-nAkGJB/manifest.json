@@ -1,0 +1,19 @@
+{
+  "status": "prospective_exploratory_test",
+  "test_seed_start": 131500,
+  "test_scenes": 64,
+  "regimes": {
+    "normal": 0.7,
+    "intermediate": 0.5,
+    "degraded": 0.35
+  },
+  "physical_modes": {
+    "nominal": "nominal",
+    "opposite": "opposite",
+    "read": "read",
+    "reverse_read": "read"
+  },
+  "bootstrap_resamples": 10000,
+  "primary_comparison": "learned_three_actions_vs_learned_two_actions",
+  "availability_quadrature_points": 1000
+}

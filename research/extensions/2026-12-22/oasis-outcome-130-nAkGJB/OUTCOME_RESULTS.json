@@ -1,0 +1,74 @@
+{
+  "status": "completed_exploratory_experiment",
+  "fresh_physics_executions": 1536,
+  "fresh_scenes": 64,
+  "training_scenes": 64,
+  "results": {
+    "normal": {
+      "success_percent": {
+        "always_read": 76.9531,
+        "always_hidden": 73.8281,
+        "always_reverse": 47.6562,
+        "original_OASIS": 79.8227,
+        "learned_two_actions": 73.8281,
+        "learned_three_actions": 69.1452,
+        "known_regime_reference": 79.6875
+      }
+    },
+    "intermediate": {
+      "success_percent": {
+        "always_read": 65.2344,
+        "always_hidden": 73.8281,
+        "always_reverse": 59.375,
+        "original_OASIS": 72.1745,
+        "learned_two_actions": 73.8281,
+        "learned_three_actions": 72.5184,
+        "known_regime_reference": 71.3356
+      }
+    },
+    "degraded": {
+      "success_percent": {
+        "always_read": 47.6562,
+        "always_hidden": 73.4375,
+        "always_reverse": 76.1719,
+        "original_OASIS": 60.4388,
+        "learned_two_actions": 73.4375,
+        "learned_three_actions": 77.1672,
+        "known_regime_reference": 79.1867
+      }
+    },
+    "overall": {
+      "success_percent": {
+        "always_read": 63.2812,
+        "always_hidden": 73.6979,
+        "always_reverse": 61.0677,
+        "original_OASIS": 70.812,
+        "learned_two_actions": 73.6979,
+        "learned_three_actions": 72.9436,
+        "known_regime_reference": 76.7366
+      },
+      "paired_comparisons": {
+        "three_actions_minus_original_OASIS": {
+          "difference_pp": 2.1316305989583286,
+          "ci95_low_pp": -4.979014583333338,
+          "ci95_high_pp": 9.21504153645833
+        },
+        "three_actions_minus_learned_two_actions": {
+          "difference_pp": -0.7542985677083329,
+          "ci95_low_pp": -3.1087644531250005,
+          "ci95_high_pp": 1.494552994791668
+        },
+        "three_actions_minus_always_hidden": {
+          "difference_pp": -0.7542985677083329,
+          "ci95_low_pp": -3.1087644531250005,
+          "ci95_high_pp": 1.494552994791668
+        },
+        "three_actions_minus_always_reverse": {
+          "difference_pp": 11.875909765624991,
+          "ci95_low_pp": 6.145153603515617,
+          "ci95_high_pp": 18.103165332031228
+        }
+      }
+    }
+  }
+}

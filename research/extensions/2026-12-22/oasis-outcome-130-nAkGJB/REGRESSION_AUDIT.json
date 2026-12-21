@@ -1,0 +1,80 @@
+{
+  "normal": {
+    "read": {
+      "mean_error_mm": 34.43960789224314,
+      "rmse_mm": 51.86030636539792,
+      "actual_left_over_25mm_percent": 46.875,
+      "actual_right_over_25mm_percent": 53.125,
+      "predicted_within_25mm_of_center_percent": 1.5625,
+      "first_success_percent": 64.0625
+    },
+    "center": {
+      "mean_error_mm": 44.979027755212066,
+      "rmse_mm": 46.011133022512695,
+      "actual_left_over_25mm_percent": 46.875,
+      "actual_right_over_25mm_percent": 53.125,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 0.0
+    },
+    "learned_read": {
+      "mean_error_mm": 43.18600828601077,
+      "rmse_mm": 44.50990318842356,
+      "actual_left_over_25mm_percent": 46.875,
+      "actual_right_over_25mm_percent": 53.125,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 1.5625
+    }
+  },
+  "intermediate": {
+    "read": {
+      "mean_error_mm": 55.54663877580569,
+      "rmse_mm": 69.71525499926125,
+      "actual_left_over_25mm_percent": 43.75,
+      "actual_right_over_25mm_percent": 56.25,
+      "predicted_within_25mm_of_center_percent": 1.5625,
+      "first_success_percent": 40.625
+    },
+    "center": {
+      "mean_error_mm": 45.26963158265575,
+      "rmse_mm": 46.30299721957178,
+      "actual_left_over_25mm_percent": 43.75,
+      "actual_right_over_25mm_percent": 56.25,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 0.0
+    },
+    "learned_read": {
+      "mean_error_mm": 46.847315794910266,
+      "rmse_mm": 48.37986717850584,
+      "actual_left_over_25mm_percent": 43.75,
+      "actual_right_over_25mm_percent": 56.25,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 1.5625
+    }
+  },
+  "degraded": {
+    "read": {
+      "mean_error_mm": 68.14713263571043,
+      "rmse_mm": 78.17034703667281,
+      "actual_left_over_25mm_percent": 40.625,
+      "actual_right_over_25mm_percent": 59.375,
+      "predicted_within_25mm_of_center_percent": 1.5625,
+      "first_success_percent": 25.0
+    },
+    "center": {
+      "mean_error_mm": 45.15659651631132,
+      "rmse_mm": 46.15346828389738,
+      "actual_left_over_25mm_percent": 40.625,
+      "actual_right_over_25mm_percent": 59.375,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 0.0
+    },
+    "learned_read": {
+      "mean_error_mm": 48.67446794324834,
+      "rmse_mm": 50.109889247030075,
+      "actual_left_over_25mm_percent": 40.625,
+      "actual_right_over_25mm_percent": 59.375,
+      "predicted_within_25mm_of_center_percent": 100.0,
+      "first_success_percent": 1.5625
+    }
+  }
+}
