@@ -1,0 +1,148 @@
+pybullet build time: Jan 29 2025 23:17:20
+=== GENERATE FRESH PHYSICS DATA ===
+=== FRESH PHYSICS: 768 RUNS ===
+Physics: 24/768
+Physics: 48/768
+Physics: 72/768
+Physics: 96/768
+Physics: 120/768
+Physics: 144/768
+Physics: 168/768
+Physics: 192/768
+Physics: 216/768
+Physics: 240/768
+Physics: 264/768
+Physics: 288/768
+Physics: 312/768
+Physics: 336/768
+Physics: 360/768
+Physics: 384/768
+Physics: 408/768
+Physics: 432/768
+Physics: 456/768
+Physics: 480/768
+Physics: 504/768
+Physics: 528/768
+Physics: 552/768
+Physics: 576/768
+Physics: 600/768
+Physics: 624/768
+Physics: 648/768
+Physics: 672/768
+Physics: 696/768
+Physics: 720/768
+Physics: 744/768
+Physics: 768/768
+=== TEST CHANGING ENVIRONMENT ===
+changing: 32/256
+changing: 64/256
+changing: 96/256
+changing: 128/256
+changing: 160/256
+changing: 192/256
+changing: 224/256
+changing: 256/256
+=== TEST STATIONARY ENVIRONMENT ===
+stationary: 32/256
+stationary: 64/256
+stationary: 96/256
+stationary: 128/256
+stationary: 160/256
+stationary: 192/256
+stationary: 224/256
+stationary: 256/256
+{
+  "status": "completed_exploratory_experiment",
+  "fresh_physics_executions": 768,
+  "fresh_scenes": 64,
+  "replays_per_scenario": 256,
+  "changing": {
+    "success_percent": {
+      "first_half": {
+        "always_probe": 77.9053,
+        "always_hidden": 74.0356,
+        "original_OASIS": 80.9082,
+        "original_matched_exploration": 80.4443,
+        "continuous_learning": 79.6997,
+        "selective_learning": 79.9194,
+        "alarm_fallback": 80.2734,
+        "change_informed_reference": 80.9082
+      },
+      "second_half": {
+        "always_probe": 54.7729,
+        "always_hidden": 74.5239,
+        "original_OASIS": 65.3809,
+        "original_matched_exploration": 65.1245,
+        "continuous_learning": 66.9189,
+        "selective_learning": 66.0522,
+        "alarm_fallback": 69.2871,
+        "change_informed_reference": 74.5239
+      },
+      "overall": {
+        "always_probe": 66.3391,
+        "always_hidden": 74.2798,
+        "original_OASIS": 73.1445,
+        "original_matched_exploration": 72.7844,
+        "continuous_learning": 73.3093,
+        "selective_learning": 72.9858,
+        "alarm_fallback": 74.7803,
+        "change_informed_reference": 77.7161
+      }
+    },
+    "fallback_minus_original_pp": 1.6358,
+    "fallback_minus_hidden_pp": 0.5005,
+    "fallback_minus_selective_pp": 1.7945,
+    "fallback_alarm_counts": {
+      "first_half": 17,
+      "second_half": 223,
+      "no_alarm": 16
+    },
+    "false_alarm_rate_percent": 6.6406,
+    "mean_post_change_alarm_delay": 15.798206278026905
+  },
+  "stationary": {
+    "success_percent": {
+      "first_half": {
+        "always_probe": 77.9053,
+        "always_hidden": 74.0356,
+        "original_OASIS": 80.9082,
+        "original_matched_exploration": 80.4443,
+        "continuous_learning": 79.6997,
+        "selective_learning": 79.9194,
+        "alarm_fallback": 80.2734,
+        "change_informed_reference": 80.9082
+      },
+      "second_half": {
+        "always_probe": 78.064,
+        "always_hidden": 74.0967,
+        "original_OASIS": 80.8716,
+        "original_matched_exploration": 80.3711,
+        "continuous_learning": 79.6265,
+        "selective_learning": 79.541,
+        "alarm_fallback": 79.6265,
+        "change_informed_reference": 80.8716
+      },
+      "overall": {
+        "always_probe": 77.9846,
+        "always_hidden": 74.0662,
+        "original_OASIS": 80.8899,
+        "original_matched_exploration": 80.4077,
+        "continuous_learning": 79.6631,
+        "selective_learning": 79.7302,
+        "alarm_fallback": 79.95,
+        "change_informed_reference": 80.8899
+      }
+    },
+    "fallback_minus_original_pp": -0.9399,
+    "fallback_minus_hidden_pp": 5.8838,
+    "fallback_minus_selective_pp": 0.2198,
+    "fallback_alarm_counts": {
+      "first_half": 17,
+      "second_half": 40,
+      "no_alarm": 199
+    },
+    "false_alarm_rate_percent": 22.2656,
+    "mean_post_change_alarm_delay": null
+  }
+}
+FALLBACK EXPERIMENT COMPLETE

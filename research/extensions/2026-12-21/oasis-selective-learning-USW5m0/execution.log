@@ -1,0 +1,99 @@
+pybullet build time: Jan 29 2025 23:17:20
+=== FROZEN TRAINING PRIOR ===
+{
+  "probe": [
+    0.7424242424242424,
+    0.5
+  ],
+  "hidden": [
+    0.48484848484848486,
+    0.9428571428571428
+  ]
+}
+=== FRESH PHYSICS: 768 RUNS ===
+Physics: 24/768
+Physics: 48/768
+Physics: 72/768
+Physics: 96/768
+Physics: 120/768
+Physics: 144/768
+Physics: 168/768
+Physics: 192/768
+Physics: 216/768
+Physics: 240/768
+Physics: 264/768
+Physics: 288/768
+Physics: 312/768
+Physics: 336/768
+Physics: 360/768
+Physics: 384/768
+Physics: 408/768
+Physics: 432/768
+Physics: 456/768
+Physics: 480/768
+Physics: 504/768
+Physics: 528/768
+Physics: 552/768
+Physics: 576/768
+Physics: 600/768
+Physics: 624/768
+Physics: 648/768
+Physics: 672/768
+Physics: 696/768
+Physics: 720/768
+Physics: 744/768
+Physics: 768/768
+=== SELECTIVE LEARNING EVALUATION ===
+Replay: 32/256
+Replay: 64/256
+Replay: 96/256
+Replay: 128/256
+Replay: 160/256
+Replay: 192/256
+Replay: 224/256
+Replay: 256/256
+{
+  "status": "exploratory_selective_learning",
+  "fresh_physics_executions": 768,
+  "fresh_scenes": 64,
+  "replays": 256,
+  "episodes_per_policy": 16384,
+  "success_percent": {
+    "before_change": {
+      "always_probe": 74.5117,
+      "always_hidden": 69.4336,
+      "original_OASIS": 76.4648,
+      "original_matched_exploration": 76.2085,
+      "frozen_learned": 76.416,
+      "continuous_learning": 75.6348,
+      "selective_learning": 76.3306
+    },
+    "after_change": {
+      "always_probe": 51.5625,
+      "always_hidden": 70.3003,
+      "original_OASIS": 61.8896,
+      "original_matched_exploration": 61.6943,
+      "frozen_learned": 58.7646,
+      "continuous_learning": 63.4155,
+      "selective_learning": 62.9517
+    },
+    "overall": {
+      "always_probe": 63.0371,
+      "always_hidden": 69.8669,
+      "original_OASIS": 69.1772,
+      "original_matched_exploration": 68.9514,
+      "frozen_learned": 67.5903,
+      "continuous_learning": 69.5251,
+      "selective_learning": 69.6411
+    }
+  },
+  "selective_minus_continuous_pp": 0.116,
+  "selective_minus_original_pp": 0.4639,
+  "change_detection": {
+    "false_alarms": 28,
+    "alarms_after_change": 226,
+    "no_alarm": 2,
+    "mean_detected_delay": 11.43362831858407
+  }
+}
+SELECTIVE LEARNING COMPLETE

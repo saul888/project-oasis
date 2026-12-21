@@ -1,0 +1,15 @@
+{
+  "status": "exploratory",
+  "start_seed": 127500,
+  "scenes": 64,
+  "regimes": {
+    "normal": 0.7,
+    "changed": 0.35
+  },
+  "original_threshold": 0.5714285714285714,
+  "window": 24,
+  "exploration": 0.1,
+  "prior_weight": 8,
+  "alarm_threshold": 3.0,
+  "replays": 256
+}

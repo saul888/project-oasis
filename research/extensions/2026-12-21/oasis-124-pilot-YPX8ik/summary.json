@@ -1,0 +1,14 @@
+{
+  "status": "exploratory_pilot",
+  "executions": 96,
+  "distinct_scenes": 8,
+  "threshold": 0.5714285714285714,
+  "expected_success_percent": {
+    "baseline/always_probe": 71.88,
+    "baseline/hidden_first": 75.0,
+    "baseline/OASIS_rule": 77.04,
+    "shifted/always_probe": 62.5,
+    "shifted/hidden_first": 75.0,
+    "shifted/OASIS_rule": 70.92
+  }
+}

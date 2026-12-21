@@ -1,0 +1,29 @@
+{
+  "status": "exploratory_fresh_scene_test",
+  "fresh_seed_start": 129500,
+  "fresh_scenes": 128,
+  "calibration_scenes": 64,
+  "hazard": 0.04,
+  "initial_changed_probability": 0.05,
+  "exploration": 0.1,
+  "scenarios": [
+    "stationary_normal",
+    "stationary_changed",
+    "deterioration",
+    "recovery",
+    "repeated_changes"
+  ],
+  "policies": [
+    "always_probe",
+    "always_hidden",
+    "original_OASIS",
+    "original_matched_exploration",
+    "continuous_learning",
+    "one_way_fallback",
+    "frozen_mixture",
+    "bayesian_first_only",
+    "bayesian_full",
+    "known_regime_reference"
+  ],
+  "replays_per_scenario": 256
+}

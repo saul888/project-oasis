@@ -1,0 +1,44 @@
+{
+  "status": "exploratory_selective_learning",
+  "fresh_physics_executions": 768,
+  "fresh_scenes": 64,
+  "replays": 256,
+  "episodes_per_policy": 16384,
+  "success_percent": {
+    "before_change": {
+      "always_probe": 74.5117,
+      "always_hidden": 69.4336,
+      "original_OASIS": 76.4648,
+      "original_matched_exploration": 76.2085,
+      "frozen_learned": 76.416,
+      "continuous_learning": 75.6348,
+      "selective_learning": 76.3306
+    },
+    "after_change": {
+      "always_probe": 51.5625,
+      "always_hidden": 70.3003,
+      "original_OASIS": 61.8896,
+      "original_matched_exploration": 61.6943,
+      "frozen_learned": 58.7646,
+      "continuous_learning": 63.4155,
+      "selective_learning": 62.9517
+    },
+    "overall": {
+      "always_probe": 63.0371,
+      "always_hidden": 69.8669,
+      "original_OASIS": 69.1772,
+      "original_matched_exploration": 68.9514,
+      "frozen_learned": 67.5903,
+      "continuous_learning": 69.5251,
+      "selective_learning": 69.6411
+    }
+  },
+  "selective_minus_continuous_pp": 0.116,
+  "selective_minus_original_pp": 0.4639,
+  "change_detection": {
+    "false_alarms": 28,
+    "alarms_after_change": 226,
+    "no_alarm": 2,
+    "mean_detected_delay": 11.43362831858407
+  }
+}

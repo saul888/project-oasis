@@ -1,0 +1,389 @@
+pybullet build time: Jan 29 2025 23:17:20
+=== FROZEN ENVIRONMENT MODEL ===
+{
+  "normal": {
+    "probe": {
+      "first": 0.6692307692307692,
+      "rescue": 0.4772727272727273
+    },
+    "hidden": {
+      "first": 0.4461538461538462,
+      "rescue": 0.9178082191780822
+    }
+  },
+  "changed": {
+    "probe": {
+      "first": 0.36153846153846153,
+      "rescue": 0.4880952380952381
+    },
+    "hidden": {
+      "first": 0.45384615384615384,
+      "rescue": 0.9166666666666666
+    }
+  }
+}
+=== FRESH PHYSICS SIMULATION ===
+=== FRESH PHYSICS: 1536 RUNS ===
+Physics: 24/1536
+Physics: 48/1536
+Physics: 72/1536
+Physics: 96/1536
+Physics: 120/1536
+Physics: 144/1536
+Physics: 168/1536
+Physics: 192/1536
+Physics: 216/1536
+Physics: 240/1536
+Physics: 264/1536
+Physics: 288/1536
+Physics: 312/1536
+Physics: 336/1536
+Physics: 360/1536
+Physics: 384/1536
+Physics: 408/1536
+Physics: 432/1536
+Physics: 456/1536
+Physics: 480/1536
+Physics: 504/1536
+Physics: 528/1536
+Physics: 552/1536
+Physics: 576/1536
+Physics: 600/1536
+Physics: 624/1536
+Physics: 648/1536
+Physics: 672/1536
+Physics: 696/1536
+Physics: 720/1536
+Physics: 744/1536
+Physics: 768/1536
+Physics: 792/1536
+Physics: 816/1536
+Physics: 840/1536
+Physics: 864/1536
+Physics: 888/1536
+Physics: 912/1536
+Physics: 936/1536
+Physics: 960/1536
+Physics: 984/1536
+Physics: 1008/1536
+Physics: 1032/1536
+Physics: 1056/1536
+Physics: 1080/1536
+Physics: 1104/1536
+Physics: 1128/1536
+Physics: 1152/1536
+Physics: 1176/1536
+Physics: 1200/1536
+Physics: 1224/1536
+Physics: 1248/1536
+Physics: 1272/1536
+Physics: 1296/1536
+Physics: 1320/1536
+Physics: 1344/1536
+Physics: 1368/1536
+Physics: 1392/1536
+Physics: 1416/1536
+Physics: 1440/1536
+Physics: 1464/1536
+Physics: 1488/1536
+Physics: 1512/1536
+Physics: 1536/1536
+=== REVERSIBLE ADAPTATION TESTS ===
+stationary_normal: 32/256
+stationary_normal: 64/256
+stationary_normal: 96/256
+stationary_normal: 128/256
+stationary_normal: 160/256
+stationary_normal: 192/256
+stationary_normal: 224/256
+stationary_normal: 256/256
+stationary_changed: 32/256
+stationary_changed: 64/256
+stationary_changed: 96/256
+stationary_changed: 128/256
+stationary_changed: 160/256
+stationary_changed: 192/256
+stationary_changed: 224/256
+stationary_changed: 256/256
+deterioration: 32/256
+deterioration: 64/256
+deterioration: 96/256
+deterioration: 128/256
+deterioration: 160/256
+deterioration: 192/256
+deterioration: 224/256
+deterioration: 256/256
+recovery: 32/256
+recovery: 64/256
+recovery: 96/256
+recovery: 128/256
+recovery: 160/256
+recovery: 192/256
+recovery: 224/256
+recovery: 256/256
+repeated_changes: 32/256
+repeated_changes: 64/256
+repeated_changes: 96/256
+repeated_changes: 128/256
+repeated_changes: 160/256
+repeated_changes: 192/256
+repeated_changes: 224/256
+repeated_changes: 256/256
+{
+  "status": "completed_exploratory_experiment",
+  "fresh_physics_executions": 1536,
+  "fresh_scenes": 128,
+  "scenario_results": {
+    "stationary_normal": {
+      "success_percent": {
+        "overall": {
+          "always_probe": 81.0669,
+          "always_hidden": 72.1497,
+          "original_OASIS": 81.6925,
+          "original_matched_exploration": 81.1584,
+          "continuous_learning": 81.0455,
+          "one_way_fallback": 78.9093,
+          "frozen_mixture": 77.3346,
+          "bayesian_first_only": 79.2938,
+          "bayesian_full": 79.3182,
+          "known_regime_reference": 82.0099
+        },
+        "normal": {
+          "always_probe": 81.0669,
+          "always_hidden": 72.1497,
+          "original_OASIS": 81.6925,
+          "original_matched_exploration": 81.1584,
+          "continuous_learning": 81.0455,
+          "one_way_fallback": 78.9093,
+          "frozen_mixture": 77.3346,
+          "bayesian_first_only": 79.2938,
+          "bayesian_full": 79.3182,
+          "known_regime_reference": 82.0099
+        },
+        "changed": {}
+      },
+      "full_model_minus_comparator_pp": {
+        "always_probe": -1.7487,
+        "always_hidden": 7.1685,
+        "original_OASIS": -2.3743,
+        "original_matched_exploration": -1.8402,
+        "continuous_learning": -1.7273,
+        "one_way_fallback": 0.4089,
+        "frozen_mixture": 1.9836,
+        "bayesian_first_only": 0.0244,
+        "known_regime_reference": -2.6917
+      },
+      "belief_classification_accuracy_percent": 86.8317
+    },
+    "stationary_changed": {
+      "success_percent": {
+        "overall": {
+          "always_probe": 50.3723,
+          "always_hidden": 72.2046,
+          "original_OASIS": 61.7462,
+          "original_matched_exploration": 61.7188,
+          "continuous_learning": 68.8568,
+          "one_way_fallback": 69.8181,
+          "frozen_mixture": 67.5812,
+          "bayesian_first_only": 68.7347,
+          "bayesian_full": 68.7561,
+          "known_regime_reference": 72.2046
+        },
+        "normal": {},
+        "changed": {
+          "always_probe": 50.3723,
+          "always_hidden": 72.2046,
+          "original_OASIS": 61.7462,
+          "original_matched_exploration": 61.7188,
+          "continuous_learning": 68.8568,
+          "one_way_fallback": 69.8181,
+          "frozen_mixture": 67.5812,
+          "bayesian_first_only": 68.7347,
+          "bayesian_full": 68.7561,
+          "known_regime_reference": 72.2046
+        }
+      },
+      "full_model_minus_comparator_pp": {
+        "always_probe": 18.3838,
+        "always_hidden": -3.4485,
+        "original_OASIS": 7.0099,
+        "original_matched_exploration": 7.0373,
+        "continuous_learning": -0.1007,
+        "one_way_fallback": -1.062,
+        "frozen_mixture": 1.1749,
+        "bayesian_first_only": 0.0214,
+        "known_regime_reference": -3.4485
+      },
+      "belief_classification_accuracy_percent": 75.5463
+    },
+    "deterioration": {
+      "success_percent": {
+        "overall": {
+          "always_probe": 65.8417,
+          "always_hidden": 72.2504,
+          "original_OASIS": 71.8048,
+          "original_matched_exploration": 71.5454,
+          "continuous_learning": 73.5077,
+          "one_way_fallback": 74.8352,
+          "frozen_mixture": 72.5952,
+          "bayesian_first_only": 74.0631,
+          "bayesian_full": 74.0753,
+          "known_regime_reference": 77.1179
+        },
+        "normal": {
+          "always_probe": 81.0364,
+          "always_hidden": 72.0886,
+          "original_OASIS": 81.5125,
+          "original_matched_exploration": 80.9875,
+          "continuous_learning": 80.9692,
+          "one_way_fallback": 80.1392,
+          "frozen_mixture": 77.3865,
+          "bayesian_first_only": 79.3518,
+          "bayesian_full": 79.3701,
+          "known_regime_reference": 81.8237
+        },
+        "changed": {
+          "always_probe": 50.647,
+          "always_hidden": 72.4121,
+          "original_OASIS": 62.0972,
+          "original_matched_exploration": 62.1033,
+          "continuous_learning": 66.0461,
+          "one_way_fallback": 69.5312,
+          "frozen_mixture": 67.804,
+          "bayesian_first_only": 68.7744,
+          "bayesian_full": 68.7805,
+          "known_regime_reference": 72.4121
+        }
+      },
+      "full_model_minus_comparator_pp": {
+        "always_probe": 8.2336,
+        "always_hidden": 1.8249,
+        "original_OASIS": 2.2705,
+        "original_matched_exploration": 2.5299,
+        "continuous_learning": 0.5676,
+        "one_way_fallback": -0.7599,
+        "frozen_mixture": 1.4801,
+        "bayesian_first_only": 0.0122,
+        "known_regime_reference": -3.0426
+      },
+      "belief_classification_accuracy_percent": 81.5399
+    },
+    "recovery": {
+      "success_percent": {
+        "overall": {
+          "always_probe": 65.5975,
+          "always_hidden": 72.1039,
+          "original_OASIS": 71.6339,
+          "original_matched_exploration": 71.3318,
+          "continuous_learning": 72.0978,
+          "one_way_fallback": 70.4895,
+          "frozen_mixture": 72.3206,
+          "bayesian_first_only": 73.2849,
+          "bayesian_full": 73.2758,
+          "known_regime_reference": 77.0966
+        },
+        "normal": {
+          "always_probe": 81.0974,
+          "always_hidden": 72.2107,
+          "original_OASIS": 81.8726,
+          "original_matched_exploration": 81.3293,
+          "continuous_learning": 76.7578,
+          "one_way_fallback": 72.6379,
+          "frozen_mixture": 77.2827,
+          "bayesian_first_only": 78.4241,
+          "bayesian_full": 78.3875,
+          "known_regime_reference": 82.196
+        },
+        "changed": {
+          "always_probe": 50.0977,
+          "always_hidden": 71.9971,
+          "original_OASIS": 61.3953,
+          "original_matched_exploration": 61.3342,
+          "continuous_learning": 67.4377,
+          "one_way_fallback": 68.3411,
+          "frozen_mixture": 67.3584,
+          "bayesian_first_only": 68.1458,
+          "bayesian_full": 68.1641,
+          "known_regime_reference": 71.9971
+        }
+      },
+      "full_model_minus_comparator_pp": {
+        "always_probe": 7.6783,
+        "always_hidden": 1.1719,
+        "original_OASIS": 1.6419,
+        "original_matched_exploration": 1.944,
+        "continuous_learning": 1.178,
+        "one_way_fallback": 2.7863,
+        "frozen_mixture": 0.9552,
+        "bayesian_first_only": -0.0091,
+        "known_regime_reference": -3.8208
+      },
+      "belief_classification_accuracy_percent": 69.2078
+    },
+    "repeated_changes": {
+      "success_percent": {
+        "overall": {
+          "always_probe": 65.8081,
+          "always_hidden": 72.226,
+          "original_OASIS": 71.759,
+          "original_matched_exploration": 71.402,
+          "continuous_learning": 72.0215,
+          "one_way_fallback": 72.818,
+          "frozen_mixture": 72.3938,
+          "bayesian_first_only": 73.3337,
+          "bayesian_full": 73.3459,
+          "known_regime_reference": 77.1271
+        },
+        "normal": {
+          "always_probe": 80.6335,
+          "always_hidden": 71.9421,
+          "original_OASIS": 81.4453,
+          "original_matched_exploration": 80.7922,
+          "continuous_learning": 78.595,
+          "one_way_fallback": 76.3916,
+          "frozen_mixture": 76.9531,
+          "bayesian_first_only": 78.3813,
+          "bayesian_full": 78.3569,
+          "known_regime_reference": 81.7444
+        },
+        "changed": {
+          "always_probe": 50.9827,
+          "always_hidden": 72.5098,
+          "original_OASIS": 62.0728,
+          "original_matched_exploration": 62.0117,
+          "continuous_learning": 65.448,
+          "one_way_fallback": 69.2444,
+          "frozen_mixture": 67.8345,
+          "bayesian_first_only": 68.2861,
+          "bayesian_full": 68.335,
+          "known_regime_reference": 72.5098
+        }
+      },
+      "full_model_minus_comparator_pp": {
+        "always_probe": 7.5378,
+        "always_hidden": 1.1199,
+        "original_OASIS": 1.5869,
+        "original_matched_exploration": 1.9439,
+        "continuous_learning": 1.3244,
+        "one_way_fallback": 0.5279,
+        "frozen_mixture": 0.9521,
+        "bayesian_first_only": 0.0122,
+        "known_regime_reference": -3.7812
+      },
+      "belief_classification_accuracy_percent": 71.7682
+    }
+  },
+  "equal_weight_scenario_average": {
+    "always_probe": 65.7373,
+    "always_hidden": 72.1869,
+    "original_OASIS": 71.7273,
+    "original_matched_exploration": 71.4313,
+    "continuous_learning": 73.5059,
+    "one_way_fallback": 73.374,
+    "frozen_mixture": 72.4451,
+    "bayesian_first_only": 73.742,
+    "bayesian_full": 73.7543,
+    "known_regime_reference": 77.1112
+  }
+}
+REVERSIBLE ADAPTATION COMPLETE
