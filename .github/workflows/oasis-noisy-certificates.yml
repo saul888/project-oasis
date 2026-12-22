@@ -1,0 +1,26 @@
+name: OASIS noisy change certificates
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/noisy-change-certificates.mjs
+      - scripts/oasis-noisy-certificates-check.mjs
+      - .github/workflows/oasis-noisy-certificates.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_NOISY_RESULTS_PATH="$RUNNER_TEMP/noisy.json" node scripts/oasis-noisy-certificates-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noisy-certificate-evidence
+          path: ${{ runner.temp }}/noisy.json
+          retention-days: 30

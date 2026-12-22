@@ -1,0 +1,3342 @@
+{
+  "execution": "connector runtime, equivalent grip formula; CI uses repository oracle",
+  "cases": 48,
+  "repeats": 3,
+  "totals": {
+    "all/plain": {
+      "cases": 48,
+      "loss": 18.404233517533974,
+      "branches": 86606,
+      "elapsedMs": 1299,
+      "updates": 173212,
+      "pairVisits": 0,
+      "scalarUpdates": 0,
+      "edgesConsidered": 0,
+      "edgesRetained": 0
+    },
+    "all/sparse1": {
+      "cases": 48,
+      "loss": 18.404233517533974,
+      "branches": 85713,
+      "elapsedMs": 1440,
+      "updates": 171426,
+      "pairVisits": 356722,
+      "scalarUpdates": 29376,
+      "edgesConsidered": 33696,
+      "edgesRetained": 816
+    },
+    "all/sparse3": {
+      "cases": 48,
+      "loss": 18.404233517533974,
+      "branches": 74387,
+      "elapsedMs": 1390,
+      "updates": 148774,
+      "pairVisits": 932008,
+      "scalarUpdates": 87408,
+      "edgesConsidered": 33696,
+      "edgesRetained": 2428
+    },
+    "weak/plain": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 320,
+      "updates": 45888,
+      "pairVisits": 0,
+      "scalarUpdates": 0,
+      "edgesConsidered": 0,
+      "edgesRetained": 0
+    },
+    "weak/sparse1": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 355,
+      "updates": 45888,
+      "pairVisits": 98496,
+      "scalarUpdates": 7776,
+      "edgesConsidered": 8424,
+      "edgesRetained": 216
+    },
+    "weak/sparse3": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22265,
+      "elapsedMs": 379,
+      "updates": 44530,
+      "pairVisits": 287080,
+      "scalarUpdates": 23040,
+      "edgesConsidered": 8424,
+      "edgesRetained": 640
+    },
+    "overlap/plain": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 323,
+      "updates": 45888,
+      "pairVisits": 0,
+      "scalarUpdates": 0,
+      "edgesConsidered": 0,
+      "edgesRetained": 0
+    },
+    "overlap/sparse1": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22924,
+      "elapsedMs": 374,
+      "updates": 45848,
+      "pairVisits": 98496,
+      "scalarUpdates": 7776,
+      "edgesConsidered": 8424,
+      "edgesRetained": 216
+    },
+    "overlap/sparse3": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 12698,
+      "elapsedMs": 230,
+      "updates": 25396,
+      "pairVisits": 172800,
+      "scalarUpdates": 23328,
+      "edgesConsidered": 8424,
+      "edgesRetained": 648
+    },
+    "separable/plain": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 333,
+      "updates": 45888,
+      "pairVisits": 0,
+      "scalarUpdates": 0,
+      "edgesConsidered": 0,
+      "edgesRetained": 0
+    },
+    "separable/sparse1": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 372,
+      "updates": 45888,
+      "pairVisits": 95760,
+      "scalarUpdates": 7560,
+      "edgesConsidered": 8424,
+      "edgesRetained": 210
+    },
+    "separable/sparse3": {
+      "cases": 12,
+      "loss": 5.159999999999999,
+      "branches": 22944,
+      "elapsedMs": 416,
+      "updates": 45888,
+      "pairVisits": 290016,
+      "scalarUpdates": 22896,
+      "edgesConsidered": 8424,
+      "edgesRetained": 636
+    },
+    "grip/plain": {
+      "cases": 12,
+      "loss": 2.9242335175339793,
+      "branches": 17774,
+      "elapsedMs": 323,
+      "updates": 35548,
+      "pairVisits": 0,
+      "scalarUpdates": 0,
+      "edgesConsidered": 0,
+      "edgesRetained": 0
+    },
+    "grip/sparse1": {
+      "cases": 12,
+      "loss": 2.9242335175339793,
+      "branches": 16901,
+      "elapsedMs": 339,
+      "updates": 33802,
+      "pairVisits": 63970,
+      "scalarUpdates": 6264,
+      "edgesConsidered": 8424,
+      "edgesRetained": 174
+    },
+    "grip/sparse3": {
+      "cases": 12,
+      "loss": 2.9242335175339793,
+      "branches": 16480,
+      "elapsedMs": 365,
+      "updates": 32960,
+      "pairVisits": 182112,
+      "scalarUpdates": 18144,
+      "edgesConsidered": 8424,
+      "edgesRetained": 504
+    }
+  },
+  "rows": [
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 4200,
+        "scalarUpdates": 840,
+        "elapsedMs": 11,
+        "times": [
+          13,
+          11,
+          10
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 32,
+        "times": [
+          30,
+          34,
+          32
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 34,
+        "times": [
+          34,
+          34,
+          35
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 27720,
+        "scalarUpdates": 1680,
+        "elapsedMs": 38,
+        "times": [
+          37,
+          38,
+          38
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 931,
+        "branches": 465,
+        "updates": 930,
+        "memoHits": 440,
+        "pruned": 23,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 3312,
+        "scalarUpdates": 864,
+        "elapsedMs": 7,
+        "times": [
+          7,
+          6,
+          7
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 8,
+        "times": [
+          7,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 32,
+        "times": [
+          30,
+          33,
+          32
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6051,
+        "branches": 3025,
+        "updates": 6050,
+        "memoHits": 4354,
+        "pruned": 7,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 32,
+        "times": [
+          32,
+          36,
+          31
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 3219,
+        "branches": 1609,
+        "updates": 3218,
+        "memoHits": 1860,
+        "pruned": 119,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 17568,
+        "scalarUpdates": 1728,
+        "elapsedMs": 22,
+        "times": [
+          20,
+          22,
+          27
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 4200,
+        "scalarUpdates": 840,
+        "elapsedMs": 10,
+        "times": [
+          12,
+          9,
+          10
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 11,
+        "pairVisits": 1320,
+        "scalarUpdates": 264,
+        "elapsedMs": 9,
+        "times": [
+          10,
+          9,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 33,
+        "times": [
+          33,
+          33,
+          31
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 11,
+        "pairVisits": 8712,
+        "scalarUpdates": 528,
+        "elapsedMs": 34,
+        "times": [
+          34,
+          34,
+          35
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 27720,
+        "scalarUpdates": 1680,
+        "elapsedMs": 44,
+        "times": [
+          44,
+          53,
+          39
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 1395,
+        "branches": 697,
+        "updates": 1394,
+        "memoHits": 819,
+        "pruned": 95,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 3108,
+        "scalarUpdates": 672,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          11,
+          10
+        ]
+      },
+      "sparse1": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 1399,
+        "branches": 699,
+        "updates": 1398,
+        "memoHits": 823,
+        "pruned": 93,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 1110,
+        "scalarUpdates": 240,
+        "elapsedMs": 11,
+        "times": [
+          11,
+          10,
+          11
+        ]
+      },
+      "plain": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 1401,
+        "branches": 700,
+        "updates": 1400,
+        "memoHits": 825,
+        "pruned": 92,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 26031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 5099,
+        "branches": 2549,
+        "updates": 5098,
+        "memoHits": 3412,
+        "pruned": 478,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 32,
+        "times": [
+          32,
+          31,
+          32
+        ]
+      },
+      "sparse1": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 5023,
+        "branches": 2511,
+        "updates": 5022,
+        "memoHits": 3341,
+        "pruned": 496,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 7000,
+        "scalarUpdates": 480,
+        "elapsedMs": 34,
+        "times": [
+          34,
+          34,
+          34
+        ]
+      },
+      "sparse3": {
+        "value": 0.23838068981103808,
+        "action": null,
+        "probe": 7,
+        "nodes": 5011,
+        "branches": 2505,
+        "updates": 5010,
+        "memoHits": 3329,
+        "pruned": 502,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 19600,
+        "scalarUpdates": 1344,
+        "elapsedMs": 38,
+        "times": [
+          38,
+          38,
+          38
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 4320,
+        "scalarUpdates": 864,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          8,
+          10
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 9,
+        "times": [
+          8,
+          10,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 30,
+        "times": [
+          28,
+          30,
+          32
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 34,
+        "times": [
+          34,
+          38,
+          34
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6047,
+        "branches": 3023,
+        "updates": 6046,
+        "memoHits": 4350,
+        "pruned": 9,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 28512,
+        "scalarUpdates": 1728,
+        "elapsedMs": 37,
+        "times": [
+          37,
+          43,
+          35
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1321,
+        "branches": 660,
+        "updates": 1320,
+        "memoHits": 764,
+        "pruned": 10,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 3816,
+        "scalarUpdates": 864,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          13,
+          8
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 10,
+        "times": [
+          9,
+          10,
+          10
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          11,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 31,
+        "times": [
+          38,
+          31,
+          31
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 6061,
+        "branches": 3030,
+        "updates": 6060,
+        "memoHits": 4364,
+        "pruned": 2,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 36,
+        "times": [
+          34,
+          36,
+          38
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 2,
+        "probe": null,
+        "nodes": 5423,
+        "branches": 2711,
+        "updates": 5422,
+        "memoHits": 3776,
+        "pruned": 53,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 24984,
+        "scalarUpdates": 1728,
+        "elapsedMs": 33,
+        "times": [
+          32,
+          33,
+          33
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 34,
+        "pairVisits": 4080,
+        "scalarUpdates": 816,
+        "elapsedMs": 12,
+        "times": [
+          12,
+          13,
+          10
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 11,
+        "pairVisits": 1320,
+        "scalarUpdates": 264,
+        "elapsedMs": 11,
+        "times": [
+          9,
+          11,
+          11
+        ]
+      },
+      "plain": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          11,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 37,
+        "times": [
+          37,
+          35,
+          37
+        ]
+      },
+      "sparse1": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 11,
+        "pairVisits": 8712,
+        "scalarUpdates": 528,
+        "elapsedMs": 37,
+        "times": [
+          37,
+          39,
+          37
+        ]
+      },
+      "sparse3": {
+        "value": 0.43,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 34,
+        "pairVisits": 26928,
+        "scalarUpdates": 1632,
+        "elapsedMs": 45,
+        "times": [
+          48,
+          45,
+          41
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 1193,
+        "branches": 596,
+        "updates": 1192,
+        "memoHits": 684,
+        "pruned": 86,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 2828,
+        "scalarUpdates": 672,
+        "elapsedMs": 10,
+        "times": [
+          11,
+          10,
+          9
+        ]
+      },
+      "sparse1": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 1197,
+        "branches": 598,
+        "updates": 1196,
+        "memoHits": 688,
+        "pruned": 84,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 1010,
+        "scalarUpdates": 240,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          9,
+          10
+        ]
+      },
+      "plain": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 1427,
+        "branches": 713,
+        "updates": 1426,
+        "memoHits": 850,
+        "pruned": 79,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          10,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 36031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 5141,
+        "branches": 2570,
+        "updates": 5140,
+        "memoHits": 3444,
+        "pruned": 462,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 34,
+        "times": [
+          34,
+          39,
+          32
+        ]
+      },
+      "sparse1": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 5071,
+        "branches": 2535,
+        "updates": 5070,
+        "memoHits": 3374,
+        "pruned": 497,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 7130,
+        "scalarUpdates": 480,
+        "elapsedMs": 35,
+        "times": [
+          35,
+          38,
+          35
+        ]
+      },
+      "sparse3": {
+        "value": 0.2431792803753272,
+        "action": 3,
+        "probe": null,
+        "nodes": 4363,
+        "branches": 2181,
+        "updates": 4362,
+        "memoHits": 2840,
+        "pruned": 466,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 16884,
+        "scalarUpdates": 1344,
+        "elapsedMs": 37,
+        "times": [
+          37,
+          37,
+          31
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 1295,
+        "branches": 647,
+        "updates": 1294,
+        "memoHits": 742,
+        "pruned": 23,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 3710,
+        "scalarUpdates": 840,
+        "elapsedMs": 8,
+        "times": [
+          8,
+          8,
+          9
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 8,
+        "times": [
+          9,
+          8,
+          8
+        ]
+      },
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          7,
+          10,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 31,
+        "times": [
+          31,
+          33,
+          31
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 33,
+        "times": [
+          32,
+          33,
+          38
+        ]
+      },
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 5109,
+        "branches": 2554,
+        "updates": 5108,
+        "memoHits": 3484,
+        "pruned": 96,
+        "edgesConsidered": 276,
+        "edgesRetained": 35,
+        "pairVisits": 23450,
+        "scalarUpdates": 1680,
+        "elapsedMs": 33,
+        "times": [
+          33,
+          30,
+          38
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 723,
+        "branches": 361,
+        "updates": 722,
+        "memoHits": 304,
+        "pruned": 29,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 2808,
+        "scalarUpdates": 864,
+        "elapsedMs": 5,
+        "times": [
+          5,
+          6,
+          5
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 9,
+        "times": [
+          8,
+          10,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 30,
+        "times": [
+          33,
+          30,
+          30
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 35,
+        "times": [
+          35,
+          36,
+          35
+        ]
+      },
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 2,
+        "probe": null,
+        "nodes": 3147,
+        "branches": 1573,
+        "updates": 3146,
+        "memoHits": 1898,
+        "pruned": 120,
+        "edgesConsidered": 276,
+        "edgesRetained": 36,
+        "pairVisits": 15768,
+        "scalarUpdates": 1728,
+        "elapsedMs": 22,
+        "times": [
+          24,
+          22,
+          21
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 34,
+        "pairVisits": 4080,
+        "scalarUpdates": 816,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          9,
+          11
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 1440,
+        "scalarUpdates": 288,
+        "elapsedMs": 11,
+        "times": [
+          11,
+          11,
+          9
+        ]
+      },
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 8,
+        "times": [
+          8,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 33,
+        "times": [
+          32,
+          37,
+          33
+        ]
+      },
+      "sparse1": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 12,
+        "pairVisits": 9504,
+        "scalarUpdates": 576,
+        "elapsedMs": 36,
+        "times": [
+          36,
+          34,
+          38
+        ]
+      },
+      "sparse3": {
+        "value": 0.43000000000000005,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 276,
+        "edgesRetained": 34,
+        "pairVisits": 26928,
+        "scalarUpdates": 1632,
+        "elapsedMs": 37,
+        "times": [
+          37,
+          43,
+          37
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 1011,
+        "branches": 505,
+        "updates": 1010,
+        "memoHits": 518,
+        "pruned": 153,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 2548,
+        "scalarUpdates": 672,
+        "elapsedMs": 8,
+        "times": [
+          9,
+          8,
+          7
+        ]
+      },
+      "sparse1": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 1021,
+        "branches": 510,
+        "updates": 1020,
+        "memoHits": 526,
+        "pruned": 154,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 910,
+        "scalarUpdates": 240,
+        "elapsedMs": 8,
+        "times": [
+          8,
+          9,
+          8
+        ]
+      },
+      "plain": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 1231,
+        "branches": 615,
+        "updates": 1230,
+        "memoHits": 667,
+        "pruned": 171,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 9,
+        "times": [
+          10,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "n": 24,
+      "seed": 46031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 4233,
+        "branches": 2116,
+        "updates": 4232,
+        "memoHits": 2617,
+        "pruned": 850,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 29,
+        "times": [
+          29,
+          32,
+          26
+        ]
+      },
+      "sparse1": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 3595,
+        "branches": 1797,
+        "updates": 3594,
+        "memoHits": 2149,
+        "pruned": 722,
+        "edgesConsidered": 276,
+        "edgesRetained": 10,
+        "pairVisits": 5200,
+        "scalarUpdates": 480,
+        "elapsedMs": 27,
+        "times": [
+          25,
+          27,
+          27
+        ]
+      },
+      "sparse3": {
+        "value": 0.2436170707394071,
+        "action": 3,
+        "probe": null,
+        "nodes": 3539,
+        "branches": 1769,
+        "updates": 3538,
+        "memoHits": 2104,
+        "pruned": 714,
+        "edgesConsidered": 276,
+        "edgesRetained": 28,
+        "pairVisits": 14504,
+        "scalarUpdates": 1344,
+        "elapsedMs": 27,
+        "times": [
+          27,
+          29,
+          27
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 8640,
+        "scalarUpdates": 1728,
+        "elapsedMs": 18,
+        "times": [
+          17,
+          18,
+          19
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 18,
+        "times": [
+          16,
+          18,
+          19
+        ]
+      },
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 13,
+        "times": [
+          12,
+          18,
+          13
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 52,
+        "times": [
+          50,
+          62,
+          52
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 58,
+        "times": [
+          56,
+          65,
+          58
+        ]
+      },
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 57024,
+        "scalarUpdates": 3456,
+        "elapsedMs": 64,
+        "times": [
+          67,
+          64,
+          63
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 649,
+        "branches": 324,
+        "updates": 648,
+        "memoHits": 248,
+        "pruned": 30,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 5616,
+        "scalarUpdates": 1728,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          10,
+          8
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 17,
+        "times": [
+          15,
+          17,
+          17
+        ]
+      },
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 16,
+        "times": [
+          16,
+          13,
+          18
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 51,
+        "times": [
+          50,
+          53,
+          51
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 57,
+        "times": [
+          56,
+          58,
+          57
+        ]
+      },
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 2,
+        "probe": null,
+        "nodes": 2111,
+        "branches": 1055,
+        "updates": 2110,
+        "memoHits": 1096,
+        "pruned": 129,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 25488,
+        "scalarUpdates": 3456,
+        "elapsedMs": 28,
+        "times": [
+          27,
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 8520,
+        "scalarUpdates": 1704,
+        "elapsedMs": 18,
+        "times": [
+          18,
+          18,
+          19
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 19,
+        "times": [
+          19,
+          19,
+          19
+        ]
+      },
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 16,
+        "times": [
+          16,
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 52,
+        "times": [
+          52,
+          59,
+          51
+        ]
+      },
+      "sparse1": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 64,
+        "times": [
+          61,
+          66,
+          64
+        ]
+      },
+      "sparse3": {
+        "value": 0.4300000000000001,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 56232,
+        "scalarUpdates": 3408,
+        "elapsedMs": 69,
+        "times": [
+          68,
+          69,
+          72
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 1317,
+        "branches": 658,
+        "updates": 1316,
+        "memoHits": 752,
+        "pruned": 128,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 5992,
+        "scalarUpdates": 1344,
+        "elapsedMs": 20,
+        "times": [
+          21,
+          19,
+          20
+        ]
+      },
+      "sparse1": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 1317,
+        "branches": 658,
+        "updates": 1316,
+        "memoHits": 752,
+        "pruned": 128,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 2033,
+        "scalarUpdates": 456,
+        "elapsedMs": 18,
+        "times": [
+          17,
+          18,
+          19
+        ]
+      },
+      "plain": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 1321,
+        "branches": 660,
+        "updates": 1320,
+        "memoHits": 756,
+        "pruned": 126,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          17,
+          16
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 26031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 4751,
+        "branches": 2375,
+        "updates": 4750,
+        "memoHits": 3110,
+        "pruned": 596,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 54,
+        "times": [
+          54,
+          53,
+          54
+        ]
+      },
+      "sparse1": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 4689,
+        "branches": 2344,
+        "updates": 4688,
+        "memoHits": 3048,
+        "pruned": 627,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 12540,
+        "scalarUpdates": 912,
+        "elapsedMs": 59,
+        "times": [
+          56,
+          59,
+          66
+        ]
+      },
+      "sparse3": {
+        "value": 0.24236958047866347,
+        "action": null,
+        "probe": 5,
+        "nodes": 4683,
+        "branches": 2341,
+        "updates": 4682,
+        "memoHits": 3042,
+        "pruned": 630,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 36960,
+        "scalarUpdates": 2688,
+        "elapsedMs": 64,
+        "times": [
+          64,
+          64,
+          69
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 8520,
+        "scalarUpdates": 1704,
+        "elapsedMs": 18,
+        "times": [
+          18,
+          17,
+          21
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          15,
+          17
+        ]
+      },
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 14,
+        "times": [
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 52,
+        "times": [
+          52,
+          48,
+          56
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 61,
+        "times": [
+          61,
+          56,
+          67
+        ]
+      },
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 56232,
+        "scalarUpdates": 3408,
+        "elapsedMs": 63,
+        "times": [
+          66,
+          63,
+          63
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1415,
+        "branches": 707,
+        "updates": 1414,
+        "memoHits": 850,
+        "pruned": 11,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 7632,
+        "scalarUpdates": 1728,
+        "elapsedMs": 15,
+        "times": [
+          14,
+          15,
+          16
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          16,
+          17
+        ]
+      },
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 12,
+        "times": [
+          12,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 53,
+        "times": [
+          53,
+          53,
+          52
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 56,
+        "times": [
+          59,
+          56,
+          55
+        ]
+      },
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 2,
+        "probe": null,
+        "nodes": 5605,
+        "branches": 2802,
+        "updates": 5604,
+        "memoHits": 3938,
+        "pruned": 66,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 51696,
+        "scalarUpdates": 3456,
+        "elapsedMs": 58,
+        "times": [
+          58,
+          60,
+          58
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 8640,
+        "scalarUpdates": 1728,
+        "elapsedMs": 20,
+        "times": [
+          20,
+          18,
+          20
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 23,
+        "pairVisits": 2760,
+        "scalarUpdates": 552,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          19,
+          17
+        ]
+      },
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 14,
+        "times": [
+          17,
+          14,
+          13
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 53,
+        "times": [
+          53,
+          53,
+          53
+        ]
+      },
+      "sparse1": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 23,
+        "pairVisits": 18216,
+        "scalarUpdates": 1104,
+        "elapsedMs": 58,
+        "times": [
+          58,
+          57,
+          61
+        ]
+      },
+      "sparse3": {
+        "value": 0.4299999999999999,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 57024,
+        "scalarUpdates": 3456,
+        "elapsedMs": 66,
+        "times": [
+          65,
+          66,
+          68
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 1253,
+        "branches": 626,
+        "updates": 1252,
+        "memoHits": 683,
+        "pruned": 154,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 6048,
+        "scalarUpdates": 1344,
+        "elapsedMs": 19,
+        "times": [
+          19,
+          19,
+          17
+        ]
+      },
+      "sparse1": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 1253,
+        "branches": 626,
+        "updates": 1252,
+        "memoHits": 683,
+        "pruned": 154,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 2052,
+        "scalarUpdates": 456,
+        "elapsedMs": 18,
+        "times": [
+          17,
+          19,
+          18
+        ]
+      },
+      "plain": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 1283,
+        "branches": 641,
+        "updates": 1282,
+        "memoHits": 709,
+        "pruned": 151,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          17,
+          16
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 36031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 4509,
+        "branches": 2254,
+        "updates": 4508,
+        "memoHits": 2838,
+        "pruned": 763,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 54,
+        "times": [
+          54,
+          55,
+          52
+        ]
+      },
+      "sparse1": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 4293,
+        "branches": 2146,
+        "updates": 4292,
+        "memoHits": 2652,
+        "pruned": 784,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 12122,
+        "scalarUpdates": 912,
+        "elapsedMs": 54,
+        "times": [
+          53,
+          54,
+          56
+        ]
+      },
+      "sparse3": {
+        "value": 0.2485217428972309,
+        "action": 3,
+        "probe": null,
+        "nodes": 4259,
+        "branches": 2129,
+        "updates": 4258,
+        "memoHits": 2626,
+        "pruned": 776,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 35728,
+        "scalarUpdates": 2688,
+        "elapsedMs": 62,
+        "times": [
+          62,
+          65,
+          61
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "weak",
+      "h": 3,
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 1571,
+        "branches": 785,
+        "updates": 1570,
+        "memoHits": 994,
+        "pruned": 7,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 8520,
+        "scalarUpdates": 1704,
+        "elapsedMs": 18,
+        "times": [
+          18,
+          17,
+          19
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 15,
+        "times": [
+          15,
+          15,
+          20
+        ]
+      },
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 14,
+        "times": [
+          14,
+          14,
+          13
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "weak",
+      "h": 4,
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 55,
+        "times": [
+          57,
+          55,
+          50
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 59,
+        "times": [
+          59,
+          54,
+          60
+        ]
+      },
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 5985,
+        "branches": 2992,
+        "updates": 5984,
+        "memoHits": 4288,
+        "pruned": 40,
+        "edgesConsidered": 1128,
+        "edgesRetained": 71,
+        "pairVisits": 56232,
+        "scalarUpdates": 3408,
+        "elapsedMs": 62,
+        "times": [
+          68,
+          62,
+          62
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "overlap",
+      "h": 3,
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 227,
+        "branches": 113,
+        "updates": 226,
+        "memoHits": 44,
+        "pruned": 33,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 3600,
+        "scalarUpdates": 1728,
+        "elapsedMs": 5,
+        "times": [
+          4,
+          5,
+          5
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 1583,
+        "branches": 791,
+        "updates": 1582,
+        "memoHits": 1006,
+        "pruned": 1,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 17,
+        "times": [
+          17,
+          16,
+          19
+        ]
+      },
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 15,
+        "times": [
+          13,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "overlap",
+      "h": 4,
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 56,
+        "times": [
+          51,
+          59,
+          56
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 6045,
+        "branches": 3022,
+        "updates": 6044,
+        "memoHits": 4348,
+        "pruned": 10,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 79,
+        "times": [
+          79,
+          82,
+          57
+        ]
+      },
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 2,
+        "probe": null,
+        "nodes": 637,
+        "branches": 318,
+        "updates": 636,
+        "memoHits": 250,
+        "pruned": 88,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 10512,
+        "scalarUpdates": 3456,
+        "elapsedMs": 16,
+        "times": [
+          16,
+          16,
+          11
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "separable",
+      "h": 3,
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 8640,
+        "scalarUpdates": 1728,
+        "elapsedMs": 20,
+        "times": [
+          19,
+          20,
+          20
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 2880,
+        "scalarUpdates": 576,
+        "elapsedMs": 18,
+        "times": [
+          18,
+          19,
+          18
+        ]
+      },
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 1585,
+        "branches": 792,
+        "updates": 1584,
+        "memoHits": 1008,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 16,
+        "times": [
+          16,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "separable",
+      "h": 4,
+      "plain": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 53,
+        "times": [
+          54,
+          53,
+          53
+        ]
+      },
+      "sparse1": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 24,
+        "pairVisits": 19008,
+        "scalarUpdates": 1152,
+        "elapsedMs": 58,
+        "times": [
+          58,
+          60,
+          57
+        ]
+      },
+      "sparse3": {
+        "value": 0.42999999999999994,
+        "action": 3,
+        "probe": null,
+        "nodes": 6065,
+        "branches": 3032,
+        "updates": 6064,
+        "memoHits": 4368,
+        "pruned": 0,
+        "edgesConsidered": 1128,
+        "edgesRetained": 72,
+        "pairVisits": 57024,
+        "scalarUpdates": 3456,
+        "elapsedMs": 66,
+        "times": [
+          66,
+          66,
+          70
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "grip",
+      "h": 3,
+      "sparse3": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 1135,
+        "branches": 567,
+        "updates": 1134,
+        "memoHits": 604,
+        "pruned": 183,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 5656,
+        "scalarUpdates": 1344,
+        "elapsedMs": 17,
+        "times": [
+          19,
+          17,
+          17
+        ]
+      },
+      "sparse1": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 1135,
+        "branches": 567,
+        "updates": 1134,
+        "memoHits": 604,
+        "pruned": 183,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 1919,
+        "scalarUpdates": 456,
+        "elapsedMs": 16,
+        "times": [
+          16,
+          16,
+          17
+        ]
+      },
+      "plain": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 1161,
+        "branches": 580,
+        "updates": 1160,
+        "memoHits": 626,
+        "pruned": 182,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 14,
+        "times": [
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "n": 48,
+      "seed": 46031,
+      "family": "grip",
+      "h": 4,
+      "plain": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 4003,
+        "branches": 2001,
+        "updates": 4002,
+        "memoHits": 2472,
+        "pruned": 816,
+        "edgesConsidered": 0,
+        "edgesRetained": 0,
+        "pairVisits": 0,
+        "scalarUpdates": 0,
+        "elapsedMs": 44,
+        "times": [
+          47,
+          44,
+          44
+        ]
+      },
+      "sparse1": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 3821,
+        "branches": 1910,
+        "updates": 3820,
+        "memoHits": 2318,
+        "pruned": 820,
+        "edgesConsidered": 1128,
+        "edgesRetained": 19,
+        "pairVisits": 10944,
+        "scalarUpdates": 912,
+        "elapsedMs": 49,
+        "times": [
+          50,
+          49,
+          47
+        ]
+      },
+      "sparse3": {
+        "value": 0.24604839446532287,
+        "action": null,
+        "probe": 7,
+        "nodes": 3813,
+        "branches": 1906,
+        "updates": 3812,
+        "memoHits": 2310,
+        "pruned": 824,
+        "edgesConsidered": 1128,
+        "edgesRetained": 56,
+        "pairVisits": 32256,
+        "scalarUpdates": 2688,
+        "elapsedMs": 53,
+        "times": [
+          54,
+          53,
+          50
+        ]
+      }
+    }
+  ]
+}

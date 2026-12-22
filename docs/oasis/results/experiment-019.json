@@ -1,0 +1,7092 @@
+{
+  "execution": "connector JS runtime; CI verification separate",
+  "n": 6,
+  "accuracy": 0.97,
+  "probeCost": 0.015,
+  "abstain": 0.48,
+  "cases": 120,
+  "summary": {
+    "minority-reachable/1": {
+      "cases": 8,
+      "fullLoss": 3.84,
+      "unionLoss": 3.84,
+      "mapLoss": 3.84,
+      "fullNodes": 104,
+      "unionNodes": 8,
+      "mapNodes": 8,
+      "fullEvaluated": 48,
+      "unionEvaluated": 0,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 80,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "minority-reachable/2": {
+      "cases": 8,
+      "fullLoss": 2.6848639999999913,
+      "unionLoss": 2.6848639999999913,
+      "mapLoss": 3.84,
+      "fullNodes": 1064,
+      "unionNodes": 104,
+      "mapNodes": 8,
+      "fullEvaluated": 528,
+      "unionEvaluated": 48,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 688,
+      "mapRegret": 1.1551360000000086,
+      "unionSelected": 8,
+      "mapSelected": 0
+    },
+    "minority-reachable/3": {
+      "cases": 8,
+      "fullLoss": 2.6848639999999913,
+      "unionLoss": 2.6848639999999913,
+      "mapLoss": 3.84,
+      "fullNodes": 8744,
+      "unionNodes": 2216,
+      "mapNodes": 8,
+      "fullEvaluated": 4368,
+      "unionEvaluated": 1104,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 5080,
+      "mapRegret": 1.1551360000000086,
+      "unionSelected": 8,
+      "mapSelected": 0
+    },
+    "both-unreachable/1": {
+      "cases": 8,
+      "fullLoss": 3.84,
+      "unionLoss": 3.84,
+      "mapLoss": 3.84,
+      "fullNodes": 104,
+      "unionNodes": 8,
+      "mapNodes": 8,
+      "fullEvaluated": 48,
+      "unionEvaluated": 0,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 80,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "both-unreachable/2": {
+      "cases": 8,
+      "fullLoss": 3.84,
+      "unionLoss": 3.84,
+      "mapLoss": 3.84,
+      "fullNodes": 1064,
+      "unionNodes": 8,
+      "mapNodes": 8,
+      "fullEvaluated": 528,
+      "unionEvaluated": 0,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 480,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "both-unreachable/3": {
+      "cases": 8,
+      "fullLoss": 3.84,
+      "unionLoss": 3.84,
+      "mapLoss": 3.84,
+      "fullNodes": 8744,
+      "unionNodes": 8,
+      "mapNodes": 8,
+      "fullEvaluated": 4368,
+      "unionEvaluated": 0,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 640,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "both-reachable/1": {
+      "cases": 8,
+      "fullLoss": 3.84,
+      "unionLoss": 3.84,
+      "mapLoss": 3.84,
+      "fullNodes": 104,
+      "unionNodes": 8,
+      "mapNodes": 8,
+      "fullEvaluated": 48,
+      "unionEvaluated": 0,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 80,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "both-reachable/2": {
+      "cases": 8,
+      "fullLoss": 0.7055999999999938,
+      "unionLoss": 0.7055999999999938,
+      "mapLoss": 0.7055999999999938,
+      "fullNodes": 1064,
+      "unionNodes": 104,
+      "mapNodes": 424,
+      "fullEvaluated": 528,
+      "unionEvaluated": 48,
+      "mapEvaluated": 208,
+      "unionReachabilityOps": 360,
+      "mapRegret": 0,
+      "unionSelected": 8,
+      "mapSelected": 8
+    },
+    "both-reachable/3": {
+      "cases": 8,
+      "fullLoss": 0.7055999999999938,
+      "unionLoss": 0.7055999999999938,
+      "mapLoss": 0.7055999999999938,
+      "fullNodes": 8744,
+      "unionNodes": 2216,
+      "mapNodes": 5672,
+      "fullEvaluated": 4368,
+      "unionEvaluated": 1104,
+      "mapEvaluated": 2832,
+      "unionReachabilityOps": 2664,
+      "mapRegret": 0,
+      "unionSelected": 8,
+      "mapSelected": 8
+    },
+    "model-diagnostic/1": {
+      "cases": 8,
+      "fullLoss": 2.622230697189234,
+      "unionLoss": 2.622230697189234,
+      "mapLoss": 2.622230697189234,
+      "fullNodes": 88,
+      "unionNodes": 88,
+      "mapNodes": 18,
+      "fullEvaluated": 40,
+      "unionEvaluated": 40,
+      "mapEvaluated": 5,
+      "unionReachabilityOps": 40,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "model-diagnostic/2": {
+      "cases": 8,
+      "fullLoss": 2.622230697189234,
+      "unionLoss": 2.622230697189234,
+      "mapLoss": 2.622230697189234,
+      "fullNodes": 728,
+      "unionNodes": 728,
+      "mapNodes": 98,
+      "fullEvaluated": 360,
+      "unionEvaluated": 360,
+      "mapEvaluated": 45,
+      "unionReachabilityOps": 576,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "model-diagnostic/3": {
+      "cases": 8,
+      "fullLoss": 2.622230697189234,
+      "unionLoss": 2.622230697189234,
+      "mapLoss": 2.622230697189234,
+      "fullNodes": 4568,
+      "unionNodes": 4568,
+      "mapNodes": 578,
+      "fullEvaluated": 2280,
+      "unionEvaluated": 2280,
+      "mapEvaluated": 285,
+      "unionReachabilityOps": 2576,
+      "mapRegret": 0,
+      "unionSelected": 0,
+      "mapSelected": 0
+    },
+    "random/1": {
+      "cases": 8,
+      "fullLoss": 3.6806079999999985,
+      "unionLoss": 3.6806079999999985,
+      "mapLoss": 3.84,
+      "fullNodes": 104,
+      "unionNodes": 10,
+      "mapNodes": 8,
+      "fullEvaluated": 48,
+      "unionEvaluated": 1,
+      "mapEvaluated": 0,
+      "unionReachabilityOps": 93,
+      "mapRegret": 0.15939200000000137,
+      "unionSelected": 1,
+      "mapSelected": 0
+    },
+    "random/2": {
+      "cases": 8,
+      "fullLoss": 2.6614049599999943,
+      "unionLoss": 2.6614049599999943,
+      "mapLoss": 3.097917439999997,
+      "fullNodes": 1064,
+      "unionNodes": 128,
+      "mapNodes": 164,
+      "fullEvaluated": 528,
+      "unionEvaluated": 60,
+      "mapEvaluated": 78,
+      "unionReachabilityOps": 793,
+      "mapRegret": 0.4365124800000034,
+      "unionSelected": 6,
+      "mapSelected": 3
+    },
+    "random/3": {
+      "cases": 8,
+      "fullLoss": 2.3870766687999927,
+      "unionLoss": 2.3870766687999927,
+      "mapLoss": 2.9303539199999964,
+      "fullNodes": 8744,
+      "unionNodes": 2592,
+      "mapNodes": 2460,
+      "fullEvaluated": 4368,
+      "unionEvaluated": 1292,
+      "mapEvaluated": 1226,
+      "unionReachabilityOps": 7197,
+      "mapRegret": 0.5432772512000041,
+      "unionSelected": 8,
+      "mapSelected": 4
+    }
+  },
+  "rows": [
+    {
+      "seed": 19019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.3356079999999988,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.3356079999999988,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.3356079999999988,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.3356079999999988,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          29,
+          41,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 60,
+      "maps": [
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 60,
+      "maps": [
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 60,
+      "maps": [
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          27,
+          39,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999935,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          60,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.1290302147336417,
+      "full": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          60,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.1290302147336417,
+      "full": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 60,
+      "maps": [
+        [
+          29,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ],
+        [
+          60,
+          29,
+          32,
+          52,
+          9,
+          36,
+          4
+        ]
+      ],
+      "initialModelWeight": 0.1290302147336417,
+      "full": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.09064420092481161,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "random",
+      "h": 1,
+      "task": 60,
+      "maps": [
+        [
+          6,
+          3,
+          20,
+          28,
+          35,
+          48,
+          21
+        ],
+        [
+          63,
+          58,
+          12,
+          35,
+          57,
+          38,
+          55
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "random",
+      "h": 2,
+      "task": 60,
+      "maps": [
+        [
+          6,
+          3,
+          20,
+          28,
+          35,
+          48,
+          21
+        ],
+        [
+          63,
+          58,
+          12,
+          35,
+          57,
+          38,
+          55
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 84,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 42,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 19019,
+      "family": "random",
+      "h": 3,
+      "task": 60,
+      "maps": [
+        [
+          6,
+          3,
+          20,
+          28,
+          35,
+          48,
+          21
+        ],
+        [
+          63,
+          58,
+          12,
+          35,
+          57,
+          38,
+          55
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.3124364799999994,
+        "action": 1,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.3124364799999994,
+        "action": 1,
+        "nodes": 211,
+        "evaluated": 105,
+        "pruned": 175,
+        "unreachableNodes": 0,
+        "reachabilityOps": 1006,
+        "posteriorUpdates": 210
+      },
+      "map": {
+        "loss": 0.3124364799999994,
+        "action": 1,
+        "nodes": 265,
+        "evaluated": 132,
+        "pruned": 0,
+        "unreachableNodes": 42,
+        "reachabilityOps": 481,
+        "posteriorUpdates": 264
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          31,
+          2,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 20,
+      "maps": [
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 20,
+      "maps": [
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 20,
+      "maps": [
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          23,
+          3,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          20,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          20,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 20,
+      "maps": [
+        [
+          31,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ],
+        [
+          20,
+          31,
+          5,
+          29,
+          7,
+          35,
+          38
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "random",
+      "h": 1,
+      "task": 20,
+      "maps": [
+        [
+          22,
+          23,
+          10,
+          56,
+          42,
+          5,
+          11
+        ],
+        [
+          55,
+          54,
+          18,
+          8,
+          32,
+          47,
+          46
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "random",
+      "h": 2,
+      "task": 20,
+      "maps": [
+        [
+          22,
+          23,
+          10,
+          56,
+          42,
+          5,
+          11
+        ],
+        [
+          55,
+          54,
+          18,
+          8,
+          32,
+          47,
+          46
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 84,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 42,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 29019,
+      "family": "random",
+      "h": 3,
+      "task": 20,
+      "maps": [
+        [
+          22,
+          23,
+          10,
+          56,
+          42,
+          5,
+          11
+        ],
+        [
+          55,
+          54,
+          18,
+          8,
+          32,
+          47,
+          46
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.37323522879999926,
+        "action": 2,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.37323522879999926,
+        "action": 2,
+        "nodes": 79,
+        "evaluated": 39,
+        "pruned": 93,
+        "unreachableNodes": 0,
+        "reachabilityOps": 1040,
+        "posteriorUpdates": 78
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 96,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          58,
+          18,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 54,
+      "maps": [
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 54,
+      "maps": [
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 54,
+      "maps": [
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          13,
+          59,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.0881999999999992,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          54,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          54,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 54,
+      "maps": [
+        [
+          58,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ],
+        [
+          54,
+          58,
+          50,
+          40,
+          32,
+          25,
+          43
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375205933,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "random",
+      "h": 1,
+      "task": 54,
+      "maps": [
+        [
+          37,
+          44,
+          1,
+          21,
+          49,
+          25,
+          63
+        ],
+        [
+          46,
+          51,
+          23,
+          44,
+          8,
+          56,
+          37
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "random",
+      "h": 2,
+      "task": 54,
+      "maps": [
+        [
+          37,
+          44,
+          1,
+          21,
+          49,
+          25,
+          63
+        ],
+        [
+          46,
+          51,
+          23,
+          44,
+          8,
+          56,
+          37
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 53,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 52,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 39019,
+      "family": "random",
+      "h": 3,
+      "task": 54,
+      "maps": [
+        [
+          37,
+          44,
+          1,
+          21,
+          49,
+          25,
+          63
+        ],
+        [
+          46,
+          51,
+          23,
+          44,
+          8,
+          56,
+          37
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 350,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.29743647999999906,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 300,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          15,
+          40,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 16,
+      "maps": [
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 16,
+      "maps": [
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 16,
+      "maps": [
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          5,
+          21,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999928,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          16,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          16,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 16,
+      "maps": [
+        [
+          15,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ],
+        [
+          16,
+          15,
+          54,
+          39,
+          30,
+          25,
+          47
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "random",
+      "h": 1,
+      "task": 16,
+      "maps": [
+        [
+          52,
+          2,
+          55,
+          49,
+          56,
+          45,
+          53
+        ],
+        [
+          38,
+          48,
+          29,
+          17,
+          46,
+          3,
+          28
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 11,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "random",
+      "h": 2,
+      "task": 16,
+      "maps": [
+        [
+          52,
+          2,
+          55,
+          49,
+          56,
+          45,
+          53
+        ],
+        [
+          38,
+          48,
+          29,
+          17,
+          46,
+          3,
+          28
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.3472715199999989,
+        "action": 2,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.3472715199999989,
+        "action": 2,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 130,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 49019,
+      "family": "random",
+      "h": 3,
+      "task": 16,
+      "maps": [
+        [
+          52,
+          2,
+          55,
+          49,
+          56,
+          45,
+          53
+        ],
+        [
+          38,
+          48,
+          29,
+          17,
+          46,
+          3,
+          28
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.3472715199999989,
+        "action": 2,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.3472715199999989,
+        "action": 2,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 1404,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          18,
+          27,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 5,
+      "maps": [
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 5,
+      "maps": [
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 5,
+      "maps": [
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          42,
+          47,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999914,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          5,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          5,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 5,
+      "maps": [
+        [
+          18,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ],
+        [
+          5,
+          18,
+          59,
+          9,
+          32,
+          33,
+          26
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375206094,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "random",
+      "h": 1,
+      "task": 5,
+      "maps": [
+        [
+          4,
+          23,
+          46,
+          14,
+          63,
+          2,
+          42
+        ],
+        [
+          29,
+          45,
+          35,
+          53,
+          22,
+          12,
+          19
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 3,
+        "evaluated": 1,
+        "pruned": 5,
+        "unreachableNodes": 0,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 2
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "random",
+      "h": 2,
+      "task": 5,
+      "maps": [
+        [
+          4,
+          23,
+          46,
+          14,
+          63,
+          2,
+          42
+        ],
+        [
+          29,
+          45,
+          35,
+          53,
+          22,
+          12,
+          19
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 61,
+        "evaluated": 30,
+        "pruned": 36,
+        "unreachableNodes": 0,
+        "reachabilityOps": 146,
+        "posteriorUpdates": 60
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 59019,
+      "family": "random",
+      "h": 3,
+      "task": 5,
+      "maps": [
+        [
+          4,
+          23,
+          46,
+          14,
+          63,
+          2,
+          42
+        ],
+        [
+          29,
+          45,
+          35,
+          53,
+          22,
+          12,
+          19
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.3206079999999986,
+        "action": 4,
+        "nodes": 805,
+        "evaluated": 402,
+        "pruned": 144,
+        "unreachableNodes": 0,
+        "reachabilityOps": 1006,
+        "posteriorUpdates": 804
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 65,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          9,
+          10,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 14,
+      "maps": [
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 14,
+      "maps": [
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 14,
+      "maps": [
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          1,
+          15,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999925,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          14,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          14,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 14,
+      "maps": [
+        [
+          9,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ],
+        [
+          14,
+          9,
+          28,
+          3,
+          22,
+          41,
+          53
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375205956,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "random",
+      "h": 1,
+      "task": 14,
+      "maps": [
+        [
+          19,
+          44,
+          37,
+          41,
+          7,
+          22,
+          32
+        ],
+        [
+          21,
+          42,
+          41,
+          25,
+          60,
+          22,
+          11
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999989,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "random",
+      "h": 2,
+      "task": 14,
+      "maps": [
+        [
+          19,
+          44,
+          37,
+          41,
+          7,
+          22,
+          32
+        ],
+        [
+          21,
+          42,
+          41,
+          25,
+          60,
+          22,
+          11
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999989,
+      "full": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 81,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 73,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 69019,
+      "family": "random",
+      "h": 3,
+      "task": 14,
+      "maps": [
+        [
+          19,
+          44,
+          37,
+          41,
+          7,
+          22,
+          32
+        ],
+        [
+          21,
+          42,
+          41,
+          25,
+          60,
+          22,
+          11
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999989,
+      "full": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 333,
+        "evaluated": 166,
+        "pruned": 220,
+        "unreachableNodes": 0,
+        "reachabilityOps": 526,
+        "posteriorUpdates": 332
+      },
+      "map": {
+        "loss": 0.2974364799999991,
+        "action": 3,
+        "nodes": 773,
+        "evaluated": 386,
+        "pruned": 0,
+        "unreachableNodes": 40,
+        "reachabilityOps": 387,
+        "posteriorUpdates": 772
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.33560799999999885,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          27,
+          63,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 49,
+      "maps": [
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 49,
+      "maps": [
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 49,
+      "maps": [
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          8,
+          57,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999929,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          49,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          49,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 49,
+      "maps": [
+        [
+          27,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ],
+        [
+          49,
+          27,
+          39,
+          36,
+          24,
+          32,
+          7
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618313,
+      "full": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375205967,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "random",
+      "h": 1,
+      "task": 49,
+      "maps": [
+        [
+          34,
+          1,
+          28,
+          6,
+          13,
+          42,
+          21
+        ],
+        [
+          12,
+          39,
+          47,
+          61,
+          36,
+          31,
+          2
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "random",
+      "h": 2,
+      "task": 49,
+      "maps": [
+        [
+          34,
+          1,
+          28,
+          6,
+          13,
+          42,
+          21
+        ],
+        [
+          12,
+          39,
+          47,
+          61,
+          36,
+          31,
+          2
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 62,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 58,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 79019,
+      "family": "random",
+      "h": 3,
+      "task": 49,
+      "maps": [
+        [
+          34,
+          1,
+          28,
+          6,
+          13,
+          42,
+          21
+        ],
+        [
+          12,
+          39,
+          47,
+          61,
+          36,
+          31,
+          2
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 460,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.1030444799999992,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 358,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "minority-reachable",
+      "h": 1,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "minority-reachable",
+      "h": 2,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.3356079999999989,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.3356079999999989,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 86,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "minority-reachable",
+      "h": 3,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.3356079999999989,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.3356079999999989,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 635,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-unreachable",
+      "h": 1,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-unreachable",
+      "h": 2,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 60,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-unreachable",
+      "h": 3,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          57,
+          54,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999988,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 80,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-reachable",
+      "h": 1,
+      "task": 41,
+      "maps": [
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 10,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-reachable",
+      "h": 2,
+      "task": 41,
+      "maps": [
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 45,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 53,
+        "evaluated": 26,
+        "pruned": 0,
+        "unreachableNodes": 8,
+        "reachabilityOps": 43,
+        "posteriorUpdates": 52
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "both-reachable",
+      "h": 3,
+      "task": 41,
+      "maps": [
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          44,
+          5,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 277,
+        "evaluated": 138,
+        "pruned": 216,
+        "unreachableNodes": 0,
+        "reachabilityOps": 333,
+        "posteriorUpdates": 276
+      },
+      "map": {
+        "loss": 0.08819999999999911,
+        "action": 0,
+        "nodes": 709,
+        "evaluated": 354,
+        "pruned": 0,
+        "unreachableNodes": 48,
+        "reachabilityOps": 275,
+        "posteriorUpdates": 708
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "model-diagnostic",
+      "h": 1,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          41,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 10
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 11,
+        "evaluated": 5,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 10
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 5,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "model-diagnostic",
+      "h": 2,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          41,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 90
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 91,
+        "evaluated": 45,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 72,
+        "posteriorUpdates": 90
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 30,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "model-diagnostic",
+      "h": 3,
+      "task": 41,
+      "maps": [
+        [
+          57,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ],
+        [
+          41,
+          57,
+          20,
+          15,
+          34,
+          32,
+          52
+        ]
+      ],
+      "initialModelWeight": 0.7056493909618312,
+      "full": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 570
+      },
+      "union": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 571,
+        "evaluated": 285,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 322,
+        "posteriorUpdates": 570
+      },
+      "map": {
+        "loss": 0.36165521375206067,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 40,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "random",
+      "h": 1,
+      "task": 41,
+      "maps": [
+        [
+          49,
+          22,
+          19,
+          34,
+          20,
+          62,
+          10
+        ],
+        [
+          4,
+          35,
+          53,
+          34,
+          11,
+          40,
+          56
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 12
+      },
+      "union": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 12,
+        "posteriorUpdates": 0
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 6,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "random",
+      "h": 2,
+      "task": 41,
+      "maps": [
+        [
+          49,
+          22,
+          19,
+          34,
+          20,
+          62,
+          10
+        ],
+        [
+          4,
+          35,
+          53,
+          34,
+          11,
+          40,
+          56
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 3,
+        "nodes": 133,
+        "evaluated": 66,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 132
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 3,
+        "nodes": 13,
+        "evaluated": 6,
+        "pruned": 20,
+        "unreachableNodes": 0,
+        "reachabilityOps": 153,
+        "posteriorUpdates": 12
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 42,
+        "posteriorUpdates": 0
+      }
+    },
+    {
+      "seed": 89019,
+      "family": "random",
+      "h": 3,
+      "task": 41,
+      "maps": [
+        [
+          49,
+          22,
+          19,
+          34,
+          20,
+          62,
+          10
+        ],
+        [
+          4,
+          35,
+          53,
+          34,
+          11,
+          40,
+          56
+        ]
+      ],
+      "initialModelWeight": 0.5599999999999992,
+      "full": {
+        "loss": 0.335607999999999,
+        "action": 3,
+        "nodes": 1093,
+        "evaluated": 546,
+        "pruned": 0,
+        "unreachableNodes": 0,
+        "reachabilityOps": 0,
+        "posteriorUpdates": 1092
+      },
+      "union": {
+        "loss": 0.335607999999999,
+        "action": 3,
+        "nodes": 333,
+        "evaluated": 166,
+        "pruned": 220,
+        "unreachableNodes": 0,
+        "reachabilityOps": 1405,
+        "posteriorUpdates": 332
+      },
+      "map": {
+        "loss": 0.48,
+        "action": null,
+        "nodes": 1,
+        "evaluated": 0,
+        "pruned": 0,
+        "unreachableNodes": 1,
+        "reachabilityOps": 84,
+        "posteriorUpdates": 0
+      }
+    }
+  ]
+}

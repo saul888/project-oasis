@@ -1,0 +1,31 @@
+name: OASIS sparse overlap
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/sparse-overlap-bound.mjs
+      - scripts/oasis-sparse-overlap-check.mjs
+      - .github/workflows/oasis-sparse-overlap.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sparse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Compare sparse bound with optimized exact memoization
+        run: |
+          set -o pipefail
+          OASIS_SPARSE_OVERLAP_PATH="$RUNNER_TEMP/sparse.json" node scripts/oasis-sparse-overlap-check.mjs | tee "$RUNNER_TEMP/sparse.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sparse-overlap-evidence
+          path: |
+            ${{ runner.temp }}/sparse.json
+            ${{ runner.temp }}/sparse.txt
+          retention-days: 30

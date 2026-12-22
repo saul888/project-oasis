@@ -1,0 +1,640 @@
+{
+  "cases": 60,
+  "exact_range_checks": 219,
+  "diagnostic_reads": 159,
+  "fault_checks": 129,
+  "correct_certificates": 60,
+  "rows": [
+    {
+      "seed": 61100,
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "reads": 7,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61101,
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61102,
+      "n": 5,
+      "E": 1,
+      "B": 0,
+      "reads": 2,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61103,
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "reads": 7,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61104,
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61105,
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61106,
+      "n": 5,
+      "E": 2,
+      "B": 1,
+      "reads": 8,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61107,
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "reads": 1,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61108,
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "reads": 2,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61109,
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61110,
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61111,
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61112,
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "reads": 8,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61113,
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61114,
+      "n": 5,
+      "E": 1,
+      "B": 1,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61115,
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "reads": 9,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61116,
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61117,
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "reads": 6,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61118,
+      "n": 5,
+      "E": 2,
+      "B": 2,
+      "reads": 2,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61119,
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61120,
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61121,
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "reads": 5,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61122,
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61123,
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "reads": 3,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61124,
+      "n": 3,
+      "E": 2,
+      "B": 1,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61125,
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61126,
+      "n": 5,
+      "E": 1,
+      "B": 2,
+      "reads": 5,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61127,
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "reads": 4,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61128,
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61129,
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61130,
+      "n": 5,
+      "E": 2,
+      "B": 0,
+      "reads": 2,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61131,
+      "n": 6,
+      "E": 0,
+      "B": 1,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61132,
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61133,
+      "n": 4,
+      "E": 2,
+      "B": 1,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61134,
+      "n": 5,
+      "E": 0,
+      "B": 2,
+      "reads": 2,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61135,
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "reads": 1,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61136,
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "reads": 8,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61137,
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61138,
+      "n": 5,
+      "E": 1,
+      "B": 0,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61139,
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61140,
+      "n": 3,
+      "E": 0,
+      "B": 1,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61141,
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61142,
+      "n": 5,
+      "E": 2,
+      "B": 1,
+      "reads": 9,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61143,
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61144,
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61145,
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "reads": 10,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61146,
+      "n": 5,
+      "E": 0,
+      "B": 0,
+      "reads": 3,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61147,
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61148,
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "reads": 6,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61149,
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61150,
+      "n": 5,
+      "E": 1,
+      "B": 1,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61151,
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "reads": 9,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61152,
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "reads": 3,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61153,
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "reads": 2,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61154,
+      "n": 5,
+      "E": 2,
+      "B": 2,
+      "reads": 9,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61155,
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "reads": 0,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61156,
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "reads": 0,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61157,
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "reads": 4,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    },
+    {
+      "seed": 61158,
+      "n": 5,
+      "E": 0,
+      "B": 1,
+      "reads": 1,
+      "answer": 1,
+      "truth": 1,
+      "actual_errors": 0
+    },
+    {
+      "seed": 61159,
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "reads": 4,
+      "answer": 0,
+      "truth": 0,
+      "actual_errors": 1
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "node": "v24.24.0",
+    "platform": "Linux x86_64"
+  },
+  "source_blob_shas": {
+    "experiments/external-pybullet/certificate_agent.mjs": "8fb2f416125147c057f1461547ce5eb831f1a835",
+    "experiments/external-pybullet/certificate_routing.py": "d2d59ffe39c2bc790b6f3bad975438d29342c030",
+    "experiments/external-pybullet/composition.py": "3cb670692f8751f8b83c3c5742f812cddc4663c3",
+    "experiments/external-pybullet/pilot.py": "d06400dfd19b05a6d4e748d50c2caeb6cfa66488",
+    "experiments/external-pybullet/revision.py": "1b02b2d15f5acd470df88d1c68592ad9af66facf",
+    "experiments/external-pybullet/task_certificate_agent.mjs": "e9821a9d136489a2a4a24e18d70535cad896ca1d",
+    "experiments/external-pybullet/task_certificate_cli_test.py": "a474244bcea2736319d9f50b1894010240f80375",
+    "experiments/external-pybullet/task_certificate_preflight.mjs": "cb95b698ac65e5afc3665e854d95c7bc1cb26913",
+    "experiments/external-pybullet/task_certificate_routing.py": "82bc1e66a3dbfe4c0ca9171731b2a046069d900c",
+    "experiments/external-pybullet/unified.py": "b0a5e21175e27d1fd31d4b2d190f94e05ca238e6",
+    "experiments/reality-engine/adaptive-oracle-selection.mjs": "23d6600c3cbb7174fef8fb1db4986bf9ad0ef9c7",
+    "experiments/reality-engine/compact-pair-bound.mjs": "2b44940411b582553768965f842ff04a7ec7d8dc",
+    "experiments/reality-engine/error-aware-acquisition.mjs": "137549c0d40177d52d9c3d9a4f3e72e802e1c8fd",
+    "experiments/reality-engine/extrema-regression-audit.mjs": "d728182c81c7a07dda70b383cefb3c2a89fabedf",
+    "experiments/reality-engine/extrema-task-marginals.mjs": "1d6172e1902daed3b50c3696c659e772515bd578",
+    "experiments/reality-engine/joint-change-certificates.mjs": "bca085e763c6202df5cbb8252ab61da9be3e10b1",
+    "experiments/reality-engine/task-conditioned-marginals.mjs": "03ba1294c2ba6273d1d012f799613c35087d49f6",
+    "experiments/reality-engine/task-session-robustness.mjs": "efe3aeec332210e55a12bc9b9c8840a99a742f46"
+  },
+  "scope": "JSON-lines process integration and exact endpoint oracle only; no PyBullet in this result",
+  "preflight": {
+    "pathsTested": 24,
+    "decisions": 94,
+    "checks": 404
+  }
+}

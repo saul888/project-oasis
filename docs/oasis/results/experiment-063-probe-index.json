@@ -1,0 +1,216 @@
+{
+  "seeds": [
+    63101,
+    63102,
+    63103,
+    63104,
+    63105,
+    63106,
+    63107,
+    63108,
+    63109,
+    63110,
+    63111,
+    63112
+  ],
+  "kind": "probe",
+  "audit": {
+    "poses": 132,
+    "transitions": 120,
+    "selected_images": {
+      "2": 76,
+      "4": 35,
+      "3": 21
+    },
+    "summary": {
+      "legacy-point": {
+        "visible": 108,
+        "images": 264,
+        "center_error": {
+          "n": 108,
+          "median_mm": 12.710195254146056,
+          "p95_mm": 15.58312306764775,
+          "max_mm": 19.030742152983112
+        },
+        "decisions": {
+          "false-move": 40,
+          "actual_large": 36,
+          "correct": 44,
+          "ambiguous": 36
+        },
+        "ordinary": {
+          "false-move": 40,
+          "correct": 44
+        },
+        "occlusion_stress": {
+          "ambiguous": 36
+        }
+      },
+      "two-point": {
+        "visible": 108,
+        "images": 264,
+        "center_error": {
+          "n": 108,
+          "median_mm": 5.169498501400723,
+          "p95_mm": 6.464068078539775,
+          "max_mm": 6.634421051436293
+        },
+        "decisions": {
+          "correct": 84,
+          "actual_large": 36,
+          "ambiguous": 36
+        },
+        "ordinary": {
+          "correct": 84
+        },
+        "occlusion_stress": {
+          "ambiguous": 36
+        }
+      },
+      "four-point": {
+        "visible": 132,
+        "images": 528,
+        "center_error": {
+          "n": 132,
+          "median_mm": 3.826331595437082,
+          "p95_mm": 5.701445099837571,
+          "max_mm": 6.423309171726691
+        },
+        "decisions": {
+          "correct": 120,
+          "actual_large": 36
+        },
+        "ordinary": {
+          "correct": 84
+        },
+        "occlusion_stress": {
+          "correct": 36
+        }
+      },
+      "adaptive-point": {
+        "visible": 132,
+        "images": 355,
+        "center_error": {
+          "n": 132,
+          "median_mm": 5.025481352175606,
+          "p95_mm": 6.59197639135511,
+          "max_mm": 8.87279835773966
+        },
+        "decisions": {
+          "correct": 120,
+          "actual_large": 36
+        },
+        "ordinary": {
+          "correct": 84
+        },
+        "occlusion_stress": {
+          "correct": 36
+        }
+      },
+      "two-interval": {
+        "visible": 108,
+        "images": 264,
+        "center_error": {
+          "n": 108,
+          "median_mm": 5.169498501400723,
+          "p95_mm": 6.464068078539775,
+          "max_mm": 6.634421051436293
+        },
+        "truth_in_support": 108,
+        "decisions": {
+          "correct": 63,
+          "actual_large": 36,
+          "ambiguous": 57
+        },
+        "ordinary": {
+          "correct": 63,
+          "ambiguous": 21
+        },
+        "occlusion_stress": {
+          "ambiguous": 36
+        }
+      },
+      "four-interval": {
+        "visible": 132,
+        "images": 528,
+        "center_error": {
+          "n": 132,
+          "median_mm": 3.826331595437082,
+          "p95_mm": 5.701445099837571,
+          "max_mm": 6.423309171726691
+        },
+        "truth_in_support": 132,
+        "decisions": {
+          "correct": 113,
+          "actual_large": 36,
+          "ambiguous": 7
+        },
+        "ordinary": {
+          "correct": 77,
+          "ambiguous": 7
+        },
+        "occlusion_stress": {
+          "correct": 36
+        }
+      },
+      "adaptive-interval": {
+        "visible": 132,
+        "images": 355,
+        "center_error": {
+          "n": 132,
+          "median_mm": 5.025481352175606,
+          "p95_mm": 6.59197639135511,
+          "max_mm": 8.87279835773966
+        },
+        "truth_in_support": 132,
+        "decisions": {
+          "correct": 86,
+          "actual_large": 36,
+          "ambiguous": 34
+        },
+        "ordinary": {
+          "correct": 68,
+          "ambiguous": 16
+        },
+        "occlusion_stress": {
+          "ambiguous": 18,
+          "correct": 18
+        }
+      }
+    }
+  },
+  "evidence_sha256": {
+    "experiment-063-probe-seed63101.json.gz.b64": "14406ce1e26a099d012efd63e1d1f8a72126723414cb9eda3577502094caa6c8",
+    "experiment-063-probe-seed63102.json.gz.b64": "8392afe5f6780ce3fc0df67bba9f2de6a3392b79a64c1807b3da0f0e6c33777d",
+    "experiment-063-probe-seed63103.json.gz.b64": "9482e51b33662ace91c3455d6d71f50df6688bde49639ea95423ecdf35286961",
+    "experiment-063-probe-seed63104.json.gz.b64": "1b3f5ac8e47bf437e1b70f1bd846b6305046ea3000e53249633e79a868f43418",
+    "experiment-063-probe-seed63105.json.gz.b64": "a42bc35f732bf2a47130b7261ea8fce8919562b70fd720d61bbb8c9e606b2af4",
+    "experiment-063-probe-seed63106.json.gz.b64": "2d716f4338ed89c41f4a3294b41d6470af51ab5d4929079f8e4433f247cbb5fe",
+    "experiment-063-probe-seed63107.json.gz.b64": "4a5e241bd797dfc7c008d23549bbbf737ce08a1f167a28023d1bc30796a69e74",
+    "experiment-063-probe-seed63108.json.gz.b64": "678ecea30f863c08903e409cdd0390be97e53047e4dbf14ae36c1bf77d19e3f9",
+    "experiment-063-probe-seed63109.json.gz.b64": "d54fc205922a28dc45c9308e804d405078a3d9551cebb9aa8593416187bbd7f7",
+    "experiment-063-probe-seed63110.json.gz.b64": "3e43dc2ec4cc9a70546eb6a06363b584010650703c02358f4023c9dbd1cd53e6",
+    "experiment-063-probe-seed63111.json.gz.b64": "083c9481ec3cdd1554ad14dc2a8e16da74a36e096be8a4ccb43a7f86e014dcb8",
+    "experiment-063-probe-seed63112.json.gz.b64": "78d8dab66a9439e4c3f742ac79f9effd12adb13bf7687be3f8d209f9954f737e"
+  },
+  "original_output_sha256": "9b940e449953fb1d84a60e32cbb2b3bbdef955f58de372d0adeef7eea98983ee",
+  "source_blob_shas": {
+    "view_geometry.py": "3ead9eb8699a0607e024a7c0b8ffd00a86957b71",
+    "view_geometry_audit.py": "25040c48b483f2cbb9a1ee4eb789ead6a49bdab4",
+    "view_geometry_pack.py": "836dd75acfc9ee7dbcdf25f1e40371feb127068a",
+    "late_commitment.py": "257da28e87cb18207662a9a9b18af9777a527421",
+    "revision.py": "1b02b2d15f5acd470df88d1c68592ad9af66facf",
+    "unified.py": "b0a5e21175e27d1fd31d4b2d190f94e05ca238e6",
+    "pilot.py": "d06400dfd19b05a6d4e748d50c2caeb6cfa66488",
+    "composition.py": "3cb670692f8751f8b83c3c5742f812cddc4663c3",
+    "requirements.txt": "3ce24d54625187022c520ae7959c49e3c10b9d70"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux x86_64",
+    "pybullet": "3.2.7",
+    "numpy": "1.26.4",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "console_log_sha256": "811c56e9d6a918ce090e0e5fb53e45c25e956b5f59b9474b3d487d71afa55fc9"
+}

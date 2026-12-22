@@ -1,0 +1,32 @@
+name: OASIS partition acquisition
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/partition-acquisition-bound.mjs
+      - scripts/oasis-partition-acquisition-check.mjs
+      - .github/workflows/oasis-partition-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  partition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify likelihood partition acquisition and grip model
+        run: |
+          set -o pipefail
+          OASIS_PARTITION_RESULTS_PATH="$RUNNER_TEMP/partition.json" node scripts/oasis-partition-acquisition-check.mjs | tee "$RUNNER_TEMP/partition.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: partition-acquisition-evidence
+          path: |
+            ${{ runner.temp }}/partition.json
+            ${{ runner.temp }}/partition.txt
+          retention-days: 30

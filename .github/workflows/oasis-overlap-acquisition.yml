@@ -1,0 +1,31 @@
+name: OASIS overlap acquisition
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/overlap-acquisition-bound.mjs
+      - scripts/oasis-overlap-acquisition-check.mjs
+      - .github/workflows/oasis-overlap-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  overlap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify overlap bounds and robust root pruning
+        run: |
+          set -o pipefail
+          OASIS_OVERLAP_RESULTS_PATH="$RUNNER_TEMP/overlap.json" node scripts/oasis-overlap-acquisition-check.mjs | tee "$RUNNER_TEMP/overlap.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: overlap-acquisition-evidence
+          path: |
+            ${{ runner.temp }}/overlap.json
+            ${{ runner.temp }}/overlap.txt
+          retention-days: 30

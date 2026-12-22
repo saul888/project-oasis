@@ -1,0 +1,31 @@
+name: OASIS evidence decision reference
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/evidence-decision.mjs
+      - scripts/oasis-evidence-decision-check.mjs
+      - .github/workflows/oasis-evidence-decision.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Execute exact finite decision reference
+        run: |
+          set -o pipefail
+          OASIS_EVIDENCE_RESULTS_PATH="$RUNNER_TEMP/evidence-decision.json" node scripts/oasis-evidence-decision-check.mjs | tee "$RUNNER_TEMP/evidence-decision.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-decision-results
+          path: |
+            ${{ runner.temp }}/evidence-decision.json
+            ${{ runner.temp }}/evidence-decision.txt
+          retention-days: 30

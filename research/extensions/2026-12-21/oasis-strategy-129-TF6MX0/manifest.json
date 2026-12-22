@@ -1,0 +1,22 @@
+{
+  "status": "exploratory_strategy_generation",
+  "fresh_seed_start": 130500,
+  "fresh_scenes": 64,
+  "regimes": {
+    "normal": 0.7,
+    "intermediate": 0.5,
+    "degraded": 0.35
+  },
+  "modes": {
+    "nominal": "nominal",
+    "opposite": "opposite",
+    "read": "read",
+    "center": "nominal",
+    "reverse_read": "read",
+    "learned_read": "read"
+  },
+  "threshold": 0.5714285714285714,
+  "training": "experiment_125_archived_data",
+  "bootstrap_resamples": 10000,
+  "availability_distribution": "uniform"
+}

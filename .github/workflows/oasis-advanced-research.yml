@@ -1,0 +1,55 @@
+name: OASIS advanced research
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/**
+      - scripts/oasis-sensing-check.mjs
+      - scripts/oasis-changing-world-check.mjs
+      - .github/workflows/oasis-advanced-research.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sensing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Compare sensing policies and A-star
+        run: |
+          set -o pipefail
+          OASIS_SENSING_RESULTS_PATH="$RUNNER_TEMP/sensing.json" node scripts/oasis-sensing-check.mjs | tee "$RUNNER_TEMP/sensing.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sensing-evidence
+          path: |
+            ${{ runner.temp }}/sensing.json
+            ${{ runner.temp }}/sensing.txt
+          retention-days: 30
+  dynamics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify original continuous worlds
+        run: node scripts/oasis-continuous-check.mjs
+      - name: Test unannounced within-task changes
+        run: |
+          set -o pipefail
+          OASIS_WORLD_RESULTS_PATH="$RUNNER_TEMP/world.json" node scripts/oasis-changing-world-check.mjs | tee "$RUNNER_TEMP/world.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: changing-world-evidence
+          path: |
+            ${{ runner.temp }}/world.json
+            ${{ runner.temp }}/world.txt
+          retention-days: 30

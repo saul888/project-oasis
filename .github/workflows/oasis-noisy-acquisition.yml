@@ -1,0 +1,27 @@
+name: OASIS noisy acquisition
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/noisy-acquisition.mjs
+      - experiments/reality-engine/joint-change-certificates.mjs
+      - scripts/oasis-noisy-acquisition-check.mjs
+      - .github/workflows/oasis-noisy-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_NOISY_ACQ_RESULTS_PATH="$RUNNER_TEMP/noisy-acq.json" node scripts/oasis-noisy-acquisition-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noisy-acquisition-evidence
+          path: ${{ runner.temp }}/noisy-acq.json
+          retention-days: 30

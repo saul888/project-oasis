@@ -1,0 +1,664 @@
+{
+  "009": {
+    "runId": 49035972225,
+    "jobId": 150830795632,
+    "metrics": {
+      "SELECTIVE_REPAIR_TOTALS": {
+        "full": {
+          "trials": 108,
+          "completed": 108,
+          "searches": 406,
+          "expanded": 54401,
+          "ikCalls": 406,
+          "reusedPaths": 0,
+          "planningMs": 5389.235741000095,
+          "elapsedMs": 22928.793543000036
+        },
+        "selective": {
+          "trials": 108,
+          "completed": 108,
+          "searches": 313,
+          "expanded": 46382,
+          "ikCalls": 276,
+          "reusedPaths": 93,
+          "planningMs": 4487.590507999884,
+          "elapsedMs": 22102.28251300002
+        },
+        "open-loop": {
+          "trials": 108,
+          "completed": 58,
+          "searches": 216,
+          "expanded": 35262,
+          "ikCalls": 216,
+          "reusedPaths": 0,
+          "planningMs": 3340.54651600003,
+          "elapsedMs": 5517.568470000007
+        },
+        "always": {
+          "trials": 108,
+          "completed": 104,
+          "searches": 1742,
+          "expanded": 175232,
+          "ikCalls": 1742,
+          "reusedPaths": 0,
+          "planningMs": 18647.066510000135,
+          "elapsedMs": 36298.079666
+        }
+      },
+      "SELECTIVE_REPAIR_CONDITIONS": {
+        "static": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "target": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 4,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 3.9166666666666665,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 0,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 11,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 11,
+            "searches": 19.166666666666668,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "goal": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 4,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 3,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 0,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "obstacle": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 4,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 2.25,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 10,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 10,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 2
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "repeated": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 6,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 5.916666666666667,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 0,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 9,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 9,
+            "searches": 22.166666666666668,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "occlusion": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 4,
+            "missing": 12,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 12,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 14.833333333333334,
+            "missing": 12,
+            "interlocks": 0
+          }
+        },
+        "noise": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "mixed": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 5.833333333333333,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 3,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 0,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 3
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 12,
+            "changedCompleted": 12,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        },
+        "noop": {
+          "full": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "selective": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "open-loop": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 2,
+            "missing": 0,
+            "interlocks": 0
+          },
+          "always": {
+            "completed": 12,
+            "trials": 12,
+            "actualChanges": 0,
+            "changedCompleted": 0,
+            "searches": 14.833333333333334,
+            "missing": 0,
+            "interlocks": 0
+          }
+        }
+      }
+    }
+  },
+  "010": {
+    "runId": 49036551111,
+    "jobId": 150832673505,
+    "metrics": {
+      "CALIBRATION_RESULTS": {
+        "calibration": 60,
+        "calibrationMissing": 0,
+        "test": 60,
+        "testMissing": 0,
+        "bound": 0.0027370452880859375,
+        "covered": 58
+      },
+      "SENSING_RESULTS": {
+        "full-bfs": {
+          "trials": 48,
+          "completed": 42,
+          "observations": 295,
+          "searches": 164,
+          "expanded": 18660,
+          "interlocks": 0,
+          "elapsedMs": 4223.5214809999925
+        },
+        "full-astar": {
+          "trials": 48,
+          "completed": 42,
+          "observations": 301,
+          "searches": 164,
+          "expanded": 1174,
+          "interlocks": 0,
+          "elapsedMs": 3487.6318810000093
+        },
+        "selective-astar": {
+          "trials": 48,
+          "completed": 42,
+          "observations": 301,
+          "searches": 114,
+          "expanded": 901,
+          "interlocks": 0,
+          "elapsedMs": 3311.669049999993
+        },
+        "fixed3-astar": {
+          "trials": 48,
+          "completed": 42,
+          "observations": 153,
+          "searches": 114,
+          "expanded": 905,
+          "interlocks": 0,
+          "elapsedMs": 1786.9900050000097
+        },
+        "risk-astar": {
+          "trials": 48,
+          "completed": 42,
+          "observations": 154,
+          "searches": 114,
+          "expanded": 905,
+          "interlocks": 0,
+          "elapsedMs": 1799.4328389999964
+        }
+      }
+    }
+  },
+  "011": {
+    "runId": 49036551111,
+    "jobId": 150832673789,
+    "metrics": {
+      "CONTINUOUS_RESULTS": {
+        "trials": 120,
+        "seeds": 4,
+        "compatible": 96,
+        "changed": 24,
+        "accepted": 96,
+        "rejected": 24,
+        "adaptiveSuccess": 120,
+        "freshSuccess": 120,
+        "replaySuccess": 0,
+        "staleSuccess": 0,
+        "compatibleMeanProbes": 4,
+        "freshMeanProbes": 6,
+        "allAdaptiveMeanProbes": 5.2,
+        "contacts": 0
+      },
+      "CHANGING_WORLD_RESULTS": {
+        "sourceProbes": 6,
+        "summary": {
+          "full": {
+            "trials": 168,
+            "completed": 168,
+            "probes": 1344,
+            "steps": 33767,
+            "actualChanges": 168,
+            "detections": 168,
+            "contacts": 0,
+            "retained": 0
+          },
+          "selective": {
+            "trials": 168,
+            "completed": 168,
+            "probes": 1128,
+            "steps": 33767,
+            "actualChanges": 168,
+            "detections": 168,
+            "contacts": 0,
+            "retained": 864
+          },
+          "stale": {
+            "trials": 168,
+            "completed": 48,
+            "probes": 0,
+            "steps": 117022,
+            "actualChanges": 168,
+            "detections": 0,
+            "contacts": 519,
+            "retained": 0
+          }
+        }
+      }
+    }
+  },
+  "012": {
+    "runId": 49036729355,
+    "jobId": 150833243881,
+    "metrics": {
+      "MINIGRID_RESULTS": {
+        "MiniGrid-DoorKey-6x6-v0": {
+          "full": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 820,
+            "negativeReward": 0,
+            "plans": 75,
+            "reuses": 0,
+            "steps": 91,
+            "trials": 8
+          },
+          "selective": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 392,
+            "negativeReward": 0,
+            "plans": 22,
+            "reuses": 53,
+            "steps": 91,
+            "trials": 8
+          }
+        },
+        "MiniGrid-DoorKey-8x8-v0": {
+          "full": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 3491,
+            "negativeReward": 0,
+            "plans": 137,
+            "reuses": 0,
+            "steps": 153,
+            "trials": 8
+          },
+          "selective": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 1323,
+            "negativeReward": 0,
+            "plans": 35,
+            "reuses": 102,
+            "steps": 153,
+            "trials": 8
+          }
+        },
+        "MiniGrid-Dynamic-Obstacles-16x16-v0": {
+          "full": {
+            "ambiguousOdometry": 128,
+            "completed": 8,
+            "expanded": 32707,
+            "negativeReward": 0,
+            "plans": 413,
+            "reuses": 0,
+            "steps": 413,
+            "trials": 8
+          },
+          "selective": {
+            "ambiguousOdometry": 146,
+            "completed": 8,
+            "expanded": 26126,
+            "negativeReward": 0,
+            "plans": 270,
+            "reuses": 178,
+            "steps": 448,
+            "trials": 8
+          }
+        },
+        "MiniGrid-Dynamic-Obstacles-8x8-v0": {
+          "full": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 6514,
+            "negativeReward": 0,
+            "plans": 148,
+            "reuses": 0,
+            "steps": 148,
+            "trials": 8
+          },
+          "selective": {
+            "ambiguousOdometry": 0,
+            "completed": 8,
+            "expanded": 4398,
+            "negativeReward": 0,
+            "plans": 82,
+            "reuses": 74,
+            "steps": 156,
+            "trials": 8
+          }
+        }
+      }
+    }
+  },
+  "013": {
+    "runId": 49036901421,
+    "jobId": 150833801070,
+    "metrics": {
+      "INCREMENTAL_EQUIVALENCE": {
+        "equalityChecks": 100,
+        "changedEdges": 323
+      },
+      "INCREMENTAL_RESULTS": {
+        "full-astar": {
+          "trials": 30,
+          "completed": 25,
+          "searches": 100,
+          "expanded": 747,
+          "edgeChecks": 2972,
+          "refreshChecks": 0,
+          "changedEdges": 0,
+          "elapsedMs": 3148.3060830000027,
+          "planningMs": 240.38276300000655
+        },
+        "selective-astar": {
+          "trials": 30,
+          "completed": 25,
+          "searches": 70,
+          "expanded": 571,
+          "edgeChecks": 2292,
+          "refreshChecks": 0,
+          "changedEdges": 0,
+          "elapsedMs": 3104.590788000006,
+          "planningMs": 184.72346699999946
+        },
+        "full-incremental": {
+          "trials": 30,
+          "completed": 25,
+          "searches": 100,
+          "expanded": 2224,
+          "edgeChecks": 31612,
+          "refreshChecks": 10707,
+          "changedEdges": 407,
+          "elapsedMs": 4058.9294989999994,
+          "planningMs": 997.6218680000005
+        },
+        "selective-incremental": {
+          "trials": 30,
+          "completed": 25,
+          "searches": 71,
+          "expanded": 2207,
+          "edgeChecks": 21408,
+          "refreshChecks": 904,
+          "changedEdges": 20,
+          "elapsedMs": 3822.8325400000026,
+          "planningMs": 708.3557990000011
+        }
+      }
+    }
+  }
+}

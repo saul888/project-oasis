@@ -1,0 +1,191 @@
+{
+  "primary": {
+    "episodes": 32,
+    "metrics_percent": {
+      "side_pooled": {
+        "success": 73.828125,
+        "probe_rate": 18.701171875,
+        "utility": 73.64111328124999
+      },
+      "side_specific": {
+        "success": 71.923828125,
+        "probe_rate": 22.75390625,
+        "utility": 71.6962890625
+      },
+      "always_hidden": {
+        "success": 72.65625,
+        "probe_rate": 0.0,
+        "utility": 72.65625
+      },
+      "always_read": {
+        "success": 61.767578125,
+        "probe_rate": 100.0,
+        "utility": 60.767578125
+      },
+      "always_reverse": {
+        "success": 61.279296875,
+        "probe_rate": 100.0,
+        "utility": 60.279296875
+      },
+      "original": {
+        "success": 70.01953125,
+        "probe_rate": 55.95703125,
+        "utility": 69.4599609375
+      },
+      "pooled_static": {
+        "success": 70.99609375,
+        "probe_rate": 21.19140625,
+        "utility": 70.7841796875
+      }
+    },
+    "comparisons": {
+      "always_hidden": {
+        "diff_pp": 1.171875,
+        "paired_sd_pp": 3.5051085989342154,
+        "ci95_t_pp": [
+          -0.09185141081534764,
+          2.4356014108153476
+        ],
+        "ci95_bootstrap_pp": [
+          0.1953125,
+          2.197265625
+        ]
+      },
+      "side_specific": {
+        "diff_pp": 1.904296875,
+        "paired_sd_pp": 3.8424092657437976,
+        "ci95_t_pp": [
+          0.5189606056020946,
+          3.2896331443979054
+        ],
+        "ci95_bootstrap_pp": [
+          0.6335449218750011,
+          3.22265625
+        ]
+      },
+      "original": {
+        "diff_pp": 3.80859375,
+        "paired_sd_pp": 5.065994351074719,
+        "ci95_t_pp": [
+          1.9821080141682708,
+          5.63507948583173
+        ],
+        "ci95_bootstrap_pp": [
+          2.1484375,
+          5.517578125
+        ]
+      },
+      "pooled_static": {
+        "diff_pp": 2.83203125,
+        "paired_sd_pp": 4.3914849992903235,
+        "ci95_t_pp": [
+          1.2487320683455267,
+          4.415330431654473
+        ],
+        "ci95_bootstrap_pp": [
+          1.5625,
+          4.150390625
+        ]
+      }
+    }
+  },
+  "control": {
+    "episodes": 8,
+    "metrics_percent": {
+      "side_pooled": {
+        "success": 72.4609375,
+        "probe_rate": 18.359375,
+        "utility": 72.27734374999999
+      },
+      "side_specific": {
+        "success": 73.6328125,
+        "probe_rate": 23.2421875,
+        "utility": 73.40039062499999
+      },
+      "always_hidden": {
+        "success": 71.09375,
+        "probe_rate": 0.0,
+        "utility": 71.09375
+      },
+      "always_read": {
+        "success": 74.609375,
+        "probe_rate": 100.0,
+        "utility": 73.609375
+      },
+      "always_reverse": {
+        "success": 47.265625,
+        "probe_rate": 100.0,
+        "utility": 46.265625
+      },
+      "original": {
+        "success": 76.7578125,
+        "probe_rate": 57.8125,
+        "utility": 76.1796875
+      },
+      "pooled_static": {
+        "success": 65.8203125,
+        "probe_rate": 20.5078125,
+        "utility": 65.61523437500001
+      }
+    },
+    "comparisons": {
+      "always_hidden": {
+        "diff_pp": 1.3671875,
+        "paired_sd_pp": 3.956154436331719,
+        "ci95_t_pp": [
+          -1.940240378541092,
+          4.674615378541092
+        ],
+        "ci95_bootstrap_pp": [
+          -0.9765625,
+          4.1015625
+        ]
+      },
+      "side_specific": {
+        "diff_pp": -1.171875,
+        "paired_sd_pp": 6.77226404298128,
+        "ci95_t_pp": [
+          -6.833629427707984,
+          4.489879427707984
+        ],
+        "ci95_bootstrap_pp": [
+          -5.6640625,
+          3.125
+        ]
+      },
+      "original": {
+        "diff_pp": -4.296875,
+        "paired_sd_pp": 7.172441523687334,
+        "ci95_t_pp": [
+          -10.29318617400093,
+          1.6994361740009296
+        ],
+        "ci95_bootstrap_pp": [
+          -8.984375,
+          0.1953125
+        ]
+      },
+      "pooled_static": {
+        "diff_pp": 6.640625,
+        "paired_sd_pp": 3.3145630368119416,
+        "ci95_t_pp": [
+          3.8695809546875,
+          9.4116690453125
+        ],
+        "ci95_bootstrap_pp": [
+          4.4921875,
+          8.7890625
+        ]
+      }
+    }
+  },
+  "decision": {
+    "primary_positive": false,
+    "primary_lower_bound_exceeds_3pp": false,
+    "secondary_gate_passed": false,
+    "note": "Only primary positive result opens secondary superiority test; all other contrasts descriptive."
+  },
+  "status": "completed_independent_simulator_validation",
+  "fresh_physics_executions": 7680,
+  "unique_scenes": 2560
+}

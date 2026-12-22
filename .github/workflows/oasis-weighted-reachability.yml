@@ -1,0 +1,32 @@
+name: OASIS weighted reachability bound
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/weighted-reachability-bound.mjs
+      - scripts/oasis-weighted-reachability-check.mjs
+      - .github/workflows/oasis-weighted-reachability.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  weighted:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify weighted bound and exact reference
+        run: |
+          set -o pipefail
+          OASIS_WEIGHTED_RESULTS_PATH="$RUNNER_TEMP/weighted.json" node scripts/oasis-weighted-reachability-check.mjs | tee "$RUNNER_TEMP/weighted.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: weighted-reachability-evidence
+          path: |
+            ${{ runner.temp }}/weighted.json
+            ${{ runner.temp }}/weighted.txt
+          retention-days: 30

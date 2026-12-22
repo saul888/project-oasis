@@ -1,0 +1,26 @@
+name: OASIS conditional acquisition
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/conditional-acquisition.mjs
+      - scripts/oasis-conditional-acquisition-check.mjs
+      - .github/workflows/oasis-conditional-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_CONDITIONAL_RESULTS_PATH="$RUNNER_TEMP/acquisition.json" node scripts/oasis-conditional-acquisition-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conditional-acquisition-evidence
+          path: ${{ runner.temp }}/acquisition.json
+          retention-days: 30

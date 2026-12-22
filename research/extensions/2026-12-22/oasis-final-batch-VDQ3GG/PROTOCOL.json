@@ -1,0 +1,204 @@
+{
+  "status": "prospective_exploratory_batch_not_external_preregistration",
+  "source_commit": "125ab7453af5b7ef9926b1d8e8ae4963e4bcc701",
+  "training": "129",
+  "development": "130",
+  "fresh_start": 132500,
+  "blocks": 8,
+  "fresh_scenes": 64,
+  "fresh_runs": 3584,
+  "conditions": {
+    "normal": [
+      0.7,
+      0.002,
+      0.15
+    ],
+    "intermediate": [
+      0.5,
+      0.002,
+      0.15
+    ],
+    "degraded": [
+      0.35,
+      0.002,
+      0.15
+    ],
+    "unseen_low": [
+      0.15,
+      0.002,
+      0.15
+    ],
+    "unseen_high": [
+      0.85,
+      0.002,
+      0.15
+    ],
+    "noise": [
+      0.5,
+      0.006,
+      0.15
+    ],
+    "noise_camera": [
+      0.5,
+      0.006,
+      0.25
+    ]
+  },
+  "scenarios": {
+    "stationary_normal": [
+      [
+        "normal"
+      ],
+      "uniform",
+      false
+    ],
+    "stationary_intermediate": [
+      [
+        "intermediate"
+      ],
+      "uniform",
+      false
+    ],
+    "stationary_degraded": [
+      [
+        "degraded"
+      ],
+      "uniform",
+      false
+    ],
+    "deterioration": [
+      [
+        "normal",
+        "degraded"
+      ],
+      "uniform",
+      false
+    ],
+    "recovery": [
+      [
+        "degraded",
+        "normal"
+      ],
+      "uniform",
+      false
+    ],
+    "repeated": [
+      [
+        "normal",
+        "intermediate",
+        "degraded",
+        "normal"
+      ],
+      "uniform",
+      false
+    ],
+    "unseen_extremes": [
+      [
+        "unseen_high",
+        "unseen_low",
+        "unseen_high",
+        "unseen_low"
+      ],
+      "uniform",
+      false
+    ],
+    "matched_intermediate": [
+      [
+        "intermediate"
+      ],
+      "uniform",
+      false
+    ],
+    "noise_only": [
+      [
+        "noise"
+      ],
+      "uniform",
+      false
+    ],
+    "noise_and_camera": [
+      [
+        "noise_camera"
+      ],
+      "uniform",
+      false
+    ],
+    "low_availability": [
+      [
+        "normal",
+        "degraded",
+        "normal",
+        "degraded"
+      ],
+      "low",
+      false
+    ],
+    "high_availability": [
+      [
+        "normal",
+        "degraded",
+        "normal",
+        "degraded"
+      ],
+      "high",
+      false
+    ],
+    "forecast_error": [
+      [
+        "normal",
+        "degraded",
+        "normal",
+        "degraded"
+      ],
+      "uniform",
+      true
+    ],
+    "forecast_matched_control": [
+      [
+        "normal",
+        "degraded",
+        "normal",
+        "degraded"
+      ],
+      "uniform",
+      false
+    ]
+  },
+  "policies": [
+    "original",
+    "always_hidden",
+    "always_read",
+    "always_reverse",
+    "pooled_two",
+    "pooled_three",
+    "discounted_three",
+    "adaptive_two",
+    "adaptive_three",
+    "adaptive_first_only",
+    "adaptive_side_blind",
+    "adaptive_explore",
+    "privileged_nearest_model"
+  ],
+  "primary_scenarios": [
+    "deterioration",
+    "recovery",
+    "repeated"
+  ],
+  "primary_comparisons": [
+    "adaptive_two",
+    "always_hidden"
+  ],
+  "primary_endpoint": "expected stable task success in replays",
+  "secondary_cost": 0.01,
+  "replays": 256,
+  "bootstrap_draws": 400,
+  "bootstrap_replays_per_draw": 12,
+  "limitations": [
+    "known action library, not unrestricted strategy generation",
+    "simulated stable outcome and shutter feedback assumed observable",
+    "availability is hypothetical and scene-independent conditional on forecast",
+    "block intervals conditional on frozen training model; exploratory, no multiplicity correction",
+    "only eight scene blocks; replay repetitions are not independent physics",
+    "privileged reference sees condition and uses nearest calibrated model"
+  ]
+}

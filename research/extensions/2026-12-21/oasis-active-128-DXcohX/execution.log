@@ -1,0 +1,247 @@
+MATHEMATICAL CHECKS PASSED
+stationary_normal: 32/256
+stationary_normal: 64/256
+stationary_normal: 96/256
+stationary_normal: 128/256
+stationary_normal: 160/256
+stationary_normal: 192/256
+stationary_normal: 224/256
+stationary_normal: 256/256
+stationary_changed: 32/256
+stationary_changed: 64/256
+stationary_changed: 96/256
+stationary_changed: 128/256
+stationary_changed: 160/256
+stationary_changed: 192/256
+stationary_changed: 224/256
+stationary_changed: 256/256
+deterioration: 32/256
+deterioration: 64/256
+deterioration: 96/256
+deterioration: 128/256
+deterioration: 160/256
+deterioration: 192/256
+deterioration: 224/256
+deterioration: 256/256
+recovery: 32/256
+recovery: 64/256
+recovery: 96/256
+recovery: 128/256
+recovery: 160/256
+recovery: 192/256
+recovery: 224/256
+recovery: 256/256
+repeated_changes: 32/256
+repeated_changes: 64/256
+repeated_changes: 96/256
+repeated_changes: 128/256
+repeated_changes: 160/256
+repeated_changes: 192/256
+repeated_changes: 224/256
+repeated_changes: 256/256
+{
+  "status": "exploratory_replay",
+  "new_physics_executions": 0,
+  "unique_scenes": 128,
+  "replays_per_scenario": 256,
+  "probe_cost": 0.01,
+  "information_weight": 0.05,
+  "hazard": 0.04,
+  "scenario_results": {
+    "stationary_normal": {
+      "original": {
+        "success": 81.6254,
+        "probe_rate": 57.2144,
+        "utility": 81.0532
+      },
+      "always_hidden": {
+        "success": 72.1375,
+        "probe_rate": 0,
+        "utility": 72.1375
+      },
+      "bayesian_greedy": {
+        "success": 79.0283,
+        "probe_rate": 35.8978,
+        "utility": 78.6693
+      },
+      "information_gain": {
+        "success": 79.187,
+        "probe_rate": 37.1002,
+        "utility": 78.816
+      },
+      "active_OASIS": {
+        "success": 79.1534,
+        "probe_rate": 36.8408,
+        "utility": 78.785
+      },
+      "known_regime": {
+        "success": 81.7535,
+        "probe_rate": 60.9497,
+        "utility": 81.144
+      }
+    },
+    "stationary_changed": {
+      "original": {
+        "success": 61.441,
+        "probe_rate": 57.2144,
+        "utility": 60.8689
+      },
+      "always_hidden": {
+        "success": 72.049,
+        "probe_rate": 0,
+        "utility": 72.049
+      },
+      "bayesian_greedy": {
+        "success": 69.7632,
+        "probe_rate": 14.9536,
+        "utility": 69.6136
+      },
+      "information_gain": {
+        "success": 69.6136,
+        "probe_rate": 15.5945,
+        "utility": 69.4577
+      },
+      "active_OASIS": {
+        "success": 69.632,
+        "probe_rate": 15.4968,
+        "utility": 69.477
+      },
+      "known_regime": {
+        "success": 72.049,
+        "probe_rate": 0,
+        "utility": 72.049
+      }
+    },
+    "deterioration": {
+      "original": {
+        "success": 71.5118,
+        "probe_rate": 57.2144,
+        "utility": 70.9397
+      },
+      "always_hidden": {
+        "success": 72.0215,
+        "probe_rate": 0,
+        "utility": 72.0215
+      },
+      "bayesian_greedy": {
+        "success": 74.646,
+        "probe_rate": 26.1871,
+        "utility": 74.3841
+      },
+      "information_gain": {
+        "success": 74.5941,
+        "probe_rate": 26.9714,
+        "utility": 74.3244
+      },
+      "active_OASIS": {
+        "success": 74.5972,
+        "probe_rate": 26.828,
+        "utility": 74.3289
+      },
+      "known_regime": {
+        "success": 76.8677,
+        "probe_rate": 30.3375,
+        "utility": 76.5643
+      }
+    },
+    "recovery": {
+      "original": {
+        "success": 71.5546,
+        "probe_rate": 57.2144,
+        "utility": 70.9824
+      },
+      "always_hidden": {
+        "success": 72.1649,
+        "probe_rate": 0,
+        "utility": 72.1649
+      },
+      "bayesian_greedy": {
+        "success": 73.6755,
+        "probe_rate": 23.584,
+        "utility": 73.4397
+      },
+      "information_gain": {
+        "success": 73.6816,
+        "probe_rate": 24.4537,
+        "utility": 73.4371
+      },
+      "active_OASIS": {
+        "success": 73.6755,
+        "probe_rate": 24.2157,
+        "utility": 73.4334
+      },
+      "known_regime": {
+        "success": 76.9348,
+        "probe_rate": 30.6122,
+        "utility": 76.6287
+      }
+    },
+    "repeated_changes": {
+      "original": {
+        "success": 71.6064,
+        "probe_rate": 57.2144,
+        "utility": 71.0343
+      },
+      "always_hidden": {
+        "success": 72.0306,
+        "probe_rate": 0,
+        "utility": 72.0306
+      },
+      "bayesian_greedy": {
+        "success": 74.1364,
+        "probe_rate": 25.4944,
+        "utility": 73.8814
+      },
+      "information_gain": {
+        "success": 74.0967,
+        "probe_rate": 26.2604,
+        "utility": 73.8341
+      },
+      "active_OASIS": {
+        "success": 74.1211,
+        "probe_rate": 26.0529,
+        "utility": 73.8606
+      },
+      "known_regime": {
+        "success": 76.8463,
+        "probe_rate": 30.4657,
+        "utility": 76.5417
+      }
+    }
+  },
+  "overall": {
+    "original": {
+      "success": 71.5478,
+      "probe_rate": 57.2144,
+      "utility": 70.9757
+    },
+    "always_hidden": {
+      "success": 72.0807,
+      "probe_rate": 0,
+      "utility": 72.0807
+    },
+    "bayesian_greedy": {
+      "success": 74.2499,
+      "probe_rate": 25.2234,
+      "utility": 73.9976
+    },
+    "information_gain": {
+      "success": 74.2346,
+      "probe_rate": 26.076,
+      "utility": 73.9739
+    },
+    "active_OASIS": {
+      "success": 74.2358,
+      "probe_rate": 25.8868,
+      "utility": 73.977
+    },
+    "known_regime": {
+      "success": 76.8903,
+      "probe_rate": 30.473,
+      "utility": 76.5855
+    }
+  },
+  "active_minus_greedy_utility_pp": -0.0206,
+  "active_minus_information_gain_utility_pp": 0.0031
+}
+ACTIVE UNCERTAINTY EXPERIMENT COMPLETE

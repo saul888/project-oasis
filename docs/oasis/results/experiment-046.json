@@ -1,0 +1,2114 @@
+{
+  "execution": "connector runtime; GitHub verification separate",
+  "histories": 72,
+  "endpoints": 112896,
+  "rangeChecks": 8064,
+  "conditionalChecks": 8064,
+  "marginChecks": 8064,
+  "truthChecks": 760,
+  "certificates": 964,
+  "falseCertificates": 0,
+  "invalid": 30,
+  "compressedFinal": 631,
+  "unprunedFinal": 2130,
+  "maxCompressed": 57,
+  "maxUnpruned": 228,
+  "stress": [
+    {
+      "n": 32,
+      "seed": 46301,
+      "E": 1,
+      "B": 3,
+      "errors": 1,
+      "excess": 3,
+      "observed": 107,
+      "peak": 37,
+      "generated": 1797,
+      "discarded": 0,
+      "dominated": 71,
+      "peakFields": 1998,
+      "branches": 37,
+      "rows": 18,
+      "t": 64
+    },
+    {
+      "n": 32,
+      "seed": 46302,
+      "E": 1,
+      "B": 3,
+      "errors": 1,
+      "excess": 3,
+      "observed": 128,
+      "peak": 34,
+      "generated": 1905,
+      "discarded": 0,
+      "dominated": 96,
+      "peakFields": 1972,
+      "branches": 33,
+      "rows": 21,
+      "t": 64
+    },
+    {
+      "n": 128,
+      "seed": 46301,
+      "E": 1,
+      "B": 3,
+      "errors": 1,
+      "excess": 3,
+      "observed": 493,
+      "peak": 131,
+      "generated": 6704,
+      "discarded": 0,
+      "dominated": 363,
+      "peakFields": 22572,
+      "branches": 131,
+      "rows": 41,
+      "t": 64
+    },
+    {
+      "n": 128,
+      "seed": 46302,
+      "E": 1,
+      "B": 3,
+      "errors": 1,
+      "excess": 3,
+      "observed": 495,
+      "peak": 133,
+      "generated": 6841,
+      "discarded": 0,
+      "dominated": 364,
+      "peakFields": 22914,
+      "branches": 132,
+      "rows": 41,
+      "t": 64
+    }
+  ],
+  "example": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 1,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 1,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 1,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 20,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 4,
+        "generated": 11,
+        "discarded": 6,
+        "dominated": 0,
+        "peakFields": 40,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 4,
+        "generated": 11,
+        "discarded": 6,
+        "dominated": 0,
+        "peakFields": 40,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 46002,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 5,
+        "generated": 34,
+        "discarded": 2,
+        "dominated": 7,
+        "peakFields": 54,
+        "branches": 5,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 12,
+        "generated": 53,
+        "discarded": 2,
+        "dominated": 0,
+        "peakFields": 117,
+        "branches": 12,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 3,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 3,
+        "dominated": 0,
+        "peakFields": 18,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 5,
+        "generated": 31,
+        "discarded": 0,
+        "dominated": 3,
+        "peakFields": 66,
+        "branches": 5,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 8,
+        "generated": 35,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 81,
+        "branches": 8,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 6,
+        "generated": 39,
+        "discarded": 0,
+        "dominated": 7,
+        "peakFields": 63,
+        "branches": 6,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 12,
+        "generated": 47,
+        "discarded": 1,
+        "dominated": 0,
+        "peakFields": 104,
+        "branches": 12,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 46002,
+      "errors": 1,
+      "excess": 2,
+      "compressed": {
+        "peak": 6,
+        "generated": 37,
+        "discarded": 3,
+        "dominated": 6,
+        "peakFields": 63,
+        "branches": 4,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 10,
+        "generated": 43,
+        "discarded": 5,
+        "dominated": 0,
+        "peakFields": 88,
+        "branches": 8,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 2,
+      "compressed": {
+        "peak": 6,
+        "generated": 37,
+        "discarded": 1,
+        "dominated": 5,
+        "peakFields": 63,
+        "branches": 6,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 11,
+        "generated": 45,
+        "discarded": 1,
+        "dominated": 0,
+        "peakFields": 108,
+        "branches": 11,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 46004,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 5,
+        "generated": 28,
+        "discarded": 0,
+        "dominated": 4,
+        "peakFields": 54,
+        "branches": 5,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 9,
+        "generated": 33,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 90,
+        "branches": 9,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 46001,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 12,
+        "generated": 80,
+        "discarded": 20,
+        "dominated": 28,
+        "peakFields": 108,
+        "branches": 12,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 54,
+        "generated": 125,
+        "discarded": 24,
+        "dominated": 0,
+        "peakFields": 440,
+        "branches": 54,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 5,
+        "generated": 24,
+        "discarded": 2,
+        "dominated": 1,
+        "peakFields": 60,
+        "branches": 5,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 6,
+        "generated": 26,
+        "discarded": 2,
+        "dominated": 0,
+        "peakFields": 70,
+        "branches": 6,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 17,
+        "generated": 140,
+        "discarded": 1,
+        "dominated": 42,
+        "peakFields": 180,
+        "branches": 17,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 78,
+        "generated": 278,
+        "discarded": 1,
+        "dominated": 0,
+        "peakFields": 790,
+        "branches": 78,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 13,
+        "generated": 65,
+        "discarded": 1,
+        "dominated": 12,
+        "peakFields": 126,
+        "branches": 13,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 28,
+        "generated": 80,
+        "discarded": 1,
+        "dominated": 0,
+        "peakFields": 261,
+        "branches": 28,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 13,
+        "generated": 136,
+        "discarded": 0,
+        "dominated": 63,
+        "peakFields": 126,
+        "branches": 12,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 120,
+        "generated": 355,
+        "discarded": 1,
+        "dominated": 0,
+        "peakFields": 968,
+        "branches": 120,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 17,
+        "generated": 115,
+        "discarded": 3,
+        "dominated": 32,
+        "peakFields": 162,
+        "branches": 17,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 54,
+        "generated": 170,
+        "discarded": 5,
+        "dominated": 0,
+        "peakFields": 495,
+        "branches": 54,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 16,
+        "generated": 87,
+        "discarded": 12,
+        "dominated": 21,
+        "peakFields": 153,
+        "branches": 16,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 50,
+        "generated": 181,
+        "discarded": 21,
+        "dominated": 0,
+        "peakFields": 459,
+        "branches": 50,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 1,
+      "compressed": {
+        "peak": 13,
+        "generated": 81,
+        "discarded": 0,
+        "dominated": 27,
+        "peakFields": 117,
+        "branches": 12,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 56,
+        "generated": 175,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 513,
+        "branches": 56,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 22,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 22,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 1,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 26,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 3,
+        "generated": 12,
+        "discarded": 8,
+        "dominated": 0,
+        "peakFields": 44,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 3,
+        "generated": 12,
+        "discarded": 8,
+        "dominated": 0,
+        "peakFields": 44,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 46002,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 5,
+        "generated": 17,
+        "discarded": 9,
+        "dominated": 0,
+        "peakFields": 66,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 5,
+        "generated": 17,
+        "discarded": 9,
+        "dominated": 0,
+        "peakFields": 66,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 2,
+        "generated": 11,
+        "discarded": 5,
+        "dominated": 1,
+        "peakFields": 33,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 2,
+        "generated": 13,
+        "discarded": 5,
+        "dominated": 0,
+        "peakFields": 33,
+        "branches": 2,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 46004,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 7,
+        "generated": 42,
+        "discarded": 0,
+        "dominated": 6,
+        "peakFields": 98,
+        "branches": 7,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 13,
+        "generated": 49,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 154,
+        "branches": 13,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 9,
+        "generated": 55,
+        "discarded": 0,
+        "dominated": 5,
+        "peakFields": 120,
+        "branches": 9,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 14,
+        "generated": 61,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 180,
+        "branches": 14,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 8,
+        "generated": 59,
+        "discarded": 1,
+        "dominated": 13,
+        "peakFields": 108,
+        "branches": 8,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 20,
+        "generated": 95,
+        "discarded": 2,
+        "dominated": 0,
+        "peakFields": 252,
+        "branches": 20,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 2,
+      "compressed": {
+        "peak": 7,
+        "generated": 57,
+        "discarded": 0,
+        "dominated": 13,
+        "peakFields": 96,
+        "branches": 7,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 20,
+        "generated": 78,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 210,
+        "branches": 20,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 46004,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 8,
+        "generated": 55,
+        "discarded": 0,
+        "dominated": 13,
+        "peakFields": 90,
+        "branches": 8,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 21,
+        "generated": 73,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 220,
+        "branches": 21,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 46001,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 15,
+        "generated": 85,
+        "discarded": 20,
+        "dominated": 32,
+        "peakFields": 176,
+        "branches": 7,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 47,
+        "generated": 167,
+        "discarded": 27,
+        "dominated": 0,
+        "peakFields": 528,
+        "branches": 47,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 10,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 10,
+        "dominated": 0,
+        "peakFields": 24,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 27,
+        "generated": 145,
+        "discarded": 7,
+        "dominated": 35,
+        "peakFields": 336,
+        "branches": 27,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 85,
+        "generated": 264,
+        "discarded": 7,
+        "dominated": 0,
+        "peakFields": 1032,
+        "branches": 85,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 8,
+        "generated": 16,
+        "discarded": 43,
+        "dominated": 0,
+        "peakFields": 90,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 8,
+        "generated": 16,
+        "discarded": 43,
+        "dominated": 0,
+        "peakFields": 90,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 46001,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 33,
+        "generated": 238,
+        "discarded": 4,
+        "dominated": 104,
+        "peakFields": 374,
+        "branches": 33,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 228,
+        "generated": 612,
+        "discarded": 4,
+        "dominated": 0,
+        "peakFields": 2519,
+        "branches": 228,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 1,
+      "compressed": {
+        "peak": 33,
+        "generated": 205,
+        "discarded": 39,
+        "dominated": 60,
+        "peakFields": 374,
+        "branches": 25,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 92,
+        "generated": 331,
+        "discarded": 61,
+        "dominated": 0,
+        "peakFields": 1023,
+        "branches": 92,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 37,
+        "generated": 279,
+        "discarded": 0,
+        "dominated": 120,
+        "peakFields": 418,
+        "branches": 31,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 211,
+        "generated": 517,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 2332,
+        "branches": 211,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 32,
+        "generated": 149,
+        "discarded": 5,
+        "dominated": 37,
+        "peakFields": 372,
+        "branches": 32,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 82,
+        "generated": 227,
+        "discarded": 10,
+        "dominated": 0,
+        "peakFields": 913,
+        "branches": 82,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 32,
+        "branches": 1,
+        "rows": 6,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 32,
+        "branches": 1,
+        "rows": 6,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 46001,
+      "errors": 0,
+      "excess": 1,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 2,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 46002,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 30,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 46003,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 46004,
+      "errors": 0,
+      "excess": 2,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 7,
+        "generated": 51,
+        "discarded": 7,
+        "dominated": 10,
+        "peakFields": 120,
+        "branches": 7,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 17,
+        "generated": 67,
+        "discarded": 7,
+        "dominated": 0,
+        "peakFields": 234,
+        "branches": 17,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 46002,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 3,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 1,
+        "generated": 7,
+        "discarded": 3,
+        "dominated": 0,
+        "peakFields": 28,
+        "branches": 1,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 6,
+        "generated": 31,
+        "discarded": 16,
+        "dominated": 0,
+        "peakFields": 98,
+        "branches": 6,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 6,
+        "generated": 31,
+        "discarded": 16,
+        "dominated": 0,
+        "peakFields": 98,
+        "branches": 6,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 46004,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 8,
+        "generated": 39,
+        "discarded": 19,
+        "dominated": 5,
+        "peakFields": 126,
+        "branches": 8,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 13,
+        "generated": 49,
+        "discarded": 19,
+        "dominated": 0,
+        "peakFields": 196,
+        "branches": 13,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 46001,
+      "errors": 1,
+      "excess": 0,
+      "compressed": {
+        "peak": 11,
+        "generated": 79,
+        "discarded": 0,
+        "dominated": 17,
+        "peakFields": 180,
+        "branches": 10,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 27,
+        "generated": 108,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 392,
+        "branches": 27,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 46002,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 10,
+        "generated": 60,
+        "discarded": 0,
+        "dominated": 11,
+        "peakFields": 165,
+        "branches": 10,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 21,
+        "generated": 80,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 330,
+        "branches": 21,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 46003,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 9,
+        "generated": 67,
+        "discarded": 0,
+        "dominated": 14,
+        "peakFields": 150,
+        "branches": 9,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 23,
+        "generated": 98,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 360,
+        "branches": 23,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 46004,
+      "errors": 1,
+      "excess": 1,
+      "compressed": {
+        "peak": 10,
+        "generated": 66,
+        "discarded": 0,
+        "dominated": 11,
+        "peakFields": 165,
+        "branches": 10,
+        "rows": 5,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 21,
+        "generated": 92,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 330,
+        "branches": 21,
+        "rows": 5,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 46001,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 26,
+        "generated": 132,
+        "discarded": 49,
+        "dominated": 13,
+        "peakFields": 378,
+        "branches": 26,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 35,
+        "generated": 156,
+        "discarded": 56,
+        "dominated": 0,
+        "peakFields": 504,
+        "branches": 35,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 13,
+        "generated": 53,
+        "discarded": 59,
+        "dominated": 7,
+        "peakFields": 196,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 18,
+        "generated": 59,
+        "discarded": 70,
+        "dominated": 0,
+        "peakFields": 266,
+        "branches": 1,
+        "rows": 3,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 3,
+        "generated": 21,
+        "discarded": 18,
+        "dominated": 2,
+        "peakFields": 60,
+        "branches": 2,
+        "rows": 6,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 4,
+        "generated": 22,
+        "discarded": 19,
+        "dominated": 0,
+        "peakFields": 70,
+        "branches": 3,
+        "rows": 6,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 0,
+      "compressed": {
+        "peak": 32,
+        "generated": 192,
+        "discarded": 105,
+        "dominated": 38,
+        "peakFields": 528,
+        "branches": 26,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 60,
+        "generated": 245,
+        "discarded": 116,
+        "dominated": 0,
+        "peakFields": 880,
+        "branches": 60,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 46001,
+      "errors": 2,
+      "excess": 1,
+      "compressed": {
+        "peak": 57,
+        "generated": 333,
+        "discarded": 0,
+        "dominated": 89,
+        "peakFields": 812,
+        "branches": 53,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 172,
+        "generated": 501,
+        "discarded": 0,
+        "dominated": 0,
+        "peakFields": 2422,
+        "branches": 172,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 46002,
+      "errors": 2,
+      "excess": 1,
+      "compressed": {
+        "peak": 50,
+        "generated": 335,
+        "discarded": 41,
+        "dominated": 105,
+        "peakFields": 700,
+        "branches": 49,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 188,
+        "generated": 525,
+        "discarded": 44,
+        "dominated": 0,
+        "peakFields": 2646,
+        "branches": 188,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 46003,
+      "errors": 2,
+      "excess": 2,
+      "compressed": {
+        "peak": 51,
+        "generated": 308,
+        "discarded": 36,
+        "dominated": 85,
+        "peakFields": 728,
+        "branches": 51,
+        "rows": 4,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 164,
+        "generated": 502,
+        "discarded": 42,
+        "dominated": 0,
+        "peakFields": 2310,
+        "branches": 164,
+        "rows": 4,
+        "t": 7
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 46004,
+      "errors": 2,
+      "excess": 2,
+      "compressed": {
+        "peak": 16,
+        "generated": 87,
+        "discarded": 81,
+        "dominated": 23,
+        "peakFields": 204,
+        "branches": 2,
+        "rows": 3,
+        "t": 7
+      },
+      "unpruned": {
+        "peak": 25,
+        "generated": 97,
+        "discarded": 111,
+        "dominated": 0,
+        "peakFields": 338,
+        "branches": 7,
+        "rows": 3,
+        "t": 7
+      }
+    }
+  ]
+}

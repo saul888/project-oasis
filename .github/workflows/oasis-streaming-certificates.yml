@@ -1,0 +1,26 @@
+name: OASIS streaming change certificates
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/streaming-change-certificates.mjs
+      - scripts/oasis-streaming-certificates-check.mjs
+      - .github/workflows/oasis-streaming-certificates.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_STREAM_RESULTS_PATH="$RUNNER_TEMP/stream.json" node scripts/oasis-streaming-certificates-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: streaming-certificate-evidence
+          path: ${{ runner.temp }}/stream.json
+          retention-days: 30

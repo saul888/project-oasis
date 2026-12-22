@@ -1,0 +1,65 @@
+{
+  "seed": 65060,
+  "shape": "rotated",
+  "phase": 0,
+  "source_view": 0,
+  "depth_view": 4,
+  "truth": [
+    0.48497178615233055,
+    -0.16950308112058138,
+    0.024989347977012483
+  ],
+  "true_cell": [
+    0.4825000000000002,
+    -0.16749999999999982
+  ],
+  "offending_witnesses": [
+    {
+      "witness": [
+        0.5230295317370597,
+        -0.17187638199265384,
+        0.04842952294930568
+      ],
+      "object_local": [
+        0.025233221260946976,
+        -0.028588690788475906,
+        0.023440086658331194
+      ],
+      "occupied_point": [
+        0.5203270313694752,
+        -0.16950370723782066,
+        0.0484295761711582
+      ],
+      "point_error": [
+        0.0027025003675844594,
+        -0.0023726747548331872,
+        -5.32218525223227e-08
+      ],
+      "actual_reflected_point": [
+        0.4496163532513883,
+        -0.1695037203538481,
+        0.048429293082076816
+      ],
+      "actual_reflected_pixel": [
+        69.11327464435675,
+        116.62578176326522
+      ],
+      "actual_reflected_depth": 0.8315707021495516,
+      "reflected_point_inside_uncertainty_box": true,
+      "projection_pixel_lo": [
+        64,
+        112
+      ],
+      "projection_pixel_hi": [
+        69,
+        117
+      ],
+      "window_min_depth": 0.880000193023723,
+      "box_max_depth_plus_pad": 0.8435704722823227,
+      "halo_min_depth": 0.8300107276157249,
+      "frozen_excludes": true,
+      "halo_excludes": false
+    }
+  ],
+  "explanation": "Projected true occupied corner is inside the reflected box, but sampled depth neighborhood reports background. Pixel-footprint free-volume contract fails; halo tested only on this inspected case."
+}

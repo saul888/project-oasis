@@ -1,0 +1,26 @@
+name: OASIS joint change certificates
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/joint-change-certificates.mjs
+      - scripts/oasis-joint-certificates-check.mjs
+      - .github/workflows/oasis-joint-certificates.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: OASIS_JOINT_RESULTS_PATH="$RUNNER_TEMP/joint.json" node scripts/oasis-joint-certificates-check.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-change-evidence
+          path: ${{ runner.temp }}/joint.json
+          retention-days: 30

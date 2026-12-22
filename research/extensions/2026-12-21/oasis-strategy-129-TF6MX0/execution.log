@@ -1,0 +1,231 @@
+pybullet build time: Jan 29 2025 23:17:20
+=== LEARNED MOVEMENT MODEL ===
+{
+  "intercept": -0.06062829577421816,
+  "slope": 0.17712464767540173,
+  "fallback_gain": -0.02700237088313076,
+  "training_scenes": 64,
+  "training_observations": 128,
+  "gain_limits": [
+    -1.35,
+    1.35
+  ]
+}
+=== GENERATE FRESH PHYSICS ===
+Physics: 24/2304
+Physics: 48/2304
+Physics: 72/2304
+Physics: 96/2304
+Physics: 120/2304
+Physics: 144/2304
+Physics: 168/2304
+Physics: 192/2304
+Physics: 216/2304
+Physics: 240/2304
+Physics: 264/2304
+Physics: 288/2304
+Physics: 312/2304
+Physics: 336/2304
+Physics: 360/2304
+Physics: 384/2304
+Physics: 408/2304
+Physics: 432/2304
+Physics: 456/2304
+Physics: 480/2304
+Physics: 504/2304
+Physics: 528/2304
+Physics: 552/2304
+Physics: 576/2304
+Physics: 600/2304
+Physics: 624/2304
+Physics: 648/2304
+Physics: 672/2304
+Physics: 696/2304
+Physics: 720/2304
+Physics: 744/2304
+Physics: 768/2304
+Physics: 792/2304
+Physics: 816/2304
+Physics: 840/2304
+Physics: 864/2304
+Physics: 888/2304
+Physics: 912/2304
+Physics: 936/2304
+Physics: 960/2304
+Physics: 984/2304
+Physics: 1008/2304
+Physics: 1032/2304
+Physics: 1056/2304
+Physics: 1080/2304
+Physics: 1104/2304
+Physics: 1128/2304
+Physics: 1152/2304
+Physics: 1176/2304
+Physics: 1200/2304
+Physics: 1224/2304
+Physics: 1248/2304
+Physics: 1272/2304
+Physics: 1296/2304
+Physics: 1320/2304
+Physics: 1344/2304
+Physics: 1368/2304
+Physics: 1392/2304
+Physics: 1416/2304
+Physics: 1440/2304
+Physics: 1464/2304
+Physics: 1488/2304
+Physics: 1512/2304
+Physics: 1536/2304
+Physics: 1560/2304
+Physics: 1584/2304
+Physics: 1608/2304
+Physics: 1632/2304
+Physics: 1656/2304
+Physics: 1680/2304
+Physics: 1704/2304
+Physics: 1728/2304
+Physics: 1752/2304
+Physics: 1776/2304
+Physics: 1800/2304
+Physics: 1824/2304
+Physics: 1848/2304
+Physics: 1872/2304
+Physics: 1896/2304
+Physics: 1920/2304
+Physics: 1944/2304
+Physics: 1968/2304
+Physics: 1992/2304
+Physics: 2016/2304
+Physics: 2040/2304
+Physics: 2064/2304
+Physics: 2088/2304
+Physics: 2112/2304
+Physics: 2136/2304
+Physics: 2160/2304
+Physics: 2184/2304
+Physics: 2208/2304
+Physics: 2232/2304
+Physics: 2256/2304
+Physics: 2280/2304
+Physics: 2304/2304
+=== EVALUATE NEW STRATEGIES ===
+{
+  "status": "completed_exploratory_experiment",
+  "fresh_physics_executions": 2304,
+  "fresh_scenes": 64,
+  "frozen_model": {
+    "intercept": -0.06062829577421816,
+    "slope": 0.17712464767540173,
+    "fallback_gain": -0.02700237088313076,
+    "training_scenes": 64,
+    "training_observations": 128,
+    "gain_limits": [
+      -1.35,
+      1.35
+    ]
+  },
+  "results": {
+    "normal": {
+      "expected_success_percent": {
+        "nominal": 64.8438,
+        "opposite": 57.0312,
+        "read": 73.4375,
+        "center": 23.0469,
+        "reverse_read": 49.6094,
+        "learned_read": 22.2656,
+        "hidden_first": 73.4375,
+        "original_OASIS": 77.264,
+        "learned_OASIS": 45.2487
+      },
+      "mean_first_grasp_error_mm": {
+        "nominal": 51.5837,
+        "opposite": 53.1585,
+        "read": 34.4396,
+        "center": 44.979,
+        "reverse_read": 62.7522,
+        "learned_read": 43.186
+      },
+      "learned_minus_original": {
+        "difference_pp": -32.015306122448976,
+        "ci95_low_pp": -35.71428571428571,
+        "ci95_high_pp": -28.316326530612244
+      }
+    },
+    "intermediate": {
+      "expected_success_percent": {
+        "nominal": 67.1875,
+        "opposite": 53.125,
+        "read": 56.6406,
+        "center": 23.4375,
+        "reverse_read": 68.3594,
+        "learned_read": 24.2188,
+        "hidden_first": 72.6562,
+        "original_OASIS": 65.7047,
+        "learned_OASIS": 45.5517
+      },
+      "mean_first_grasp_error_mm": {
+        "nominal": 48.5079,
+        "opposite": 56.5345,
+        "read": 55.5466,
+        "center": 45.2696,
+        "reverse_read": 41.2381,
+        "learned_read": 46.8473
+      },
+      "learned_minus_original": {
+        "difference_pp": -20.1530612244898,
+        "ci95_low_pp": -25.765306122448983,
+        "ci95_high_pp": -14.540816326530612
+      }
+    },
+    "degraded": {
+      "expected_success_percent": {
+        "nominal": 69.5312,
+        "opposite": 50.7812,
+        "read": 44.9219,
+        "center": 23.0469,
+        "reverse_read": 78.5156,
+        "learned_read": 25.0,
+        "hidden_first": 72.6562,
+        "original_OASIS": 58.0517,
+        "learned_OASIS": 45.8068
+      },
+      "mean_first_grasp_error_mm": {
+        "nominal": 45.4853,
+        "opposite": 59.2749,
+        "read": 68.1471,
+        "center": 45.1566,
+        "reverse_read": 27.8792,
+        "learned_read": 48.6745
+      },
+      "learned_minus_original": {
+        "difference_pp": -12.244897959183673,
+        "ci95_low_pp": -16.964285714285708,
+        "ci95_high_pp": -7.525510204081631
+      }
+    },
+    "overall": {
+      "expected_success_percent": {
+        "nominal": 67.1875,
+        "opposite": 53.6458,
+        "read": 58.3333,
+        "center": 23.1771,
+        "reverse_read": 65.4948,
+        "learned_read": 23.8281,
+        "hidden_first": 72.9167,
+        "original_OASIS": 67.0068,
+        "learned_OASIS": 45.5357
+      },
+      "learned_minus_original": {
+        "difference_pp": -21.471088435374153,
+        "ci95_low_pp": -25.552721088435383,
+        "ci95_high_pp": -17.47448979591837
+      },
+      "learned_read_minus_original_read": {
+        "difference_pp": -34.50520833333333,
+        "ci95_low_pp": -40.88541666666667,
+        "ci95_high_pp": -28.255208333333332
+      }
+    }
+  }
+}
+STRATEGY GENERATION COMPLETE

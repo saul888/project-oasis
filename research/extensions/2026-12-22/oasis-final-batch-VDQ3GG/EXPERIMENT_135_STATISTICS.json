@@ -1,0 +1,98 @@
+{
+  "adaptive_two": {
+    "point_success_pp": -0.2198,
+    "point_utility_pp": -0.2794,
+    "ci95_success_pp": [
+      -1.5190972222222214,
+      1.694878472222213
+    ],
+    "ci95_utility_pp": [
+      -1.573231336805557,
+      1.6099934895833306
+    ]
+  },
+  "always_hidden": {
+    "point_success_pp": -1.6195,
+    "point_utility_pp": -1.8577,
+    "ci95_success_pp": [
+      -3.732638888888884,
+      1.0850694444444424
+    ],
+    "ci95_utility_pp": [
+      -3.9506076388888713,
+      0.848806423611109
+    ]
+  },
+  "pooled_three": {
+    "point_success_pp": 0.9786,
+    "point_utility_pp": 0.9668,
+    "ci95_success_pp": [
+      -1.6948784722222363,
+      4.167751736111107
+    ],
+    "ci95_utility_pp": [
+      -1.7189995659722297,
+      4.136490885416672
+    ]
+  },
+  "discounted_three": {
+    "point_success_pp": -0.0081,
+    "point_utility_pp": -0.0026,
+    "ci95_success_pp": [
+      -3.3875868055555514,
+      2.3448350694444438
+    ],
+    "ci95_utility_pp": [
+      -3.365060763888882,
+      2.3786024305555724
+    ]
+  },
+  "original": {
+    "point_success_pp": 2.6449,
+    "point_utility_pp": 2.9818,
+    "ci95_success_pp": [
+      -2.4739583333333264,
+      7.383897569444449
+    ],
+    "ci95_utility_pp": [
+      -2.1241427951388854,
+      7.7118164062499845
+    ]
+  },
+  "adaptive_first_only": {
+    "point_success_pp": -0.0122,
+    "point_utility_pp": -0.0129,
+    "ci95_success_pp": [
+      -0.34830729166667596,
+      0.390625
+    ],
+    "ci95_utility_pp": [
+      -0.3537217881944351,
+      0.3854600694444487
+    ]
+  },
+  "adaptive_side_blind": {
+    "point_success_pp": -1.8331,
+    "point_utility_pp": -1.8694,
+    "ci95_success_pp": [
+      -4.254557291666676,
+      0.261501736111117
+    ],
+    "ci95_utility_pp": [
+      -4.269672309027774,
+      0.22608506944444598
+    ]
+  },
+  "adaptive_explore": {
+    "point_success_pp": 0.1688,
+    "point_utility_pp": 0.1942,
+    "ci95_success_pp": [
+      -0.6076388888888842,
+      1.258680555555547
+    ],
+    "ci95_utility_pp": [
+      -0.578342013888874,
+      1.2727539062499935
+    ]
+  }
+}

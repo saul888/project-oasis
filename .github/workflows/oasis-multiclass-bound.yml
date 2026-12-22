@@ -1,0 +1,32 @@
+name: OASIS multiclass reachability
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/multiclass-reachability-bound.mjs
+      - scripts/oasis-multiclass-bound-check.mjs
+      - .github/workflows/oasis-multiclass-bound.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  multiclass:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify multiclass bound and timing
+        run: |
+          set -o pipefail
+          OASIS_MULTICLASS_RESULTS_PATH="$RUNNER_TEMP/multiclass.json" node scripts/oasis-multiclass-bound-check.mjs | tee "$RUNNER_TEMP/multiclass.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: multiclass-bound-evidence
+          path: |
+            ${{ runner.temp }}/multiclass.json
+            ${{ runner.temp }}/multiclass.txt
+          retention-days: 30

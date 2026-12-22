@@ -1,0 +1,2522 @@
+[
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.765625,
+    "probe_rate": 0.265625,
+    "utility": 0.76296875
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.65625,
+    "probe_rate": 0.390625,
+    "utility": 0.65234375
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.546875,
+    "probe_rate": 1.0,
+    "utility": 0.536875
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.65625,
+    "probe_rate": 0.59375,
+    "utility": 0.6503125
+  },
+  {
+    "episode": 0,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.625,
+    "probe_rate": 0.328125,
+    "utility": 0.62171875
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.703125,
+    "probe_rate": 0.171875,
+    "utility": 0.70140625
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.234375,
+    "utility": 0.70078125
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.6875,
+    "probe_rate": 0.0,
+    "utility": 0.6875
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.578125,
+    "probe_rate": 1.0,
+    "utility": 0.568125
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.5625,
+    "utility": 0.713125
+  },
+  {
+    "episode": 1,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.671875,
+    "probe_rate": 0.25,
+    "utility": 0.669375
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.671875,
+    "probe_rate": 0.25,
+    "utility": 0.669375
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.71875,
+    "probe_rate": 0.375,
+    "utility": 0.715
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.640625,
+    "probe_rate": 0.0,
+    "utility": 0.640625
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.546875,
+    "probe_rate": 1.0,
+    "utility": 0.536875
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.578125,
+    "probe_rate": 0.578125,
+    "utility": 0.57234375
+  },
+  {
+    "episode": 2,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.671875,
+    "probe_rate": 0.3125,
+    "utility": 0.66875
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.0625,
+    "utility": 0.79625
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.78125,
+    "probe_rate": 0.15625,
+    "utility": 0.7796875
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.8125,
+    "probe_rate": 0.0,
+    "utility": 0.8125
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.53125,
+    "probe_rate": 1.0,
+    "utility": 0.52125
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.65625,
+    "probe_rate": 0.546875,
+    "utility": 0.65078125
+  },
+  {
+    "episode": 3,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.8125,
+    "probe_rate": 0.15625,
+    "utility": 0.8109375
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.703125,
+    "probe_rate": 0.28125,
+    "utility": 0.7003125
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.265625,
+    "utility": 0.70046875
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.703125,
+    "probe_rate": 0.0,
+    "utility": 0.703125
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.6875,
+    "probe_rate": 1.0,
+    "utility": 0.6775
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.75,
+    "probe_rate": 0.640625,
+    "utility": 0.74359375
+  },
+  {
+    "episode": 4,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.640625,
+    "probe_rate": 0.1875,
+    "utility": 0.63875
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.703125,
+    "probe_rate": 0.109375,
+    "utility": 0.70203125
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.75,
+    "probe_rate": 0.171875,
+    "utility": 0.74828125
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.75,
+    "probe_rate": 0.5,
+    "utility": 0.745
+  },
+  {
+    "episode": 5,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.703125,
+    "probe_rate": 0.234375,
+    "utility": 0.70078125
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.140625,
+    "utility": 0.79546875
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.78125,
+    "probe_rate": 0.125,
+    "utility": 0.78
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.765625,
+    "probe_rate": 0.0,
+    "utility": 0.765625
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.578125,
+    "probe_rate": 1.0,
+    "utility": 0.568125
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.59375,
+    "utility": 0.7128125
+  },
+  {
+    "episode": 6,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.765625,
+    "probe_rate": 0.140625,
+    "utility": 0.76421875
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.203125,
+    "utility": 0.79484375
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.1875,
+    "utility": 0.76375
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.8125,
+    "probe_rate": 0.0,
+    "utility": 0.8125
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.765625,
+    "probe_rate": 0.59375,
+    "utility": 0.7596875
+  },
+  {
+    "episode": 7,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.78125,
+    "probe_rate": 0.21875,
+    "utility": 0.7790625
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.78125,
+    "probe_rate": 0.15625,
+    "utility": 0.7796875
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.75,
+    "probe_rate": 0.171875,
+    "utility": 0.74828125
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.796875,
+    "probe_rate": 0.0,
+    "utility": 0.796875
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.765625,
+    "probe_rate": 0.5625,
+    "utility": 0.76
+  },
+  {
+    "episode": 8,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.734375,
+    "probe_rate": 0.25,
+    "utility": 0.731875
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.734375,
+    "probe_rate": 0.28125,
+    "utility": 0.7315625
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.671875,
+    "probe_rate": 0.28125,
+    "utility": 0.6690625
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.671875,
+    "probe_rate": 0.0,
+    "utility": 0.671875
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.546875,
+    "probe_rate": 1.0,
+    "utility": 0.536875
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.640625,
+    "probe_rate": 0.5625,
+    "utility": 0.635
+  },
+  {
+    "episode": 9,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.703125,
+    "probe_rate": 0.171875,
+    "utility": 0.70140625
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.765625,
+    "probe_rate": 0.234375,
+    "utility": 0.76328125
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.71875,
+    "probe_rate": 0.09375,
+    "utility": 0.7178125
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.71875,
+    "probe_rate": 1.0,
+    "utility": 0.70875
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.5,
+    "probe_rate": 1.0,
+    "utility": 0.49
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.765625,
+    "probe_rate": 0.5625,
+    "utility": 0.76
+  },
+  {
+    "episode": 10,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.65625,
+    "probe_rate": 0.125,
+    "utility": 0.655
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.171875,
+    "utility": 0.71703125
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.640625,
+    "probe_rate": 0.21875,
+    "utility": 0.6384375
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.671875,
+    "probe_rate": 0.0,
+    "utility": 0.671875
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.625,
+    "probe_rate": 0.703125,
+    "utility": 0.61796875
+  },
+  {
+    "episode": 11,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.671875,
+    "probe_rate": 0.21875,
+    "utility": 0.6696875
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.734375,
+    "probe_rate": 0.25,
+    "utility": 0.731875
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.296875,
+    "utility": 0.70015625
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.65625,
+    "probe_rate": 0.0,
+    "utility": 0.65625
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.625,
+    "probe_rate": 0.5625,
+    "utility": 0.619375
+  },
+  {
+    "episode": 12,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.203125,
+    "utility": 0.71671875
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.109375,
+    "utility": 0.71765625
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.71875,
+    "probe_rate": 0.203125,
+    "utility": 0.71671875
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.515625,
+    "utility": 0.71359375
+  },
+  {
+    "episode": 13,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.171875,
+    "utility": 0.71703125
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.109375,
+    "utility": 0.71765625
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.15625,
+    "utility": 0.7640625
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.75,
+    "probe_rate": 0.0,
+    "utility": 0.75
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.734375,
+    "probe_rate": 0.453125,
+    "utility": 0.72984375
+  },
+  {
+    "episode": 14,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.75,
+    "probe_rate": 0.140625,
+    "utility": 0.74859375
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.125,
+    "utility": 0.7175
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.6875,
+    "probe_rate": 0.25,
+    "utility": 0.685
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.71875,
+    "probe_rate": 0.0,
+    "utility": 0.71875
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.578125,
+    "probe_rate": 1.0,
+    "utility": 0.568125
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.6875,
+    "probe_rate": 0.5625,
+    "utility": 0.681875
+  },
+  {
+    "episode": 15,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.6875,
+    "probe_rate": 0.25,
+    "utility": 0.685
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.828125,
+    "probe_rate": 0.25,
+    "utility": 0.825625
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.8125,
+    "probe_rate": 0.25,
+    "utility": 0.81
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.75,
+    "probe_rate": 0.0,
+    "utility": 0.75
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.75,
+    "probe_rate": 1.0,
+    "utility": 0.74
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.734375,
+    "probe_rate": 0.546875,
+    "utility": 0.72890625
+  },
+  {
+    "episode": 16,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.8125,
+    "probe_rate": 0.15625,
+    "utility": 0.8109375
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.125,
+    "utility": 0.7175
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.1875,
+    "utility": 0.70125
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.671875,
+    "probe_rate": 0.5625,
+    "utility": 0.66625
+  },
+  {
+    "episode": 17,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.234375,
+    "utility": 0.71640625
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.28125,
+    "utility": 0.7940625
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.296875,
+    "utility": 0.76265625
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.75,
+    "probe_rate": 0.0,
+    "utility": 0.75
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.734375,
+    "probe_rate": 1.0,
+    "utility": 0.724375
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.4375,
+    "probe_rate": 1.0,
+    "utility": 0.4275
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.78125,
+    "probe_rate": 0.546875,
+    "utility": 0.77578125
+  },
+  {
+    "episode": 18,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.671875,
+    "probe_rate": 0.25,
+    "utility": 0.669375
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.609375,
+    "probe_rate": 0.21875,
+    "utility": 0.6071875
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.609375,
+    "probe_rate": 0.234375,
+    "utility": 0.60703125
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.625,
+    "probe_rate": 0.0,
+    "utility": 0.625
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.53125,
+    "probe_rate": 1.0,
+    "utility": 0.52125
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.59375,
+    "probe_rate": 0.578125,
+    "utility": 0.58796875
+  },
+  {
+    "episode": 19,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.640625,
+    "probe_rate": 0.21875,
+    "utility": 0.6384375
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.125,
+    "utility": 0.795625
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.25,
+    "utility": 0.763125
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.765625,
+    "probe_rate": 0.0,
+    "utility": 0.765625
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.578125,
+    "utility": 0.71296875
+  },
+  {
+    "episode": 20,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.21875,
+    "utility": 0.7165625
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.6875,
+    "probe_rate": 0.09375,
+    "utility": 0.6865625
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.21875,
+    "utility": 0.7009375
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.703125,
+    "probe_rate": 0.0,
+    "utility": 0.703125
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.734375,
+    "probe_rate": 0.46875,
+    "utility": 0.7296875
+  },
+  {
+    "episode": 21,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.203125,
+    "utility": 0.71671875
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.375,
+    "utility": 0.793125
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.3125,
+    "utility": 0.7625
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.71875,
+    "probe_rate": 0.0,
+    "utility": 0.71875
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.703125,
+    "probe_rate": 0.59375,
+    "utility": 0.6971875
+  },
+  {
+    "episode": 22,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.703125,
+    "probe_rate": 0.234375,
+    "utility": 0.70078125
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.703125,
+    "probe_rate": 0.125,
+    "utility": 0.701875
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.6875,
+    "probe_rate": 0.1875,
+    "utility": 0.685625
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.671875,
+    "probe_rate": 0.625,
+    "utility": 0.665625
+  },
+  {
+    "episode": 23,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.734375,
+    "probe_rate": 0.203125,
+    "utility": 0.73234375
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.734375,
+    "probe_rate": 0.203125,
+    "utility": 0.73234375
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.734375,
+    "probe_rate": 0.15625,
+    "utility": 0.7328125
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.71875,
+    "probe_rate": 0.0,
+    "utility": 0.71875
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.53125,
+    "utility": 0.7134375
+  },
+  {
+    "episode": 24,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.171875,
+    "utility": 0.71703125
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.75,
+    "probe_rate": 0.09375,
+    "utility": 0.7490625
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.25,
+    "utility": 0.763125
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.796875,
+    "probe_rate": 0.0,
+    "utility": 0.796875
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.703125,
+    "probe_rate": 1.0,
+    "utility": 0.693125
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.734375,
+    "probe_rate": 0.5,
+    "utility": 0.729375
+  },
+  {
+    "episode": 25,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.734375,
+    "probe_rate": 0.234375,
+    "utility": 0.73203125
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.796875,
+    "probe_rate": 0.21875,
+    "utility": 0.7946875
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.234375,
+    "utility": 0.70078125
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.765625,
+    "probe_rate": 0.0,
+    "utility": 0.765625
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.546875,
+    "probe_rate": 1.0,
+    "utility": 0.536875
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.671875,
+    "probe_rate": 1.0,
+    "utility": 0.661875
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.546875,
+    "utility": 0.71328125
+  },
+  {
+    "episode": 26,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.75,
+    "probe_rate": 0.25,
+    "utility": 0.7475
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.671875,
+    "probe_rate": 0.09375,
+    "utility": 0.6709375
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.671875,
+    "probe_rate": 0.1875,
+    "utility": 0.67
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.703125,
+    "probe_rate": 0.0,
+    "utility": 0.703125
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.578125,
+    "probe_rate": 1.0,
+    "utility": 0.568125
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.625,
+    "probe_rate": 0.59375,
+    "utility": 0.6190625
+  },
+  {
+    "episode": 27,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.65625,
+    "probe_rate": 0.171875,
+    "utility": 0.65453125
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.71875,
+    "probe_rate": 0.171875,
+    "utility": 0.71703125
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.75,
+    "probe_rate": 0.3125,
+    "utility": 0.746875
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.703125,
+    "probe_rate": 0.0,
+    "utility": 0.703125
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.625,
+    "probe_rate": 1.0,
+    "utility": 0.615
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.5,
+    "utility": 0.71375
+  },
+  {
+    "episode": 28,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.21875,
+    "utility": 0.7165625
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.78125,
+    "probe_rate": 0.328125,
+    "utility": 0.77796875
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.28125,
+    "utility": 0.7003125
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.75,
+    "probe_rate": 0.0,
+    "utility": 0.75
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.640625,
+    "probe_rate": 1.0,
+    "utility": 0.630625
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.578125,
+    "probe_rate": 1.0,
+    "utility": 0.568125
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.71875,
+    "probe_rate": 0.578125,
+    "utility": 0.71296875
+  },
+  {
+    "episode": 29,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.734375,
+    "probe_rate": 0.25,
+    "utility": 0.731875
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_pooled",
+    "success": 0.75,
+    "probe_rate": 0.125,
+    "utility": 0.74875
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "side_specific",
+    "success": 0.703125,
+    "probe_rate": 0.109375,
+    "utility": 0.70203125
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_hidden",
+    "success": 0.734375,
+    "probe_rate": 0.0,
+    "utility": 0.734375
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_read",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "always_reverse",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "original",
+    "success": 0.734375,
+    "probe_rate": 0.53125,
+    "utility": 0.7290625
+  },
+  {
+    "episode": 30,
+    "group": "primary",
+    "start": "high",
+    "policy": "pooled_static",
+    "success": 0.71875,
+    "probe_rate": 0.1875,
+    "utility": 0.716875
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_pooled",
+    "success": 0.65625,
+    "probe_rate": 0.234375,
+    "utility": 0.65390625
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "side_specific",
+    "success": 0.65625,
+    "probe_rate": 0.234375,
+    "utility": 0.65390625
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_hidden",
+    "success": 0.671875,
+    "probe_rate": 0.0,
+    "utility": 0.671875
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_read",
+    "success": 0.609375,
+    "probe_rate": 1.0,
+    "utility": 0.599375
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "always_reverse",
+    "success": 0.59375,
+    "probe_rate": 1.0,
+    "utility": 0.58375
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "original",
+    "success": 0.671875,
+    "probe_rate": 0.53125,
+    "utility": 0.6665625
+  },
+  {
+    "episode": 31,
+    "group": "primary",
+    "start": "low",
+    "policy": "pooled_static",
+    "success": 0.65625,
+    "probe_rate": 0.21875,
+    "utility": 0.6540625
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.8125,
+    "probe_rate": 0.171875,
+    "utility": 0.81078125
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.8125,
+    "probe_rate": 0.1875,
+    "utility": 0.810625
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.8125,
+    "probe_rate": 0.0,
+    "utility": 0.8125
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.734375,
+    "probe_rate": 1.0,
+    "utility": 0.724375
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.78125,
+    "probe_rate": 0.5,
+    "utility": 0.77625
+  },
+  {
+    "episode": 32,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.75,
+    "probe_rate": 0.15625,
+    "utility": 0.7484375
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.75,
+    "probe_rate": 0.1875,
+    "utility": 0.748125
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.71875,
+    "probe_rate": 0.203125,
+    "utility": 0.71671875
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.71875,
+    "probe_rate": 0.0,
+    "utility": 0.71875
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.65625,
+    "probe_rate": 1.0,
+    "utility": 0.64625
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.53125,
+    "probe_rate": 1.0,
+    "utility": 0.52125
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.75,
+    "probe_rate": 0.59375,
+    "utility": 0.7440625
+  },
+  {
+    "episode": 33,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.703125,
+    "probe_rate": 0.203125,
+    "utility": 0.70109375
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.75,
+    "probe_rate": 0.265625,
+    "utility": 0.74734375
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.65625,
+    "probe_rate": 0.09375,
+    "utility": 0.6553125
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.65625,
+    "probe_rate": 0.0,
+    "utility": 0.65625
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.75,
+    "probe_rate": 1.0,
+    "utility": 0.74
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.453125,
+    "probe_rate": 1.0,
+    "utility": 0.443125
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.703125,
+    "probe_rate": 0.578125,
+    "utility": 0.69734375
+  },
+  {
+    "episode": 34,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.625,
+    "probe_rate": 0.109375,
+    "utility": 0.62390625
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.78125,
+    "probe_rate": 0.203125,
+    "utility": 0.77921875
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.796875,
+    "probe_rate": 0.234375,
+    "utility": 0.79453125
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.765625,
+    "probe_rate": 0.0,
+    "utility": 0.765625
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.78125,
+    "probe_rate": 1.0,
+    "utility": 0.77125
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.4375,
+    "probe_rate": 1.0,
+    "utility": 0.4275
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.828125,
+    "probe_rate": 0.59375,
+    "utility": 0.8221875
+  },
+  {
+    "episode": 35,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.703125,
+    "probe_rate": 0.21875,
+    "utility": 0.7009375
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.6875,
+    "probe_rate": 0.140625,
+    "utility": 0.68609375
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.734375,
+    "probe_rate": 0.265625,
+    "utility": 0.73171875
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.71875,
+    "probe_rate": 0.0,
+    "utility": 0.71875
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.796875,
+    "probe_rate": 1.0,
+    "utility": 0.786875
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.796875,
+    "probe_rate": 0.671875,
+    "utility": 0.79015625
+  },
+  {
+    "episode": 36,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.625,
+    "probe_rate": 0.265625,
+    "utility": 0.62234375
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.59375,
+    "probe_rate": 0.171875,
+    "utility": 0.59203125
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.625,
+    "probe_rate": 0.3125,
+    "utility": 0.621875
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.625,
+    "probe_rate": 0.0,
+    "utility": 0.625
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.6875,
+    "probe_rate": 1.0,
+    "utility": 0.6775
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.4375,
+    "probe_rate": 1.0,
+    "utility": 0.4275
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.6875,
+    "probe_rate": 0.5625,
+    "utility": 0.681875
+  },
+  {
+    "episode": 37,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.578125,
+    "probe_rate": 0.28125,
+    "utility": 0.5753125
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.640625,
+    "probe_rate": 0.1875,
+    "utility": 0.63875
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.78125,
+    "probe_rate": 0.453125,
+    "utility": 0.77671875
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.625,
+    "probe_rate": 0.0,
+    "utility": 0.625
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.828125,
+    "probe_rate": 1.0,
+    "utility": 0.818125
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.375,
+    "probe_rate": 1.0,
+    "utility": 0.365
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.796875,
+    "probe_rate": 0.671875,
+    "utility": 0.79015625
+  },
+  {
+    "episode": 38,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.546875,
+    "probe_rate": 0.28125,
+    "utility": 0.5440625
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_pooled",
+    "success": 0.78125,
+    "probe_rate": 0.140625,
+    "utility": 0.77984375
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "side_specific",
+    "success": 0.765625,
+    "probe_rate": 0.109375,
+    "utility": 0.76453125
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_hidden",
+    "success": 0.765625,
+    "probe_rate": 0.0,
+    "utility": 0.765625
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_read",
+    "success": 0.734375,
+    "probe_rate": 1.0,
+    "utility": 0.724375
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "always_reverse",
+    "success": 0.515625,
+    "probe_rate": 1.0,
+    "utility": 0.505625
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "original",
+    "success": 0.796875,
+    "probe_rate": 0.453125,
+    "utility": 0.79234375
+  },
+  {
+    "episode": 39,
+    "group": "control",
+    "start": "normal",
+    "policy": "pooled_static",
+    "success": 0.734375,
+    "probe_rate": 0.125,
+    "utility": 0.733125
+  }
+]

@@ -1,0 +1,32 @@
+name: OASIS complementary probes
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/complementary-probes.mjs
+      - scripts/oasis-complementary-check.mjs
+      - .github/workflows/oasis-complementary.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complementary:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify multi-probe planning
+        run: |
+          set -o pipefail
+          OASIS_COMPLEMENTARY_RESULTS_PATH="$RUNNER_TEMP/complementary.json" node scripts/oasis-complementary-check.mjs | tee "$RUNNER_TEMP/complementary.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complementary-probe-evidence
+          path: |
+            ${{ runner.temp }}/complementary.json
+            ${{ runner.temp }}/complementary.txt
+          retention-days: 30

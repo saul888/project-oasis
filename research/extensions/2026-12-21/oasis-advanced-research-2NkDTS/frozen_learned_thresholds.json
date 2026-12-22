@@ -1,0 +1,9 @@
+{
+  "global": 0.63,
+  "environment": {
+    "baseline": 0.71,
+    "noise_only": 0.56,
+    "camera_only": 0.71,
+    "combined": 0.56
+  }
+}

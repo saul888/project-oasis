@@ -1,0 +1,11 @@
+{
+  "intercept": -0.06062829577421816,
+  "slope": 0.17712464767540173,
+  "fallback_gain": -0.02700237088313076,
+  "training_scenes": 64,
+  "training_observations": 128,
+  "gain_limits": [
+    -1.35,
+    1.35
+  ]
+}

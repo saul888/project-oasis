@@ -1,0 +1,2081 @@
+{
+  "cases": 80,
+  "repeatedChecks": 3648,
+  "oldChecks": 1920,
+  "enumeratedChecks": 1728,
+  "sideChecks": 3648,
+  "rows": [
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 4,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 8,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 10
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 7,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 8,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 10
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 2171476,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 8,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 10
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 8,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 10
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 4,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 9,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 14
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 11,
+        "joins": 5,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 12
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 2353997,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 11,
+        "joins": 5,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 12
+      }
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 9,
+        "joins": 4,
+        "cells": 70
+      },
+      "refStats": {
+        "calls": 8
+      },
+      "oldStats": {
+        "transitions": 14
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 2,
+      "scoreSpan": 4,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 22,
+        "joins": 8,
+        "cells": 280
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 18
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 2,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 14,
+        "cells": 280
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 28
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 2,
+      "scoreSpan": 1684266,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 14,
+        "cells": 280
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 28
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 2,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 22,
+        "joins": 8,
+        "cells": 280
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 18
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 3,
+      "scoreSpan": 4,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 58,
+        "joins": 28,
+        "cells": 420
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 88
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 3,
+      "scoreSpan": 12,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 65,
+        "joins": 32,
+        "cells": 420
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 74
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 3,
+      "scoreSpan": 918027,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 65,
+        "joins": 32,
+        "cells": 420
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 74
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 3,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 58,
+        "joins": 28,
+        "cells": 420
+      },
+      "refStats": {
+        "calls": 13
+      },
+      "oldStats": {
+        "transitions": 102
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 4,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 75,
+        "joins": 37,
+        "cells": 630
+      },
+      "refStats": {
+        "calls": 18
+      },
+      "oldStats": {
+        "transitions": 70
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "signed",
+      "stress": false,
+      "errors": 2,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 8,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 67,
+        "joins": 31,
+        "cells": 630
+      },
+      "refStats": {
+        "calls": 20
+      },
+      "oldStats": {
+        "transitions": 76
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "wide",
+      "stress": false,
+      "errors": 2,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 2197056,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 67,
+        "joins": 31,
+        "cells": 630
+      },
+      "refStats": {
+        "calls": 20
+      },
+      "oldStats": {
+        "transitions": 80
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 15,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 75,
+        "joins": 37,
+        "cells": 630
+      },
+      "refStats": {
+        "calls": 17
+      },
+      "oldStats": {
+        "transitions": 80
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "unit",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 4,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 81,
+        "joins": 32,
+        "cells": 840
+      },
+      "refStats": {
+        "calls": 20
+      },
+      "oldStats": {
+        "transitions": 100
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "signed",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 6,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 87,
+        "joins": 40,
+        "cells": 840
+      },
+      "refStats": {
+        "calls": 17
+      },
+      "oldStats": {
+        "transitions": 100
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "wide",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 1482060,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 87,
+        "joins": 40,
+        "cells": 840
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 100
+      }
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "power",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 15,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 81,
+        "joins": 32,
+        "cells": 840
+      },
+      "refStats": {
+        "calls": 21
+      },
+      "oldStats": {
+        "transitions": 108
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 6,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 15,
+        "joins": 6,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 26
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 16,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 20,
+        "joins": 9,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 22
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 3425625,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 20,
+        "joins": 9,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 22
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 63,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 15,
+        "joins": 6,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 26
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 6,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 33,
+        "joins": 14,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 48
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 11,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 34,
+        "joins": 15,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 60
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 2530026,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 34,
+        "joins": 15,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 60
+      }
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 63,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 33,
+        "joins": 14,
+        "cells": 126
+      },
+      "refStats": {
+        "calls": 12
+      },
+      "oldStats": {
+        "transitions": 48
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 6,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 52,
+        "joins": 24,
+        "cells": 756
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 56
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "signed",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 7,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 52,
+        "joins": 24,
+        "cells": 756
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 56
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "wide",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 3129150,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 52,
+        "joins": 24,
+        "cells": 756
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 56
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 3,
+      "scoreSpan": 63,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 52,
+        "joins": 24,
+        "cells": 756
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 56
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 6,
+      "fastMs": 1,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 47,
+        "joins": 9,
+        "cells": 1008
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 66
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 16,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 89,
+        "joins": 43,
+        "cells": 1008
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 106
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 2876717,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 89,
+        "joins": 43,
+        "cells": 1008
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 106
+      }
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 4,
+      "scoreSpan": 63,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 47,
+        "joins": 9,
+        "cells": 1008
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 68
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 6,
+      "scoreSpan": 6,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 77,
+        "joins": 29,
+        "cells": 2268
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 74
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "signed",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 6,
+      "scoreSpan": 18,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 75,
+        "joins": 29,
+        "cells": 2268
+      },
+      "refStats": {
+        "calls": 36
+      },
+      "oldStats": {
+        "transitions": 78
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "wide",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 6,
+      "scoreSpan": 2832672,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 75,
+        "joins": 29,
+        "cells": 2268
+      },
+      "refStats": {
+        "calls": 31
+      },
+      "oldStats": {
+        "transitions": 84
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 6,
+      "scoreSpan": 63,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 77,
+        "joins": 29,
+        "cells": 2268
+      },
+      "refStats": {
+        "calls": 24
+      },
+      "oldStats": {
+        "transitions": 74
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "unit",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 11,
+      "scoreSpan": 6,
+      "fastMs": 1,
+      "refMs": 3,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 232,
+        "joins": 91,
+        "cells": 4158
+      },
+      "refStats": {
+        "calls": 36
+      },
+      "oldStats": {
+        "transitions": 296
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "signed",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 11,
+      "scoreSpan": 14,
+      "fastMs": 0,
+      "refMs": 3,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 193,
+        "joins": 51,
+        "cells": 4158
+      },
+      "refStats": {
+        "calls": 36
+      },
+      "oldStats": {
+        "transitions": 156
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "wide",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 11,
+      "scoreSpan": 2223409,
+      "fastMs": 1,
+      "refMs": 2,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 193,
+        "joins": 51,
+        "cells": 4158
+      },
+      "refStats": {
+        "calls": 36
+      },
+      "oldStats": {
+        "transitions": 158
+      }
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "power",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 11,
+      "scoreSpan": 63,
+      "fastMs": 1,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 232,
+        "joins": 91,
+        "cells": 4158
+      },
+      "refStats": {
+        "calls": 31
+      },
+      "oldStats": {
+        "transitions": 308
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 13,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 32
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 24,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 13,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 32
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 3815518,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 13,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 32
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 57001,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 255,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 28,
+        "joins": 13,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 32
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 20,
+        "joins": 8,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 26
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 23,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 22,
+        "joins": 8,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 38
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 3974210,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 22,
+        "joins": 8,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 38
+      }
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 1,
+      "seed": 57004,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 255,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 20,
+        "joins": 8,
+        "cells": 198
+      },
+      "refStats": {
+        "calls": 16
+      },
+      "oldStats": {
+        "transitions": 26
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 0,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 25,
+        "joins": 10,
+        "cells": 396
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 38
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "signed",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 27,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 26,
+        "joins": 12,
+        "cells": 396
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 34
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "wide",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 2803783,
+      "fastMs": 1,
+      "refMs": 0,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 26,
+        "joins": 12,
+        "cells": 396
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 34
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 57002,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 0,
+      "branches": 1,
+      "scoreSpan": 255,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 25,
+        "joins": 10,
+        "cells": 396
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 38
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 2,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 156,
+        "joins": 27,
+        "cells": 2772
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 414
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 26,
+      "fastMs": 1,
+      "refMs": 1,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 332,
+        "joins": 143,
+        "cells": 2772
+      },
+      "refStats": {
+        "calls": 22
+      },
+      "oldStats": {
+        "transitions": 600
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 3970569,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 332,
+        "joins": 143,
+        "cells": 2772
+      },
+      "refStats": {
+        "calls": 20
+      },
+      "oldStats": {
+        "transitions": 634
+      }
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 1,
+      "seed": 57005,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 255,
+      "fastMs": 0,
+      "refMs": 2,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 156,
+        "joins": 27,
+        "cells": 2772
+      },
+      "refStats": {
+        "calls": 32
+      },
+      "oldStats": {
+        "transitions": 634
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "unit",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 4,
+      "scoreSpan": 8,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 72,
+        "joins": 28,
+        "cells": 2376
+      },
+      "refStats": {
+        "calls": 40
+      },
+      "oldStats": {
+        "transitions": 88
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "signed",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 4,
+      "scoreSpan": 32,
+      "fastMs": 0,
+      "refMs": 2,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 65,
+        "joins": 20,
+        "cells": 2376
+      },
+      "refStats": {
+        "calls": 48
+      },
+      "oldStats": {
+        "transitions": 58
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "wide",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 4,
+      "scoreSpan": 4792048,
+      "fastMs": 1,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 65,
+        "joins": 20,
+        "cells": 2376
+      },
+      "refStats": {
+        "calls": 48
+      },
+      "oldStats": {
+        "transitions": 58
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 57003,
+      "family": "power",
+      "stress": false,
+      "errors": 0,
+      "excess": 0,
+      "branches": 4,
+      "scoreSpan": 255,
+      "fastMs": 0,
+      "refMs": 1,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 72,
+        "joins": 28,
+        "cells": 2376
+      },
+      "refStats": {
+        "calls": 40
+      },
+      "oldStats": {
+        "transitions": 88
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "unit",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 17,
+      "scoreSpan": 8,
+      "fastMs": 1,
+      "refMs": 4,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 388,
+        "joins": 134,
+        "cells": 10098
+      },
+      "refStats": {
+        "calls": 40
+      },
+      "oldStats": {
+        "transitions": 398
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "signed",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 17,
+      "scoreSpan": 24,
+      "fastMs": 1,
+      "refMs": 3,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 414,
+        "joins": 151,
+        "cells": 10098
+      },
+      "refStats": {
+        "calls": 40
+      },
+      "oldStats": {
+        "transitions": 440
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "wide",
+      "stress": false,
+      "errors": 2,
+      "excess": 1,
+      "branches": 17,
+      "scoreSpan": 4966928,
+      "fastMs": 1,
+      "refMs": 5,
+      "oldMs": 0,
+      "fastStats": {
+        "transitions": 414,
+        "joins": 151,
+        "cells": 10098
+      },
+      "refStats": {
+        "calls": 48
+      },
+      "oldStats": {
+        "transitions": 440
+      }
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 1,
+      "seed": 57006,
+      "family": "power",
+      "stress": false,
+      "errors": 1,
+      "excess": 1,
+      "branches": 17,
+      "scoreSpan": 255,
+      "fastMs": 1,
+      "refMs": 2,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 388,
+        "joins": 134,
+        "cells": 10098
+      },
+      "refStats": {
+        "calls": 40
+      },
+      "oldStats": {
+        "transitions": 428
+      }
+    },
+    {
+      "n": 16,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "unit",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 16,
+      "fastMs": 0,
+      "refMs": 4,
+      "oldMs": 1,
+      "fastStats": {
+        "transitions": 438,
+        "joins": 144,
+        "cells": 1292
+      },
+      "refStats": {
+        "calls": 64
+      },
+      "oldStats": {
+        "transitions": 1032
+      }
+    },
+    {
+      "n": 16,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "wide",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 8033374,
+      "fastMs": 1,
+      "refMs": 5,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 429,
+        "joins": 170,
+        "cells": 1292
+      },
+      "refStats": {
+        "calls": 64
+      },
+      "oldStats": null
+    },
+    {
+      "n": 32,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "unit",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 32,
+      "fastMs": 1,
+      "refMs": 35,
+      "oldMs": 9,
+      "fastStats": {
+        "transitions": 1658,
+        "joins": 291,
+        "cells": 4620
+      },
+      "refStats": {
+        "calls": 128
+      },
+      "oldStats": {
+        "transitions": 8198
+      }
+    },
+    {
+      "n": 32,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "wide",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 1,
+      "scoreSpan": 14185132,
+      "fastMs": 2,
+      "refMs": 16,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 1819,
+        "joins": 469,
+        "cells": 4620
+      },
+      "refStats": {
+        "calls": 79
+      },
+      "oldStats": null
+    },
+    {
+      "n": 64,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "unit",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 6,
+      "scoreSpan": 64,
+      "fastMs": 16,
+      "refMs": 143,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 21342,
+        "joins": 4744,
+        "cells": 104520
+      },
+      "refStats": {
+        "calls": 149
+      },
+      "oldStats": null
+    },
+    {
+      "n": 64,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "wide",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 6,
+      "scoreSpan": 31939142,
+      "fastMs": 15,
+      "refMs": 150,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 18635,
+        "joins": 3021,
+        "cells": 104520
+      },
+      "refStats": {
+        "calls": 148
+      },
+      "oldStats": null
+    },
+    {
+      "n": 128,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "unit",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 128,
+      "fastMs": 55,
+      "refMs": 1938,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 20631,
+        "joins": 1162,
+        "cells": 473172
+      },
+      "refStats": {
+        "calls": 512
+      },
+      "oldStats": null
+    },
+    {
+      "n": 128,
+      "E": 1,
+      "B": 1,
+      "seed": 57901,
+      "family": "wide",
+      "stress": true,
+      "errors": 1,
+      "excess": 1,
+      "branches": 7,
+      "scoreSpan": 64336415,
+      "fastMs": 63,
+      "refMs": 1169,
+      "oldMs": null,
+      "fastStats": {
+        "transitions": 81263,
+        "joins": 7502,
+        "cells": 473172
+      },
+      "refStats": {
+        "calls": 299
+      },
+      "oldStats": null
+    }
+  ],
+  "sourceCommit": "f8824b4f189980e0a49346c78fd1bf9601434684",
+  "trackerBlob": "bca085e763c6202df5cbb8252ab61da9be3e10b1",
+  "previousOracleBlob": "03ba1294c2ba6273d1d012f799613c35087d49f6",
+  "environment": "Isolated JS module-body execution, Date.now, fixed order; single timing per trial; stress structured sparse histories, no physical/CI tests"
+}

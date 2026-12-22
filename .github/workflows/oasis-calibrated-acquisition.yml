@@ -1,0 +1,32 @@
+name: OASIS calibrated acquisition comparison
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/calibrated_acquisition.py
+      - .github/workflows/oasis-calibrated-acquisition.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  threshold:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Select threshold on development sequences and compare
+        run: |
+          set -o pipefail
+          OPENBLAS_NUM_THREADS=1 python experiments/external-pybullet/calibrated_acquisition.py --output "$RUNNER_TEMP/threshold.json" | tee "$RUNNER_TEMP/threshold.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calibrated-acquisition-evidence
+          path: |
+            ${{ runner.temp }}/threshold.json
+            ${{ runner.temp }}/threshold.txt
+          retention-days: 30

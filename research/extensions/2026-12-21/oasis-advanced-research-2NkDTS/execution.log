@@ -1,0 +1,192 @@
+pybullet build time: Jan 29 2025 23:17:20
+
+=== PHASE 2: DIAGNOSTIC AND TRAINING ===
+
+=== TRAINING: 768 EXECUTIONS ===
+training: 24/768
+training: 48/768
+training: 72/768
+training: 96/768
+training: 120/768
+training: 144/768
+training: 168/768
+training: 192/768
+training: 216/768
+training: 240/768
+training: 264/768
+training: 288/768
+training: 312/768
+training: 336/768
+training: 360/768
+training: 384/768
+training: 408/768
+training: 432/768
+training: 456/768
+training: 480/768
+training: 504/768
+training: 528/768
+training: 552/768
+training: 576/768
+training: 600/768
+training: 624/768
+training: 648/768
+training: 672/768
+training: 696/768
+training: 720/768
+training: 744/768
+training: 768/768
+
+=== PHASE 3: LEARN DECISION THRESHOLDS ===
+{
+  "global": 0.63,
+  "environment": {
+    "baseline": 0.71,
+    "noise_only": 0.56,
+    "camera_only": 0.71,
+    "combined": 0.56
+  }
+}
+
+=== PHASE 4: INDEPENDENT TEST DATA ===
+
+=== HELDOUT: 1536 EXECUTIONS ===
+heldout: 24/1536
+heldout: 48/1536
+heldout: 72/1536
+heldout: 96/1536
+heldout: 120/1536
+heldout: 144/1536
+heldout: 168/1536
+heldout: 192/1536
+heldout: 216/1536
+heldout: 240/1536
+heldout: 264/1536
+heldout: 288/1536
+heldout: 312/1536
+heldout: 336/1536
+heldout: 360/1536
+heldout: 384/1536
+heldout: 408/1536
+heldout: 432/1536
+heldout: 456/1536
+heldout: 480/1536
+heldout: 504/1536
+heldout: 528/1536
+heldout: 552/1536
+heldout: 576/1536
+heldout: 600/1536
+heldout: 624/1536
+heldout: 648/1536
+heldout: 672/1536
+heldout: 696/1536
+heldout: 720/1536
+heldout: 744/1536
+heldout: 768/1536
+heldout: 792/1536
+heldout: 816/1536
+heldout: 840/1536
+heldout: 864/1536
+heldout: 888/1536
+heldout: 912/1536
+heldout: 936/1536
+heldout: 960/1536
+heldout: 984/1536
+heldout: 1008/1536
+heldout: 1032/1536
+heldout: 1056/1536
+heldout: 1080/1536
+heldout: 1104/1536
+heldout: 1128/1536
+heldout: 1152/1536
+heldout: 1176/1536
+heldout: 1200/1536
+heldout: 1224/1536
+heldout: 1248/1536
+heldout: 1272/1536
+heldout: 1296/1536
+heldout: 1320/1536
+heldout: 1344/1536
+heldout: 1368/1536
+heldout: 1392/1536
+heldout: 1416/1536
+heldout: 1440/1536
+heldout: 1464/1536
+heldout: 1488/1536
+heldout: 1512/1536
+heldout: 1536/1536
+
+=== PHASE 5: STATISTICAL ANALYSIS ===
+
+=== FINAL HELD-OUT SUCCESS RATES ===
+
+BASELINE
+  always_probe              73.05%
+  always_hidden             71.09%
+  original_OASIS            76.13%
+  learned_global            76.06%
+  learned_environment       75.78%
+
+NOISE_ONLY
+  always_probe              72.66%
+  always_hidden             72.27%
+  original_OASIS            76.79%
+  learned_global            76.61%
+  learned_environment       76.82%
+
+CAMERA_ONLY
+  always_probe              73.05%
+  always_hidden             71.09%
+  original_OASIS            76.13%
+  learned_global            76.06%
+  learned_environment       75.78%
+
+COMBINED
+  always_probe              72.66%
+  always_hidden             72.27%
+  original_OASIS            76.79%
+  learned_global            76.61%
+  learned_environment       76.82%
+
+OVERALL
+  always_probe              72.85%
+  always_hidden             71.68%
+  original_OASIS            76.46%
+  learned_global            76.33%
+  learned_environment       76.30%
+
+=== OVERALL PAIRED CONFIDENCE INTERVALS ===
+{
+  "learned_global_minus_original_OASIS": {
+    "difference_pp": -0.1295,
+    "ci95_low_pp": -0.4314,
+    "ci95_high_pp": 0.1403
+  },
+  "learned_global_minus_always_probe": {
+    "difference_pp": 3.4818,
+    "ci95_low_pp": 1.9938,
+    "ci95_high_pp": 5.141
+  },
+  "learned_global_minus_always_hidden": {
+    "difference_pp": 4.6536,
+    "ci95_low_pp": 0.9216,
+    "ci95_high_pp": 8.126
+  },
+  "learned_environment_minus_original_OASIS": {
+    "difference_pp": -0.166,
+    "ci95_low_pp": -0.3877,
+    "ci95_high_pp": 0.0792
+  },
+  "learned_environment_minus_always_probe": {
+    "difference_pp": 3.4453,
+    "ci95_low_pp": 1.8149,
+    "ci95_high_pp": 5.2153
+  },
+  "learned_environment_minus_always_hidden": {
+    "difference_pp": 4.6172,
+    "ci95_low_pp": 1.0047,
+    "ci95_high_pp": 7.9501
+  }
+}
+
+Evidence directory: /workspaces/oasis-advanced-research-2NkDTS
+SIMULATION AND ANALYSIS COMPLETE

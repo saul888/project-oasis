@@ -1,0 +1,1204 @@
+{
+  "execution": "connector runtime; CI verification separate",
+  "cases": 18,
+  "auditChecks": 26451,
+  "adversarialLeaves": 2811,
+  "totals": {
+    "plain": {
+      "nodes": 21537,
+      "branches": 25778,
+      "pruned": 3667,
+      "pairVisits": 0,
+      "supportChecks": 272777,
+      "boundCalls": 0,
+      "earlyChildStops": 9406,
+      "elapsedMs": 251
+    },
+    "pair": {
+      "nodes": 10395,
+      "branches": 9187,
+      "pruned": 6109,
+      "pairVisits": 19482,
+      "supportChecks": 161846,
+      "boundCalls": 13130,
+      "earlyChildStops": 633,
+      "elapsedMs": 178
+    },
+    "pair-node": {
+      "nodes": 10395,
+      "branches": 9187,
+      "pruned": 4523,
+      "pairVisits": 19236,
+      "supportChecks": 161846,
+      "boundCalls": 12672,
+      "earlyChildStops": 633,
+      "elapsedMs": 183
+    }
+  },
+  "rows": [
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48001,
+      "states": 6,
+      "w": [
+        6,
+        1,
+        3
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        2,
+        5
+      ],
+      "optimalCost": 4,
+      "plain": {
+        "nodes": 8,
+        "branches": 4,
+        "pruned": 5,
+        "pairVisits": 0,
+        "supportChecks": 108,
+        "boundCalls": 0,
+        "earlyChildStops": 1,
+        "elapsedMs": 0,
+        "times": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pair": {
+        "nodes": 5,
+        "branches": 2,
+        "pruned": 4,
+        "pairVisits": 9,
+        "supportChecks": 78,
+        "boundCalls": 6,
+        "earlyChildStops": 0,
+        "elapsedMs": 0,
+        "times": [
+          0,
+          0,
+          0
+        ]
+      },
+      "pair-node": {
+        "nodes": 5,
+        "branches": 2,
+        "pruned": 0,
+        "pairVisits": 12,
+        "supportChecks": 78,
+        "boundCalls": 5,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48002,
+      "states": 8,
+      "w": [
+        5,
+        2,
+        1
+      ],
+      "b": 4,
+      "cost": [
+        4,
+        2,
+        4
+      ],
+      "optimalCost": 12,
+      "plain": {
+        "nodes": 306,
+        "branches": 245,
+        "pruned": 38,
+        "pairVisits": 0,
+        "supportChecks": 3096,
+        "boundCalls": 0,
+        "earlyChildStops": 88,
+        "elapsedMs": 3,
+        "times": [
+          3,
+          2,
+          3
+        ]
+      },
+      "pair": {
+        "nodes": 65,
+        "branches": 46,
+        "pruned": 37,
+        "pairVisits": 266,
+        "supportChecks": 1040,
+        "boundCalls": 106,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          2,
+          1
+        ]
+      },
+      "pair-node": {
+        "nodes": 65,
+        "branches": 46,
+        "pruned": 0,
+        "pairVisits": 156,
+        "supportChecks": 1040,
+        "boundCalls": 65,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48003,
+      "states": 8,
+      "w": [
+        1,
+        1,
+        6
+      ],
+      "b": 4,
+      "cost": [
+        4,
+        2,
+        4
+      ],
+      "optimalCost": 8,
+      "plain": {
+        "nodes": 181,
+        "branches": 153,
+        "pruned": 0,
+        "pairVisits": 0,
+        "supportChecks": 1832,
+        "boundCalls": 0,
+        "earlyChildStops": 60,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          1
+        ]
+      },
+      "pair": {
+        "nodes": 91,
+        "branches": 46,
+        "pruned": 24,
+        "pairVisits": 126,
+        "supportChecks": 960,
+        "boundCalls": 111,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pair-node": {
+        "nodes": 91,
+        "branches": 46,
+        "pruned": 24,
+        "pairVisits": 142,
+        "supportChecks": 960,
+        "boundCalls": 112,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48004,
+      "states": 8,
+      "w": [
+        4,
+        1,
+        6
+      ],
+      "b": 6,
+      "cost": [
+        3,
+        1,
+        5
+      ],
+      "optimalCost": 15,
+      "plain": {
+        "nodes": 365,
+        "branches": 382,
+        "pruned": 0,
+        "pairVisits": 0,
+        "supportChecks": 3360,
+        "boundCalls": 0,
+        "earlyChildStops": 137,
+        "elapsedMs": 3,
+        "times": [
+          3,
+          4,
+          3
+        ]
+      },
+      "pair": {
+        "nodes": 170,
+        "branches": 114,
+        "pruned": 53,
+        "pairVisits": 232,
+        "supportChecks": 1896,
+        "boundCalls": 209,
+        "earlyChildStops": 0,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          2
+        ]
+      },
+      "pair-node": {
+        "nodes": 170,
+        "branches": 114,
+        "pruned": 53,
+        "pairVisits": 248,
+        "supportChecks": 1896,
+        "boundCalls": 210,
+        "earlyChildStops": 0,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48005,
+      "states": 3,
+      "w": [
+        6,
+        5,
+        2
+      ],
+      "b": 7,
+      "cost": [
+        1,
+        1,
+        4
+      ],
+      "optimalCost": 9,
+      "plain": {
+        "nodes": 98,
+        "branches": 87,
+        "pruned": 4,
+        "pairVisits": 0,
+        "supportChecks": 429,
+        "boundCalls": 0,
+        "earlyChildStops": 40,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pair": {
+        "nodes": 51,
+        "branches": 35,
+        "pruned": 15,
+        "pairVisits": 36,
+        "supportChecks": 258,
+        "boundCalls": 74,
+        "earlyChildStops": 10,
+        "elapsedMs": 0,
+        "times": [
+          1,
+          0,
+          0
+        ]
+      },
+      "pair-node": {
+        "nodes": 51,
+        "branches": 35,
+        "pruned": 15,
+        "pairVisits": 38,
+        "supportChecks": 258,
+        "boundCalls": 75,
+        "earlyChildStops": 10,
+        "elapsedMs": 1,
+        "times": [
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 1,
+      "seed": 48006,
+      "states": 8,
+      "w": [
+        4,
+        1,
+        3
+      ],
+      "b": 4,
+      "cost": [
+        5,
+        3,
+        1
+      ],
+      "optimalCost": 14,
+      "plain": {
+        "nodes": 243,
+        "branches": 206,
+        "pruned": 9,
+        "pairVisits": 0,
+        "supportChecks": 2440,
+        "boundCalls": 0,
+        "earlyChildStops": 71,
+        "elapsedMs": 3,
+        "times": [
+          3,
+          2,
+          4
+        ]
+      },
+      "pair": {
+        "nodes": 159,
+        "branches": 93,
+        "pruned": 55,
+        "pairVisits": 168,
+        "supportChecks": 1776,
+        "boundCalls": 183,
+        "earlyChildStops": 3,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          3
+        ]
+      },
+      "pair-node": {
+        "nodes": 159,
+        "branches": 93,
+        "pruned": 19,
+        "pairVisits": 169,
+        "supportChecks": 1776,
+        "boundCalls": 172,
+        "earlyChildStops": 3,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48001,
+      "states": 16,
+      "w": [
+        6,
+        2,
+        4,
+        2
+      ],
+      "b": 7,
+      "cost": [
+        1,
+        5,
+        3,
+        3
+      ],
+      "optimalCost": 25,
+      "plain": {
+        "nodes": 2133,
+        "branches": 2629,
+        "pruned": 621,
+        "pairVisits": 0,
+        "supportChecks": 52880,
+        "boundCalls": 0,
+        "earlyChildStops": 1092,
+        "elapsedMs": 36,
+        "times": [
+          37,
+          32,
+          36
+        ]
+      },
+      "pair": {
+        "nodes": 1578,
+        "branches": 1445,
+        "pruned": 1095,
+        "pairVisits": 3222,
+        "supportChecks": 41600,
+        "boundCalls": 1904,
+        "earlyChildStops": 225,
+        "elapsedMs": 35,
+        "times": [
+          35,
+          35,
+          35
+        ]
+      },
+      "pair-node": {
+        "nodes": 1578,
+        "branches": 1445,
+        "pruned": 787,
+        "pairVisits": 3280,
+        "supportChecks": 41600,
+        "boundCalls": 1896,
+        "earlyChildStops": 225,
+        "elapsedMs": 33,
+        "times": [
+          33,
+          33,
+          38
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48002,
+      "states": 4,
+      "w": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "b": 6,
+      "cost": [
+        3,
+        4,
+        3,
+        2
+      ],
+      "optimalCost": 8,
+      "plain": {
+        "nodes": 635,
+        "branches": 632,
+        "pruned": 144,
+        "pairVisits": 0,
+        "supportChecks": 4192,
+        "boundCalls": 0,
+        "earlyChildStops": 325,
+        "elapsedMs": 6,
+        "times": [
+          5,
+          6,
+          7
+        ]
+      },
+      "pair": {
+        "nodes": 75,
+        "branches": 39,
+        "pruned": 53,
+        "pairVisits": 68,
+        "supportChecks": 640,
+        "boundCalls": 118,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          1
+        ]
+      },
+      "pair-node": {
+        "nodes": 75,
+        "branches": 39,
+        "pruned": 51,
+        "pairVisits": 72,
+        "supportChecks": 640,
+        "boundCalls": 119,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48003,
+      "states": 8,
+      "w": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "b": 4,
+      "cost": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "optimalCost": 16,
+      "plain": {
+        "nodes": 1171,
+        "branches": 1352,
+        "pruned": 240,
+        "pairVisits": 0,
+        "supportChecks": 14496,
+        "boundCalls": 0,
+        "earlyChildStops": 631,
+        "elapsedMs": 14,
+        "times": [
+          14,
+          14,
+          14
+        ]
+      },
+      "pair": {
+        "nodes": 414,
+        "branches": 268,
+        "pruned": 345,
+        "pairVisits": 551,
+        "supportChecks": 6888,
+        "boundCalls": 596,
+        "earlyChildStops": 16,
+        "elapsedMs": 7,
+        "times": [
+          7,
+          7,
+          7
+        ]
+      },
+      "pair-node": {
+        "nodes": 414,
+        "branches": 268,
+        "pruned": 273,
+        "pairVisits": 566,
+        "supportChecks": 6888,
+        "boundCalls": 588,
+        "earlyChildStops": 16,
+        "elapsedMs": 7,
+        "times": [
+          7,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48004,
+      "states": 6,
+      "w": [
+        6,
+        2,
+        4,
+        5
+      ],
+      "b": 9,
+      "cost": [
+        4,
+        2,
+        4,
+        3
+      ],
+      "optimalCost": 13,
+      "plain": {
+        "nodes": 1298,
+        "branches": 1450,
+        "pruned": 264,
+        "pairVisits": 0,
+        "supportChecks": 11064,
+        "boundCalls": 0,
+        "earlyChildStops": 632,
+        "elapsedMs": 14,
+        "times": [
+          14,
+          14,
+          12
+        ]
+      },
+      "pair": {
+        "nodes": 602,
+        "branches": 450,
+        "pruned": 468,
+        "pairVisits": 565,
+        "supportChecks": 6606,
+        "boundCalls": 777,
+        "earlyChildStops": 31,
+        "elapsedMs": 9,
+        "times": [
+          12,
+          9,
+          9
+        ]
+      },
+      "pair-node": {
+        "nodes": 602,
+        "branches": 450,
+        "pruned": 410,
+        "pairVisits": 562,
+        "supportChecks": 6606,
+        "boundCalls": 757,
+        "earlyChildStops": 31,
+        "elapsedMs": 9,
+        "times": [
+          10,
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48005,
+      "states": 8,
+      "w": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "b": 3,
+      "cost": [
+        2,
+        2,
+        5,
+        4
+      ],
+      "optimalCost": 10,
+      "plain": {
+        "nodes": 479,
+        "branches": 468,
+        "pruned": 157,
+        "pairVisits": 0,
+        "supportChecks": 6824,
+        "boundCalls": 0,
+        "earlyChildStops": 236,
+        "elapsedMs": 5,
+        "times": [
+          5,
+          5,
+          5
+        ]
+      },
+      "pair": {
+        "nodes": 24,
+        "branches": 13,
+        "pruned": 27,
+        "pairVisits": 73,
+        "supportChecks": 600,
+        "boundCalls": 48,
+        "earlyChildStops": 1,
+        "elapsedMs": 1,
+        "times": [
+          0,
+          1,
+          1
+        ]
+      },
+      "pair-node": {
+        "nodes": 24,
+        "branches": 13,
+        "pruned": 27,
+        "pairVisits": 85,
+        "supportChecks": 600,
+        "boundCalls": 49,
+        "earlyChildStops": 1,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 1,
+      "seed": 48006,
+      "states": 16,
+      "w": [
+        6,
+        5,
+        6,
+        6
+      ],
+      "b": 12,
+      "cost": [
+        2,
+        3,
+        5,
+        3
+      ],
+      "optimalCost": 16,
+      "plain": {
+        "nodes": 2149,
+        "branches": 2448,
+        "pruned": 417,
+        "pairVisits": 0,
+        "supportChecks": 50960,
+        "boundCalls": 0,
+        "earlyChildStops": 1143,
+        "elapsedMs": 31,
+        "times": [
+          31,
+          29,
+          31
+        ]
+      },
+      "pair": {
+        "nodes": 891,
+        "branches": 683,
+        "pruned": 638,
+        "pairVisits": 2357,
+        "supportChecks": 26112,
+        "boundCalls": 1227,
+        "earlyChildStops": 70,
+        "elapsedMs": 19,
+        "times": [
+          20,
+          19,
+          18
+        ]
+      },
+      "pair-node": {
+        "nodes": 891,
+        "branches": 683,
+        "pruned": 511,
+        "pairVisits": 2376,
+        "supportChecks": 26112,
+        "boundCalls": 1192,
+        "earlyChildStops": 70,
+        "elapsedMs": 18,
+        "times": [
+          17,
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48001,
+      "states": 8,
+      "w": [
+        5,
+        1,
+        2
+      ],
+      "b": 4,
+      "cost": [
+        1,
+        5,
+        3
+      ],
+      "optimalCost": 5,
+      "plain": {
+        "nodes": 90,
+        "branches": 69,
+        "pruned": 84,
+        "pairVisits": 0,
+        "supportChecks": 1944,
+        "boundCalls": 0,
+        "earlyChildStops": 15,
+        "elapsedMs": 2,
+        "times": [
+          2,
+          2,
+          1
+        ]
+      },
+      "pair": {
+        "nodes": 15,
+        "branches": 9,
+        "pruned": 18,
+        "pairVisits": 224,
+        "supportChecks": 408,
+        "boundCalls": 20,
+        "earlyChildStops": 0,
+        "elapsedMs": 1,
+        "times": [
+          1,
+          0,
+          1
+        ]
+      },
+      "pair-node": {
+        "nodes": 15,
+        "branches": 9,
+        "pruned": 0,
+        "pairVisits": 144,
+        "supportChecks": 408,
+        "boundCalls": 15,
+        "earlyChildStops": 0,
+        "elapsedMs": 0,
+        "times": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48002,
+      "states": 8,
+      "w": [
+        2,
+        1,
+        2
+      ],
+      "b": 3,
+      "cost": [
+        3,
+        5,
+        1
+      ],
+      "optimalCost": 31,
+      "plain": {
+        "nodes": 4144,
+        "branches": 5443,
+        "pruned": 712,
+        "pairVisits": 0,
+        "supportChecks": 37648,
+        "boundCalls": 0,
+        "earlyChildStops": 1609,
+        "elapsedMs": 47,
+        "times": [
+          50,
+          43,
+          47
+        ]
+      },
+      "pair": {
+        "nodes": 2093,
+        "branches": 2088,
+        "pruned": 1155,
+        "pairVisits": 4284,
+        "supportChecks": 24224,
+        "boundCalls": 2548,
+        "earlyChildStops": 143,
+        "elapsedMs": 36,
+        "times": [
+          36,
+          33,
+          36
+        ]
+      },
+      "pair-node": {
+        "nodes": 2093,
+        "branches": 2088,
+        "pruned": 807,
+        "pairVisits": 4133,
+        "supportChecks": 24224,
+        "boundCalls": 2412,
+        "earlyChildStops": 143,
+        "elapsedMs": 41,
+        "times": [
+          36,
+          44,
+          41
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48003,
+      "states": 8,
+      "w": [
+        2,
+        3,
+        4
+      ],
+      "b": 5,
+      "cost": [
+        1,
+        3,
+        2
+      ],
+      "optimalCost": 20,
+      "plain": {
+        "nodes": 3875,
+        "branches": 5075,
+        "pruned": 586,
+        "pairVisits": 0,
+        "supportChecks": 35816,
+        "boundCalls": 0,
+        "earlyChildStops": 1574,
+        "elapsedMs": 42,
+        "times": [
+          42,
+          40,
+          43
+        ]
+      },
+      "pair": {
+        "nodes": 2129,
+        "branches": 2177,
+        "pruned": 1122,
+        "pairVisits": 4063,
+        "supportChecks": 23896,
+        "boundCalls": 2544,
+        "earlyChildStops": 94,
+        "elapsedMs": 32,
+        "times": [
+          33,
+          32,
+          32
+        ]
+      },
+      "pair-node": {
+        "nodes": 2129,
+        "branches": 2177,
+        "pruned": 876,
+        "pairVisits": 4041,
+        "supportChecks": 23896,
+        "boundCalls": 2511,
+        "earlyChildStops": 94,
+        "elapsedMs": 33,
+        "times": [
+          36,
+          33,
+          33
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48004,
+      "states": 8,
+      "w": [
+        2,
+        3,
+        6
+      ],
+      "b": 6,
+      "cost": [
+        3,
+        1,
+        1
+      ],
+      "optimalCost": 4,
+      "plain": {
+        "nodes": 954,
+        "branches": 1029,
+        "pruned": 235,
+        "pairVisits": 0,
+        "supportChecks": 11312,
+        "boundCalls": 0,
+        "earlyChildStops": 257,
+        "elapsedMs": 10,
+        "times": [
+          10,
+          10,
+          9
+        ]
+      },
+      "pair": {
+        "nodes": 159,
+        "branches": 130,
+        "pruned": 94,
+        "pairVisits": 848,
+        "supportChecks": 2632,
+        "boundCalls": 224,
+        "earlyChildStops": 0,
+        "elapsedMs": 3,
+        "times": [
+          3,
+          3,
+          3
+        ]
+      },
+      "pair-node": {
+        "nodes": 159,
+        "branches": 130,
+        "pruned": 94,
+        "pairVisits": 864,
+        "supportChecks": 2632,
+        "boundCalls": 225,
+        "earlyChildStops": 0,
+        "elapsedMs": 3,
+        "times": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48005,
+      "states": 8,
+      "w": [
+        1,
+        1,
+        2
+      ],
+      "b": 2,
+      "cost": [
+        5,
+        4,
+        5
+      ],
+      "optimalCost": 35,
+      "plain": {
+        "nodes": 1862,
+        "branches": 2328,
+        "pruned": 151,
+        "pairVisits": 0,
+        "supportChecks": 19976,
+        "boundCalls": 0,
+        "earlyChildStops": 871,
+        "elapsedMs": 18,
+        "times": [
+          18,
+          20,
+          18
+        ]
+      },
+      "pair": {
+        "nodes": 1398,
+        "branches": 1206,
+        "pruned": 775,
+        "pairVisits": 1731,
+        "supportChecks": 16968,
+        "boundCalls": 1846,
+        "earlyChildStops": 40,
+        "elapsedMs": 20,
+        "times": [
+          22,
+          20,
+          19
+        ]
+      },
+      "pair-node": {
+        "nodes": 1398,
+        "branches": 1206,
+        "pruned": 445,
+        "pairVisits": 1673,
+        "supportChecks": 16968,
+        "boundCalls": 1679,
+        "earlyChildStops": 40,
+        "elapsedMs": 20,
+        "times": [
+          19,
+          21,
+          20
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 48006,
+      "states": 8,
+      "w": [
+        1,
+        2,
+        5
+      ],
+      "b": 4,
+      "cost": [
+        4,
+        1,
+        5
+      ],
+      "optimalCost": 20,
+      "plain": {
+        "nodes": 1546,
+        "branches": 1778,
+        "pruned": 0,
+        "pairVisits": 0,
+        "supportChecks": 14400,
+        "boundCalls": 0,
+        "earlyChildStops": 624,
+        "elapsedMs": 14,
+        "times": [
+          18,
+          13,
+          14
+        ]
+      },
+      "pair": {
+        "nodes": 476,
+        "branches": 343,
+        "pruned": 131,
+        "pairVisits": 659,
+        "supportChecks": 5264,
+        "boundCalls": 589,
+        "earlyChildStops": 0,
+        "elapsedMs": 8,
+        "times": [
+          11,
+          6,
+          8
+        ]
+      },
+      "pair-node": {
+        "nodes": 476,
+        "branches": 343,
+        "pruned": 131,
+        "pairVisits": 675,
+        "supportChecks": 5264,
+        "boundCalls": 590,
+        "earlyChildStops": 0,
+        "elapsedMs": 9,
+        "times": [
+          9,
+          6,
+          9
+        ]
+      }
+    }
+  ]
+}

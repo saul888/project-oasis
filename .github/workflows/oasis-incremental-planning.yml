@@ -1,0 +1,33 @@
+name: OASIS incremental planning
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/reality-engine/incremental-search.mjs
+      - experiments/reality-engine/heuristic-search.mjs
+      - scripts/oasis-incremental-check.mjs
+      - .github/workflows/oasis-incremental-planning.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  incremental:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.24.0'
+      - name: Verify incremental planner and compare policies
+        run: |
+          set -o pipefail
+          OASIS_INCREMENTAL_RESULTS_PATH="$RUNNER_TEMP/incremental.json" node scripts/oasis-incremental-check.mjs | tee "$RUNNER_TEMP/incremental.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: incremental-evidence
+          path: |
+            ${{ runner.temp }}/incremental.json
+            ${{ runner.temp }}/incremental.txt
+          retention-days: 30

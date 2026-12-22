@@ -1,0 +1,54 @@
+{
+  "training": {
+    "baseline_vs_camera_only": {
+      "matched_runs": 192,
+      "camera_position_changed": 192,
+      "first_success_changed": 0,
+      "final_success_changed": 0,
+      "recovery_observation_changed": 41,
+      "recovery_availability_changed": 0
+    },
+    "noise_only_vs_combined": {
+      "matched_runs": 192,
+      "camera_position_changed": 192,
+      "first_success_changed": 0,
+      "final_success_changed": 0,
+      "recovery_observation_changed": 42,
+      "recovery_availability_changed": 0
+    },
+    "baseline_vs_noise_only": {
+      "matched_runs": 192,
+      "camera_position_changed": 0,
+      "first_success_changed": 10,
+      "final_success_changed": 8,
+      "recovery_observation_changed": 46,
+      "recovery_availability_changed": 3
+    }
+  },
+  "heldout": {
+    "baseline_vs_camera_only": {
+      "matched_runs": 384,
+      "camera_position_changed": 384,
+      "first_success_changed": 0,
+      "final_success_changed": 0,
+      "recovery_observation_changed": 92,
+      "recovery_availability_changed": 0
+    },
+    "noise_only_vs_combined": {
+      "matched_runs": 384,
+      "camera_position_changed": 384,
+      "first_success_changed": 0,
+      "final_success_changed": 0,
+      "recovery_observation_changed": 94,
+      "recovery_availability_changed": 0
+    },
+    "baseline_vs_noise_only": {
+      "matched_runs": 384,
+      "camera_position_changed": 0,
+      "first_success_changed": 16,
+      "final_success_changed": 12,
+      "recovery_observation_changed": 106,
+      "recovery_availability_changed": 10
+    }
+  }
+}

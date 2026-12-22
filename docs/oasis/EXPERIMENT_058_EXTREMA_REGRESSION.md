@@ -1,0 +1,13 @@
+# Experiment 058 — dense-history regression and timing audit
+
+36 new public synthetic scenarios: n=4,6,8,12,16,24; E=2/3, B=1; dense and wide-weight regimes; dense history four epochs with up to six observations per epoch (capped to limit branching), wide regime three epochs. Up to 328 historical branches. Exact extrema and repeated constrained-query oracles compared at root and along one admissible diagnostic trajectory per case; score-state 056 also compared for n<=8. Warmup followed by five rotated timing repetitions at root. True lexicographic acquisition ranking replaces scalar 1e6 multiplier; no differences from legacy ranking on 716 tested nonterminal decisions.
+
+39376 repeated-reference entries, 8496 old-oracle entries, 716 action comparisons and 36 final truth checks passed. Counts share trajectories and are not independent trials. Not exhaustive adversarial path testing. Same tracker used by all references here, so no independent historical-support audit in 058.
+
+Sum of case medians in ms (extrema/repeated/old when measured): n4 7/6/5; n6 17/12/16; n8 40/15/68; n12 73/10; n16 199/23; n24 345/66. New extrema oracle loses to repeated constrained queries on aggregate in this benchmark despite favorable 057 sparse cases. Branch growth and larger E are plausible contributors, not isolated causal measurements. Timings exclude history construction and trajectory runs; coarse Date.now, isolated JS, no independent hardware/CI. No end-to-end physical claim.
+
+Related work: Jia et al., Optimal Decision Tree with Noisy Outcomes, NeurIPS 2019 https://papers.neurips.cc/paper_files/paper/2019/hash/85f007f8c50dd25f5a45fca73cad64bd-Abstract.html and Optimal Decision Tree and Adaptive Submodular Ranking with Noisy Outcomes, JMLR 2024 https://www.jmlr.org/beta/papers/v25/23-1484.html. Persistent-noise hypothesis identification is not identical to our bounded adversarial discrepancy and task threshold model. This brief comparison establishes related work, not priority. Forward/backward resource-constrained DP comparison remains open.
+
+Decision: retain both exact oracles. Next investigate a cheaper exact algorithm selection rule and reduce extrema branch work using tightened prefix capacities and residual budgets; compare frozen regimes with repeated timing and charge selector overhead. Do not promote to physical controller. Run Node CLI and CI separately. No novelty or publication readiness claim.
+
+Run: `node experiments/reality-engine/extrema-regression-audit.mjs`. Evidence: [experiment-058-regression.json](results/experiment-058-regression.json). Tested module bodies in isolated JS, not CLI.

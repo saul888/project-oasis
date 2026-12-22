@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "always_probe": 81.25,
+    "always_hidden": 73.4375,
+    "original_OASIS": 82.4936
+  },
+  "noise_only": {
+    "always_probe": 75.0,
+    "always_hidden": 72.6562,
+    "original_OASIS": 78.7787
+  },
+  "camera_only": {
+    "always_probe": 81.25,
+    "always_hidden": 73.4375,
+    "original_OASIS": 82.4936
+  },
+  "combined": {
+    "always_probe": 75.0,
+    "always_hidden": 72.6562,
+    "original_OASIS": 78.7787
+  }
+}

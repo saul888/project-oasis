@@ -1,0 +1,1944 @@
+{
+  "execution": "connector runtime; CI verification separate",
+  "histories": 72,
+  "exactChecks": 360,
+  "positive": 25,
+  "zero": 335,
+  "visits": 267524,
+  "dpStates": 70013,
+  "compactMs": 324,
+  "explicitMs": 291,
+  "planCases": 8,
+  "total": {
+    "plain": {
+      "nodes": 10089,
+      "branches": 12302,
+      "pruned": 1859,
+      "rangeCalls": 13055,
+      "boundCalls": 0,
+      "visits": 0,
+      "states": 0,
+      "ms": 286
+    },
+    "compact": {
+      "nodes": 6025,
+      "branches": 5219,
+      "pruned": 4277,
+      "rangeCalls": 9780,
+      "boundCalls": 7856,
+      "visits": 615782,
+      "states": 164945,
+      "ms": 790
+    }
+  },
+  "large": [
+    {
+      "n": 32,
+      "bound": 3,
+      "visits": 372,
+      "states": 94,
+      "pairs": 1,
+      "ms": 0
+    },
+    {
+      "n": 64,
+      "bound": 3,
+      "visits": 756,
+      "states": 190,
+      "pairs": 1,
+      "ms": 1
+    },
+    {
+      "n": 128,
+      "bound": 3,
+      "visits": 1524,
+      "states": 382,
+      "pairs": 1,
+      "ms": 1
+    }
+  ],
+  "rows": [
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 42,
+        "states": 8,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 27,
+        "states": 6,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 18,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 12,
+        "states": 0,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 21,
+        "states": 6,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 1,
+      "t": 5,
+      "dp": {
+        "visits": 22,
+        "states": 10,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 0,
+      "B": 2,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 188,
+        "states": 69,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 2,
+      "dominated": 0,
+      "peakFields": 14,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 12,
+        "states": 0,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 3,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 13,
+        "states": 2,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 1,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 12,
+        "states": 0,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 49001,
+      "peak": 4,
+      "generated": 21,
+      "discarded": 0,
+      "dominated": 4,
+      "peakFields": 35,
+      "branches": 4,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 210,
+        "states": 28,
+        "pairs": 80
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 49002,
+      "peak": 3,
+      "generated": 10,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 32,
+      "branches": 3,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 936,
+        "states": 197,
+        "pairs": 45
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 1,
+      "B": 2,
+      "seed": 49003,
+      "peak": 4,
+      "generated": 19,
+      "discarded": 0,
+      "dominated": 3,
+      "peakFields": 40,
+      "branches": 4,
+      "rows": 1,
+      "t": 5,
+      "dp": {
+        "visits": 212,
+        "states": 72,
+        "pairs": 80
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 10,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 22,
+        "states": 4,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 2,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 92,
+        "states": 12,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 4,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 212,
+        "states": 40,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 49001,
+      "peak": 7,
+      "generated": 25,
+      "discarded": 0,
+      "dominated": 5,
+      "peakFields": 56,
+      "branches": 7,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 637,
+        "states": 0,
+        "pairs": 245
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 49002,
+      "peak": 6,
+      "generated": 40,
+      "discarded": 6,
+      "dominated": 17,
+      "peakFields": 56,
+      "branches": 6,
+      "rows": 1,
+      "t": 5,
+      "dp": {
+        "visits": 350,
+        "states": 26,
+        "pairs": 180
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 3,
+      "E": 2,
+      "B": 2,
+      "seed": 49003,
+      "peak": 10,
+      "generated": 37,
+      "discarded": 0,
+      "dominated": 10,
+      "peakFields": 77,
+      "branches": 10,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 2128,
+        "states": 485,
+        "pairs": 500
+      },
+      "compactMs": 3,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 20,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 16,
+        "states": 2,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 20,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 248,
+        "states": 48,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 18,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 35,
+        "states": 11,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 18,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 82,
+        "states": 29,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 22,
+      "branches": 1,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 448,
+        "states": 163,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 0,
+      "B": 2,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 18,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 70,
+        "states": 22,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 15,
+      "dominated": 0,
+      "peakFields": 16,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 26,
+        "states": 12,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 49002,
+      "peak": 4,
+      "generated": 15,
+      "discarded": 5,
+      "dominated": 0,
+      "peakFields": 50,
+      "branches": 3,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 167,
+        "states": 41,
+        "pairs": 45
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 0,
+      "seed": 49003,
+      "peak": 3,
+      "generated": 10,
+      "discarded": 7,
+      "dominated": 0,
+      "peakFields": 32,
+      "branches": 2,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 44,
+        "states": 0,
+        "pairs": 20
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 49001,
+      "peak": 5,
+      "generated": 27,
+      "discarded": 3,
+      "dominated": 6,
+      "peakFields": 54,
+      "branches": 4,
+      "rows": 1,
+      "t": 5,
+      "dp": {
+        "visits": 315,
+        "states": 59,
+        "pairs": 80
+      },
+      "compactMs": 2,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 49002,
+      "peak": 6,
+      "generated": 32,
+      "discarded": 0,
+      "dominated": 5,
+      "peakFields": 70,
+      "branches": 6,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 471,
+        "states": 3,
+        "pairs": 180
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 1,
+      "B": 2,
+      "seed": 49003,
+      "peak": 6,
+      "generated": 29,
+      "discarded": 0,
+      "dominated": 5,
+      "peakFields": 56,
+      "branches": 6,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 664,
+        "states": 124,
+        "pairs": 180
+      },
+      "compactMs": 1,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 49001,
+      "peak": 11,
+      "generated": 39,
+      "discarded": 9,
+      "dominated": 7,
+      "peakFields": 108,
+      "branches": 11,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 2204,
+        "states": 345,
+        "pairs": 605
+      },
+      "compactMs": 2,
+      "explicitMs": 3
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 49002,
+      "peak": 8,
+      "generated": 33,
+      "discarded": 24,
+      "dominated": 4,
+      "peakFields": 81,
+      "branches": 4,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 680,
+        "states": 110,
+        "pairs": 80
+      },
+      "compactMs": 2,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 8,
+      "dominated": 0,
+      "peakFields": 20,
+      "branches": 1,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 13,
+        "states": 0,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 49001,
+      "peak": 17,
+      "generated": 78,
+      "discarded": 0,
+      "dominated": 10,
+      "peakFields": 180,
+      "branches": 17,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 3516,
+        "states": 12,
+        "pairs": 1445
+      },
+      "compactMs": 8,
+      "explicitMs": 3
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 49002,
+      "peak": 11,
+      "generated": 40,
+      "discarded": 2,
+      "dominated": 13,
+      "peakFields": 96,
+      "branches": 11,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 1913,
+        "states": 313,
+        "pairs": 605
+      },
+      "compactMs": 4,
+      "explicitMs": 1
+    },
+    {
+      "n": 4,
+      "E": 2,
+      "B": 2,
+      "seed": 49003,
+      "peak": 15,
+      "generated": 90,
+      "discarded": 5,
+      "dominated": 33,
+      "peakFields": 144,
+      "branches": 14,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 4202,
+        "states": 1350,
+        "pairs": 980
+      },
+      "compactMs": 9,
+      "explicitMs": 2
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 24,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 20,
+        "states": 3,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 2
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 24,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 33,
+        "states": 19,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 26,
+      "branches": 1,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 130,
+        "states": 32,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 24,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 768,
+        "states": 197,
+        "pairs": 5
+      },
+      "compactMs": 2,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 22,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 60,
+        "states": 30,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 0,
+      "B": 2,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 24,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 23,
+        "states": 7,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 49001,
+      "peak": 2,
+      "generated": 9,
+      "discarded": 3,
+      "dominated": 1,
+      "peakFields": 36,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 18,
+        "states": 0,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 49002,
+      "peak": 4,
+      "generated": 8,
+      "discarded": 8,
+      "dominated": 0,
+      "peakFields": 50,
+      "branches": 4,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 592,
+        "states": 245,
+        "pairs": 80
+      },
+      "compactMs": 2,
+      "explicitMs": 2
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 0,
+      "seed": 49003,
+      "peak": 4,
+      "generated": 10,
+      "discarded": 12,
+      "dominated": 0,
+      "peakFields": 50,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 75,
+        "states": 24,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 49001,
+      "peak": 4,
+      "generated": 18,
+      "discarded": 6,
+      "dominated": 2,
+      "peakFields": 55,
+      "branches": 2,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 252,
+        "states": 88,
+        "pairs": 20
+      },
+      "compactMs": 0,
+      "explicitMs": 2
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 49002,
+      "peak": 8,
+      "generated": 31,
+      "discarded": 3,
+      "dominated": 3,
+      "peakFields": 90,
+      "branches": 8,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 2153,
+        "states": 992,
+        "pairs": 320
+      },
+      "compactMs": 5,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 1,
+      "B": 2,
+      "seed": 49003,
+      "peak": 8,
+      "generated": 27,
+      "discarded": 2,
+      "dominated": 2,
+      "peakFields": 90,
+      "branches": 8,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 1342,
+        "states": 200,
+        "pairs": 320
+      },
+      "compactMs": 0,
+      "explicitMs": 4
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 49001,
+      "peak": 5,
+      "generated": 17,
+      "discarded": 24,
+      "dominated": 1,
+      "peakFields": 60,
+      "branches": 2,
+      "rows": 2,
+      "t": 5,
+      "dp": {
+        "visits": 196,
+        "states": 124,
+        "pairs": 20
+      },
+      "compactMs": 1,
+      "explicitMs": 0
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 4,
+      "dominated": 0,
+      "peakFields": 24,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 32,
+        "states": 4,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 0
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 0,
+      "seed": 49003,
+      "peak": 5,
+      "generated": 23,
+      "discarded": 36,
+      "dominated": 1,
+      "peakFields": 66,
+      "branches": 3,
+      "rows": 1,
+      "t": 5,
+      "dp": {
+        "visits": 201,
+        "states": 48,
+        "pairs": 45
+      },
+      "compactMs": 0,
+      "explicitMs": 1
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 49001,
+      "peak": 21,
+      "generated": 87,
+      "discarded": 7,
+      "dominated": 22,
+      "peakFields": 264,
+      "branches": 21,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 12599,
+        "states": 4019,
+        "pairs": 2205
+      },
+      "compactMs": 21,
+      "explicitMs": 7
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 49002,
+      "peak": 23,
+      "generated": 98,
+      "discarded": 27,
+      "dominated": 14,
+      "peakFields": 264,
+      "branches": 23,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 10992,
+        "states": 817,
+        "pairs": 2645
+      },
+      "compactMs": 20,
+      "explicitMs": 9
+    },
+    {
+      "n": 6,
+      "E": 2,
+      "B": 2,
+      "seed": 49003,
+      "peak": 16,
+      "generated": 65,
+      "discarded": 48,
+      "dominated": 13,
+      "peakFields": 187,
+      "branches": 15,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 3995,
+        "states": 338,
+        "pairs": 1125
+      },
+      "compactMs": 5,
+      "explicitMs": 2
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 26,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 270,
+        "states": 74,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 3
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 30,
+      "branches": 1,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 247,
+        "states": 95,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 2
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 0,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 28,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 167,
+        "states": 48,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 3
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 49001,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 28,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 55,
+        "states": 19,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 2
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 28,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 113,
+        "states": 58,
+        "pairs": 5
+      },
+      "compactMs": 1,
+      "explicitMs": 1
+    },
+    {
+      "n": 8,
+      "E": 0,
+      "B": 2,
+      "seed": 49003,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 0,
+      "dominated": 0,
+      "peakFields": 28,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 853,
+        "states": 217,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 5
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 49001,
+      "peak": 9,
+      "generated": 35,
+      "discarded": 10,
+      "dominated": 4,
+      "peakFields": 130,
+      "branches": 5,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 3123,
+        "states": 1112,
+        "pairs": 125
+      },
+      "compactMs": 3,
+      "explicitMs": 5
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 49002,
+      "peak": 1,
+      "generated": 5,
+      "discarded": 5,
+      "dominated": 0,
+      "peakFields": 28,
+      "branches": 1,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 63,
+        "states": 34,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 3
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 0,
+      "seed": 49003,
+      "peak": 2,
+      "generated": 7,
+      "discarded": 4,
+      "dominated": 0,
+      "peakFields": 39,
+      "branches": 1,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 126,
+        "states": 45,
+        "pairs": 5
+      },
+      "compactMs": 0,
+      "explicitMs": 2
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 49001,
+      "peak": 10,
+      "generated": 42,
+      "discarded": 0,
+      "dominated": 8,
+      "peakFields": 143,
+      "branches": 9,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 7754,
+        "states": 1805,
+        "pairs": 405
+      },
+      "compactMs": 5,
+      "explicitMs": 15
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 49002,
+      "peak": 9,
+      "generated": 32,
+      "discarded": 0,
+      "dominated": 5,
+      "peakFields": 150,
+      "branches": 9,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 2247,
+        "states": 546,
+        "pairs": 405
+      },
+      "compactMs": 6,
+      "explicitMs": 5
+    },
+    {
+      "n": 8,
+      "E": 1,
+      "B": 2,
+      "seed": 49003,
+      "peak": 9,
+      "generated": 41,
+      "discarded": 5,
+      "dominated": 1,
+      "peakFields": 150,
+      "branches": 9,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 5179,
+        "states": 1438,
+        "pairs": 405
+      },
+      "compactMs": 5,
+      "explicitMs": 17
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 49001,
+      "peak": 17,
+      "generated": 67,
+      "discarded": 31,
+      "dominated": 3,
+      "peakFields": 270,
+      "branches": 17,
+      "rows": 5,
+      "t": 5,
+      "dp": {
+        "visits": 14707,
+        "states": 3363,
+        "pairs": 1445
+      },
+      "compactMs": 16,
+      "explicitMs": 27
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 49002,
+      "peak": 2,
+      "generated": 7,
+      "discarded": 20,
+      "dominated": 0,
+      "peakFields": 39,
+      "branches": 2,
+      "rows": 3,
+      "t": 5,
+      "dp": {
+        "visits": 199,
+        "states": 59,
+        "pairs": 20
+      },
+      "compactMs": 0,
+      "explicitMs": 5
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 0,
+      "seed": 49003,
+      "peak": 21,
+      "generated": 73,
+      "discarded": 77,
+      "dominated": 13,
+      "peakFields": 308,
+      "branches": 21,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 9189,
+        "states": 498,
+        "pairs": 2205
+      },
+      "compactMs": 11,
+      "explicitMs": 20
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 49001,
+      "peak": 47,
+      "generated": 221,
+      "discarded": 24,
+      "dominated": 54,
+      "peakFields": 672,
+      "branches": 47,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 80991,
+        "states": 29331,
+        "pairs": 11045
+      },
+      "compactMs": 99,
+      "explicitMs": 48
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 49002,
+      "peak": 20,
+      "generated": 104,
+      "discarded": 118,
+      "dominated": 23,
+      "peakFields": 280,
+      "branches": 19,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 42948,
+        "states": 8932,
+        "pairs": 1805
+      },
+      "compactMs": 31,
+      "explicitMs": 51
+    },
+    {
+      "n": 8,
+      "E": 2,
+      "B": 2,
+      "seed": 49003,
+      "peak": 40,
+      "generated": 189,
+      "discarded": 54,
+      "dominated": 45,
+      "peakFields": 574,
+      "branches": 35,
+      "rows": 4,
+      "t": 5,
+      "dp": {
+        "visits": 45550,
+        "states": 11543,
+        "pairs": 6125
+      },
+      "compactMs": 51,
+      "explicitMs": 21
+    }
+  ],
+  "plans": [
+    {
+      "n": 3,
+      "seed": 49101,
+      "w": [
+        3,
+        3,
+        4
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        1,
+        3
+      ],
+      "plain": {
+        "root": {
+          "v": 10,
+          "i": 2
+        },
+        "nodes": 383,
+        "branches": 375,
+        "pruned": 59,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 465,
+        "boundCalls": 0,
+        "ms": 8
+      },
+      "compact": {
+        "root": {
+          "v": 10,
+          "i": 2
+        },
+        "nodes": 193,
+        "branches": 137,
+        "pruned": 101,
+        "visits": 15384,
+        "states": 3867,
+        "pairs": 1000,
+        "rangeCalls": 311,
+        "boundCalls": 250,
+        "ms": 24
+      }
+    },
+    {
+      "n": 3,
+      "seed": 49102,
+      "w": [
+        1,
+        3,
+        2
+      ],
+      "b": 3,
+      "cost": [
+        2,
+        2,
+        2
+      ],
+      "plain": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 108,
+        "branches": 90,
+        "pruned": 8,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 154,
+        "boundCalls": 0,
+        "ms": 3
+      },
+      "compact": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 31,
+        "branches": 18,
+        "pruned": 15,
+        "visits": 955,
+        "states": 355,
+        "pairs": 450,
+        "rangeCalls": 61,
+        "boundCalls": 50,
+        "ms": 3
+      }
+    },
+    {
+      "n": 3,
+      "seed": 49103,
+      "w": [
+        3,
+        2,
+        4
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        1,
+        1
+      ],
+      "plain": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 399,
+        "branches": 395,
+        "pruned": 51,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 491,
+        "boundCalls": 0,
+        "ms": 8
+      },
+      "compact": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 240,
+        "branches": 172,
+        "pruned": 121,
+        "visits": 11432,
+        "states": 2834,
+        "pairs": 1188,
+        "rangeCalls": 361,
+        "boundCalls": 297,
+        "ms": 19
+      }
+    },
+    {
+      "n": 3,
+      "seed": 49104,
+      "w": [
+        4,
+        2,
+        2
+      ],
+      "b": 4,
+      "cost": [
+        2,
+        2,
+        3
+      ],
+      "plain": {
+        "root": {
+          "v": 4,
+          "i": 0
+        },
+        "nodes": 80,
+        "branches": 56,
+        "pruned": 24,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 128,
+        "boundCalls": 0,
+        "ms": 2
+      },
+      "compact": {
+        "root": {
+          "v": 4,
+          "i": 0
+        },
+        "nodes": 5,
+        "branches": 2,
+        "pruned": 4,
+        "visits": 222,
+        "states": 70,
+        "pairs": 72,
+        "rangeCalls": 13,
+        "boundCalls": 8,
+        "ms": 1
+      }
+    },
+    {
+      "n": 4,
+      "seed": 49101,
+      "w": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "plain": {
+        "root": {
+          "v": 9,
+          "i": 0
+        },
+        "nodes": 2982,
+        "branches": 3954,
+        "pruned": 441,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 3895,
+        "boundCalls": 0,
+        "ms": 74
+      },
+      "compact": {
+        "root": {
+          "v": 9,
+          "i": 0
+        },
+        "nodes": 1735,
+        "branches": 1561,
+        "pruned": 1196,
+        "visits": 172760,
+        "states": 46986,
+        "pairs": 2290,
+        "rangeCalls": 2767,
+        "boundCalls": 2290,
+        "ms": 220
+      }
+    },
+    {
+      "n": 4,
+      "seed": 49102,
+      "w": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "b": 5,
+      "cost": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "plain": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 449,
+        "branches": 404,
+        "pruned": 136,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 764,
+        "boundCalls": 0,
+        "ms": 26
+      },
+      "compact": {
+        "root": {
+          "v": 6,
+          "i": 1
+        },
+        "nodes": 284,
+        "branches": 187,
+        "pruned": 220,
+        "visits": 29709,
+        "states": 10197,
+        "pairs": 3519,
+        "rangeCalls": 591,
+        "boundCalls": 391,
+        "ms": 61
+      }
+    },
+    {
+      "n": 4,
+      "seed": 49103,
+      "w": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "b": 4,
+      "cost": [
+        2,
+        3,
+        2,
+        1
+      ],
+      "plain": {
+        "root": {
+          "v": 15,
+          "i": 0
+        },
+        "nodes": 3345,
+        "branches": 4189,
+        "pruned": 712,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 4084,
+        "boundCalls": 0,
+        "ms": 80
+      },
+      "compact": {
+        "root": {
+          "v": 15,
+          "i": 0
+        },
+        "nodes": 1965,
+        "branches": 1833,
+        "pruned": 1495,
+        "visits": 225552,
+        "states": 59436,
+        "pairs": 2551,
+        "rangeCalls": 3151,
+        "boundCalls": 2551,
+        "ms": 238
+      }
+    },
+    {
+      "n": 4,
+      "seed": 49104,
+      "w": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "b": 6,
+      "cost": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "plain": {
+        "root": {
+          "v": 12,
+          "i": 3
+        },
+        "nodes": 2343,
+        "branches": 2839,
+        "pruned": 428,
+        "visits": 0,
+        "states": 0,
+        "pairs": 0,
+        "rangeCalls": 3074,
+        "boundCalls": 0,
+        "ms": 85
+      },
+      "compact": {
+        "root": {
+          "v": 12,
+          "i": 3
+        },
+        "nodes": 1572,
+        "branches": 1309,
+        "pruned": 1125,
+        "visits": 159768,
+        "states": 41200,
+        "pairs": 8076,
+        "rangeCalls": 2525,
+        "boundCalls": 2019,
+        "ms": 224
+      }
+    }
+  ]
+}

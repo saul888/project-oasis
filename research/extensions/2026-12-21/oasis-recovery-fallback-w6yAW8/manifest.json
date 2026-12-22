@@ -1,0 +1,38 @@
+{
+  "status": "prospective_exploratory_test",
+  "fresh_seed_start": 128500,
+  "fresh_scenes": 64,
+  "regimes": {
+    "normal": 0.7,
+    "changed": 0.35
+  },
+  "replays_per_scenario": 256,
+  "scenarios": [
+    "changing",
+    "stationary"
+  ],
+  "policies": [
+    "always_probe",
+    "always_hidden",
+    "original_OASIS",
+    "original_matched_exploration",
+    "continuous_learning",
+    "selective_learning",
+    "alarm_fallback",
+    "change_informed_reference"
+  ],
+  "alarm_threshold": 3.0,
+  "exploration": 0.1,
+  "fallback": "hidden_first_after_first_alarm",
+  "return_to_original": false,
+  "prior": {
+    "probe": [
+      0.7424242424242424,
+      0.5
+    ],
+    "hidden": [
+      0.48484848484848486,
+      0.9428571428571428
+    ]
+  }
+}

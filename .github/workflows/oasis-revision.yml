@@ -1,0 +1,40 @@
+name: OASIS revised embodied controller
+on:
+  push:
+    branches: [oasis/research-selective-adaptation]
+    paths:
+      - experiments/external-pybullet/revision.py
+      - .github/workflows/oasis-revision.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  revision:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [single, composed]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r experiments/external-pybullet/requirements.txt
+      - name: Run revised controller comparison
+        run: |
+          set -o pipefail
+          if [ "${{ matrix.suite }}" = composed ]; then
+            python experiments/external-pybullet/revision.py --composed --seeds 31041 41041 --modes fresh residual staged-fresh unified --output "$RUNNER_TEMP/revision.json" | tee "$RUNNER_TEMP/revision.txt"
+          else
+            python experiments/external-pybullet/revision.py --output "$RUNNER_TEMP/revision.json" | tee "$RUNNER_TEMP/revision.txt"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revised-controller-${{ matrix.suite }}
+          path: |
+            ${{ runner.temp }}/revision.json
+            ${{ runner.temp }}/revision.txt
+          retention-days: 30

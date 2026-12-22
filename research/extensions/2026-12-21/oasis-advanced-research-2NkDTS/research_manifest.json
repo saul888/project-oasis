@@ -1,0 +1,17 @@
+{
+  "status": "exploratory_research_extension",
+  "original_threshold": 0.5714285714285714,
+  "training_start": 125500,
+  "training_scenes": 32,
+  "test_start": 126500,
+  "test_scenes": 64,
+  "conditions": [
+    "baseline",
+    "noise_only",
+    "camera_only",
+    "combined"
+  ],
+  "bootstrap_resamples": 10000,
+  "availability_distribution": "uniform",
+  "threshold_grid_step": 0.01
+}

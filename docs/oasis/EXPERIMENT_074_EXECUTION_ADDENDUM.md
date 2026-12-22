@@ -1,0 +1,5 @@
+# Experiment 074 — execution addendum
+
+Preserve the original protocol and transport result. Before any physical pilot execution in this continuation, correct the adapter to issue the capture challenge before reading the simulated measurements. Derive explicitly public, reproducible keys from trial identity and channel **only for simulator fixtures**; the independent audit rederives those keys and computes HMAC without importing the controller. Do not use those keys in deployment. The audit checks trial cardinality, challenge sequence/tick/session/nonce, channel requirements, authentication and metadata, reported payload and fail-closed stop trace. The audit unit test passed two independent replay cases and six tampered-trace checks locally.
+
+The 56 physical trials are scheduled in four 14-trial seed shards using .github/workflows/oasis-freshness-withdrawal.yml. A queued or running workflow is not evidence of completed simulation. Local installation of the pinned PyBullet package failed; no physical trial result is reported in this addendum.

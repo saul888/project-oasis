@@ -1,0 +1,225 @@
+{
+  "status": "completed_simulation",
+  "training_executions": 768,
+  "heldout_executions": 1536,
+  "total_executions": 2304,
+  "training_scenes": 32,
+  "heldout_scenes": 64,
+  "original_threshold": 0.5714285714285714,
+  "learned_thresholds": {
+    "global": 0.63,
+    "environment": {
+      "baseline": 0.71,
+      "noise_only": 0.56,
+      "camera_only": 0.71,
+      "combined": 0.56
+    }
+  },
+  "heldout_results": {
+    "baseline": {
+      "success_percent": {
+        "always_probe": 73.0469,
+        "always_hidden": 71.0938,
+        "original_OASIS": 76.132,
+        "learned_global": 76.0575,
+        "learned_environment": 75.7781
+      },
+      "paired_comparisons": {
+        "learned_global_minus_original_OASIS": {
+          "difference_pp": -0.0746,
+          "ci95_low_pp": -0.2851,
+          "ci95_high_pp": 0.1541
+        },
+        "learned_global_minus_always_probe": {
+          "difference_pp": 3.0106,
+          "ci95_low_pp": 1.7474,
+          "ci95_high_pp": 4.1986
+        },
+        "learned_global_minus_always_hidden": {
+          "difference_pp": 4.9637,
+          "ci95_low_pp": 2.1386,
+          "ci95_high_pp": 7.9439
+        },
+        "learned_environment_minus_original_OASIS": {
+          "difference_pp": -0.3539,
+          "ci95_low_pp": -0.8345,
+          "ci95_high_pp": 0.1653
+        },
+        "learned_environment_minus_always_probe": {
+          "difference_pp": 2.7312,
+          "ci95_low_pp": 1.7593,
+          "ci95_high_pp": 3.6375
+        },
+        "learned_environment_minus_always_hidden": {
+          "difference_pp": 4.6843,
+          "ci95_low_pp": 1.5892,
+          "ci95_high_pp": 7.9404
+        }
+      }
+    },
+    "noise_only": {
+      "success_percent": {
+        "always_probe": 72.6562,
+        "always_hidden": 72.2656,
+        "original_OASIS": 76.7937,
+        "learned_global": 76.6092,
+        "learned_environment": 76.8156
+      },
+      "paired_comparisons": {
+        "learned_global_minus_original_OASIS": {
+          "difference_pp": -0.1845,
+          "ci95_low_pp": -0.6235,
+          "ci95_high_pp": 0.2181
+        },
+        "learned_global_minus_always_probe": {
+          "difference_pp": 3.9529,
+          "ci95_low_pp": 1.6621,
+          "ci95_high_pp": 6.3507
+        },
+        "learned_global_minus_always_hidden": {
+          "difference_pp": 4.3436,
+          "ci95_low_pp": -1.2797,
+          "ci95_high_pp": 9.3196
+        },
+        "learned_environment_minus_original_OASIS": {
+          "difference_pp": 0.0219,
+          "ci95_low_pp": -0.0588,
+          "ci95_high_pp": 0.1104
+        },
+        "learned_environment_minus_always_probe": {
+          "difference_pp": 4.1594,
+          "ci95_low_pp": 1.375,
+          "ci95_high_pp": 7.095
+        },
+        "learned_environment_minus_always_hidden": {
+          "difference_pp": 4.55,
+          "ci95_low_pp": -0.525,
+          "ci95_high_pp": 9.065
+        }
+      }
+    },
+    "camera_only": {
+      "success_percent": {
+        "always_probe": 73.0469,
+        "always_hidden": 71.0938,
+        "original_OASIS": 76.132,
+        "learned_global": 76.0575,
+        "learned_environment": 75.7781
+      },
+      "paired_comparisons": {
+        "learned_global_minus_original_OASIS": {
+          "difference_pp": -0.0746,
+          "ci95_low_pp": -0.2851,
+          "ci95_high_pp": 0.1541
+        },
+        "learned_global_minus_always_probe": {
+          "difference_pp": 3.0106,
+          "ci95_low_pp": 1.7474,
+          "ci95_high_pp": 4.1986
+        },
+        "learned_global_minus_always_hidden": {
+          "difference_pp": 4.9637,
+          "ci95_low_pp": 2.1386,
+          "ci95_high_pp": 7.9439
+        },
+        "learned_environment_minus_original_OASIS": {
+          "difference_pp": -0.3539,
+          "ci95_low_pp": -0.8345,
+          "ci95_high_pp": 0.1653
+        },
+        "learned_environment_minus_always_probe": {
+          "difference_pp": 2.7312,
+          "ci95_low_pp": 1.7593,
+          "ci95_high_pp": 3.6375
+        },
+        "learned_environment_minus_always_hidden": {
+          "difference_pp": 4.6843,
+          "ci95_low_pp": 1.5892,
+          "ci95_high_pp": 7.9404
+        }
+      }
+    },
+    "combined": {
+      "success_percent": {
+        "always_probe": 72.6562,
+        "always_hidden": 72.2656,
+        "original_OASIS": 76.7937,
+        "learned_global": 76.6092,
+        "learned_environment": 76.8156
+      },
+      "paired_comparisons": {
+        "learned_global_minus_original_OASIS": {
+          "difference_pp": -0.1845,
+          "ci95_low_pp": -0.6235,
+          "ci95_high_pp": 0.2181
+        },
+        "learned_global_minus_always_probe": {
+          "difference_pp": 3.9529,
+          "ci95_low_pp": 1.6621,
+          "ci95_high_pp": 6.3507
+        },
+        "learned_global_minus_always_hidden": {
+          "difference_pp": 4.3436,
+          "ci95_low_pp": -1.2797,
+          "ci95_high_pp": 9.3196
+        },
+        "learned_environment_minus_original_OASIS": {
+          "difference_pp": 0.0219,
+          "ci95_low_pp": -0.0588,
+          "ci95_high_pp": 0.1104
+        },
+        "learned_environment_minus_always_probe": {
+          "difference_pp": 4.1594,
+          "ci95_low_pp": 1.375,
+          "ci95_high_pp": 7.095
+        },
+        "learned_environment_minus_always_hidden": {
+          "difference_pp": 4.55,
+          "ci95_low_pp": -0.525,
+          "ci95_high_pp": 9.065
+        }
+      }
+    },
+    "overall": {
+      "success_percent": {
+        "always_probe": 72.8516,
+        "always_hidden": 71.6797,
+        "original_OASIS": 76.4629,
+        "learned_global": 76.3333,
+        "learned_environment": 76.2969
+      },
+      "paired_comparisons": {
+        "learned_global_minus_original_OASIS": {
+          "difference_pp": -0.1295,
+          "ci95_low_pp": -0.4314,
+          "ci95_high_pp": 0.1403
+        },
+        "learned_global_minus_always_probe": {
+          "difference_pp": 3.4818,
+          "ci95_low_pp": 1.9938,
+          "ci95_high_pp": 5.141
+        },
+        "learned_global_minus_always_hidden": {
+          "difference_pp": 4.6536,
+          "ci95_low_pp": 0.9216,
+          "ci95_high_pp": 8.126
+        },
+        "learned_environment_minus_original_OASIS": {
+          "difference_pp": -0.166,
+          "ci95_low_pp": -0.3877,
+          "ci95_high_pp": 0.0792
+        },
+        "learned_environment_minus_always_probe": {
+          "difference_pp": 3.4453,
+          "ci95_low_pp": 1.8149,
+          "ci95_high_pp": 5.2153
+        },
+        "learned_environment_minus_always_hidden": {
+          "difference_pp": 4.6172,
+          "ci95_low_pp": 1.0047,
+          "ci95_high_pp": 7.9501
+        }
+      }
+    }
+  }
+}

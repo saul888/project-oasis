@@ -1,0 +1,199 @@
+{
+  "nominal": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.1406569207266872
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 41,
+      "nonempty": 48,
+      "union_certified": 42,
+      "max_radius_improvement_mm": 1.6397885726668893,
+      "union_command_violations": 0
+    }
+  },
+  "broad-model": {
+    "cumulative-budget": {
+      "checkpoints": 432,
+      "hull_certified": 0,
+      "nonempty": 432,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.4600166030237376
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 432,
+      "hull_certified": 142,
+      "nonempty": 211,
+      "union_certified": 145,
+      "max_radius_improvement_mm": 2.050567933429774,
+      "union_command_violations": 0
+    }
+  },
+  "known-model": {
+    "cumulative-budget": {
+      "checkpoints": 144,
+      "hull_certified": 0,
+      "nonempty": 144,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.140656920726708
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 144,
+      "hull_certified": 123,
+      "nonempty": 144,
+      "union_certified": 126,
+      "max_radius_improvement_mm": 1.6397885726668893,
+      "union_command_violations": 0
+    }
+  },
+  "rotated": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 1.6536055131357863
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    }
+  },
+  "small": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.3553985933417456
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.050567933429774
+    }
+  },
+  "large": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 1.718746401795989
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    }
+  },
+  "rectangular": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 1.977982089830299
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    }
+  },
+  "sphere": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.4600166030237376
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 19,
+      "nonempty": 19,
+      "union_certified": 19,
+      "max_radius_improvement_mm": 1.4296433889810864,
+      "union_command_violations": 0
+    }
+  },
+  "shared-bias": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.140656920726708
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 41,
+      "nonempty": 48,
+      "union_certified": 42,
+      "max_radius_improvement_mm": 1.6397885726668893,
+      "union_command_violations": 0
+    }
+  },
+  "single-view-fault": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.1406569207266872
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 41,
+      "nonempty": 48,
+      "union_certified": 42,
+      "max_radius_improvement_mm": 1.5719774305995546,
+      "union_command_violations": 0
+    }
+  },
+  "combined": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 1.1697950624059532
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    }
+  },
+  "target-only": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0,
+      "nonempty": 48,
+      "union_certified": 0,
+      "max_radius_improvement_mm": 2.1406569207266317
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 41,
+      "nonempty": 48,
+      "union_certified": 42,
+      "max_radius_improvement_mm": 1.6397885726668857,
+      "union_command_violations": 42
+    }
+  },
+  "oversize": {
+    "cumulative-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    },
+    "cumulative-known-budget": {
+      "checkpoints": 48,
+      "hull_certified": 0
+    }
+  }
+}
