@@ -1,0 +1,23 @@
+{
+  "status": "planned_independent_simulator_validation",
+  "seed_start": 140000,
+  "primary_episodes": 32,
+  "control_episodes": 8,
+  "scenes_per_episode": 64,
+  "physics_executions": 7680,
+  "workers": 3,
+  "primary": "side_pooled minus always_hidden",
+  "policies": [
+    "side_pooled",
+    "side_specific",
+    "always_hidden",
+    "always_read",
+    "always_reverse",
+    "original",
+    "pooled_static"
+  ],
+  "source_commit": "125ab7453af5b7ef9926b1d8e8ae4963e4bcc701",
+  "model_commit": "a2edd5b",
+  "shutter": "hypothetical independent Bernoulli(q)",
+  "note": "No optional stopping for efficacy. No physical robot data."
+}
