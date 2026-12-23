@@ -1,0 +1,13 @@
+{
+  "status": "posthoc_descriptive_comparator_audit",
+  "static_minus_first_pp": 0.0972629580000001,
+  "static_minus_first_ci95_pp": [
+    -0.06669359999999999,
+    0.2889056470000001
+  ],
+  "median_static_first_time_ratio": 2.4739534808657195,
+  "exact_certain_success_scenarios": 216,
+  "exact_static_equal_map_clusters": 124,
+  "independent_seed_sets_disjoint": true,
+  "primary_recomputed": true
+}
